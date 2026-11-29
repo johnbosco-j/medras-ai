@@ -2,7 +2,7 @@
 name = "medras-backend"
 version = "0.1.0"
 description = "MEDRAS AI - Medical Evidence-driven Document Retrieval and Action Support"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115.0",
     "uvicorn[standard]>=0.30.0",
@@ -17,7 +17,7 @@ dependencies = [
     "reportlab==4.4.6",
     "pypdf>=5.0.0",
     "pdfplumber==0.11.9",
-    "pillow>=10.4.0",
+    "Pillow==13.0.0",
     "opencv-python-headless>=4.10.0",
     "pytesseract>=0.3.13",
     "python-dateutil>=2.9.0",

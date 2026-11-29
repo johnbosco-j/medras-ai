@@ -9,7 +9,7 @@ This inventory records the observed implementation and runtime, not a guarantee 
 | Next.js 16, React, TypeScript, Tailwind CSS, Three.js | Frontend, proxy, accessible visualizations | Frontend lockfile is present. Package metadata scan found 185 packages without a direct `license` field; metadata alone is not a complete license audit. |
 | FastAPI, Pydantic, SQLAlchemy, aiosqlite | API and local persistence | Open-source dependencies; exact transitive license notices still require review. |
 | pypdfium2 5.15.2, pdfplumber 0.11.9, ReportLab 4.4.6 | PDF rendering, positioned text and synthetic PDF generation | BSD/Apache-2.0 and bundled PDFium notices, MIT, and BSD respectively. See [third-party notices](../THIRD_PARTY_NOTICES.md). |
-| Pillow, Tesseract OCR (`eng+tam`) | Local image preprocessing and OCR | Tesseract is installed in the backend image. Check the system-package and language-data notices for distribution. |
+| Pillow 13.0.0, Tesseract OCR (`eng+tam`) | Local image preprocessing and OCR | Tesseract is installed in the backend image. Check the system-package and language-data notices for distribution. |
 | `intelligence/` package | Intent, evidence ranking, conversational rendering, teach-back | MEDRAS-owned package; internal Riven code adaptations and publication permissions are listed in `docs/REUSE_AUDIT.md` and must be confirmed before external publication. |
 | SQLite and local files | Keyless DB, uploads, indexes | No service fee. Host security, durability, encryption, backup, and retention are operator responsibilities. |
 

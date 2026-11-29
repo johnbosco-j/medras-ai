@@ -72,13 +72,14 @@ npm test -- --reporter=dot
 npm run lint
 npm run build
 
-# Backend and Intelligence SDK
+# Backend, Vision and Intelligence SDK
 cd ..
-backend/.venv/bin/pytest -q backend/tests
-backend/.venv/bin/pytest -q intelligence
+python3.11 -m venv .venv
+.venv/bin/python -m pip install ./intelligence ./vision_engine './backend[dev]'
+PYTHONPATH=backend .venv/bin/python -m pytest -q backend/tests vision_engine/tests intelligence/tests
 
 # Full synthetic browser/API assurance against a running stack
-backend/.venv/bin/python -m assurance run \
+.venv/bin/python -m assurance run \
   --target docker --profile full --url http://localhost:13000 --browser
 
 # Keyless smoke test with isolated sessions and confirmed calendar action
@@ -88,7 +89,7 @@ python3 tools/verify_release_runtime.py http://localhost:13000
 tools/verify_clean_clone.sh https://github.com/OWNER/REPO.git EXPECTED_COMMIT
 
 # Independent, identical synthetic table corpus against two distinct reader targets
-backend/.venv/bin/python -m assurance compare-tables \
+.venv/bin/python -m assurance compare-tables \
   --baseline-url http://localhost:3000 \
   --vision-url http://localhost:3100 \
   --output assurance/reports/table-reading

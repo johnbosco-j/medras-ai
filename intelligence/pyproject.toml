@@ -12,7 +12,7 @@ requires-python = ">=3.9"
 dependencies = []
 
 [project.optional-dependencies]
-image = ["Pillow==11.3.0"]
+image = ["Pillow==13.0.0"]
 local = ["llama-cpp-python==0.3.16"]
 training = ["scikit-learn==1.6.1"]
 optimization = ["ortools==9.12.4544"]

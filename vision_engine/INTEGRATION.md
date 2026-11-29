@@ -4,7 +4,7 @@
 
 ## Installation
 
-### Standard / Keyless Docker Runtime (Linux CPU, Python 3.9–3.11+)
+### Standard / Keyless Docker Runtime (Linux CPU, Python 3.11+)
 No massive model weights are downloaded on startup:
 ```sh
 pip install --no-cache-dir /app/vision_engine

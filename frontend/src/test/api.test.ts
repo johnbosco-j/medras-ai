@@ -96,7 +96,9 @@ describe("API client isolation & error handling", () => {
           ? Promise.resolve(
               new Response(JSON.stringify({ profile_id: "DEMO-001" }), { status: 200 })
             )
-          : Promise.resolve(new Response(new Blob(["BEGIN:VCALENDAR"]), { status: 200 }));
+          : Promise.resolve(new Response("BEGIN:VCALENDAR", {
+              status: 200, headers: { "Content-Type": "text/calendar" },
+            }));
       });
     vi.stubGlobal("fetch", fetchMock);
 
