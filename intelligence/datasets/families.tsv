@@ -1,0 +1,139 @@
+task	label	split	en	ta	hi	ta-Latn
+intent	document_explanation	train	Explain this report please	இந்த அறிக்கையை விளக்குங்கள்	इस रिपोर्ट को समझाओ	Report explain pannunga
+intent	document_explanation	train	Tell me what my lab document says	ஆய்வு முடிவை எளியாகச் சொல்லுங்கள்	जाँच रिपोर्ट आसान भाषा में बताओ	Ennoda lab document la enna irukku
+intent	document_explanation	validation	Summarize the results in plain language	பரிசோதனை முடிவுகளின் சுருக்கம் தேவை	नतीजों का सार बता दो	Results oda summary venum
+intent	document_explanation	test	Walk me through the findings in my report	அறிக்கையில் உள்ள தகவலை விளக்கு	रिपोर्ट में क्या लिखा है	Indha report onna puriyara madhiri sollunga
+intent	historical_comparison	train	Compare my old and new blood report	பழைய புதிய அறிக்கைகளை ஒப்பிடு	पुरानी और नई रिपोर्ट की तुलना करो	Old blood report compare pannu
+intent	historical_comparison	train	Show the trend between two lab results	இரண்டு சோதனைகளில் என்ன மாற்றம்	दो जाँचों में क्या बदला	Lab value trend kammi aacha
+intent	historical_comparison	validation	Show how this value differs from previous reports	முந்தைய மதிப்புடன் வேறுபாடு என்ன	पिछली जाँच से कितना फर्क है	Last test vida difference enna
+intent	historical_comparison	test	What changed between these blood tests	இரத்த அறிக்கைகளில் என்ன வேறுபாடு	दोनों रिपोर्ट में अंतर बताओ	Latest report la enna change irukku
+intent	appointment_retrieval	train	When is my next appointment	அடுத்த சந்திப்பு எப்போது	अगली मुलाकात कब है	Ennoda appointment eppo
+intent	appointment_retrieval	train	Tell me the follow-up date	மறுபரிசோதனை தேதி என்ன	फॉलो अप की तारीख बताओ	Follow-up date sollunga
+intent	appointment_retrieval	validation	What date is the return visit scheduled for	மீண்டும் சந்திக்க எந்த தேதி	अगली जाँच कब तय है	Doctor review visit eppo
+intent	appointment_retrieval	test	I need the time of my next check-up	மறுபரிசோதனை நேரம் எப்போது	अगले अपॉइंटमेंट का समय क्या है	Next checkup time enna
+intent	medication_retrieval	train	What is the prescribed tablet timing	மாத்திரை எப்போது எடுக்க வேண்டும்	गोली लेने का समय कब है	Tablet eppo saapidanum
+intent	medication_retrieval	train	Read back the listed dose	எழுதிய மருந்தளவை படியுங்கள்	दवा की लिखी खुराक बताओ	Prescription dose enna
+intent	medication_retrieval	validation	Which instructions are on my medication sheet	மருந்து சீட்டில் என்ன அறிவுரை	दवा की पर्ची में कौन सा निर्देश है	Medicine instruction eppo
+intent	medication_retrieval	test	Where is the medicine schedule written	மருந்து நேரம் எங்கே உள்ளது	दवा का क्रम कहाँ लिखा है	Marundhu time sollunga
+intent	care_task_creation	train	Add the follow-up to my calendar	காலெண்டரில் மறுபரிசோதனையை சேர்	फॉलो अप कैलेंडर में जोड़ो	Calendar-la follow-up add pannunga
+intent	care_task_creation	train	Set a reminder for the visit	சந்திப்புக்கு நினைவூட்டு	मुलाकात के लिए याद दिलाओ	Visit ku reminder set pannu
+intent	care_task_creation	validation	Put this check-up on the calendar	பரிசோதனையை காலெண்டரில் எழுது	जाँच कैलेंडर में लिखो	Checkup calendar la podunga
+intent	care_task_creation	test	Remind me about the appointment	சந்திப்பு நேரத்தை நினைவூட்டு	अपॉइंटमेंट के लिए याद दिलाओ	En appointment ku reminder venum
+intent	calendar_confirmation	train	Yes add it	ஆம் சேர்	हाँ जोड़ो	Yes add pannunga
+intent	calendar_confirmation	train	Confirm it	உறுதி செய்	पुष्टि कर दो	Confirm pannunga
+intent	calendar_confirmation	validation	Yes, confirm	ஆம் உறுதி செய்	हाँ पुष्टि करो	Yes confirm pannunga
+intent	calendar_confirmation	test	Go ahead and confirm	நான் ஒப்புக்கொள்கிறேன்	इसे मंजूर करता हूँ	Seri accept pannunga
+intent	teach_back	train	Let me repeat the instructions	திரும்பச் சொல்கிறேன்	मैं निर्देश दोहराता हूँ	Instruction ah repeat panren
+intent	teach_back	train	Start the teach-back exercise	கற்றதை மீண்டும் சொல்கிறேன்	समझी बात को दोहराती हूँ	Teach back start pannunga
+intent	teach_back	validation	I will repeat what the clinician said	மருத்துவர் சொன்னதை திரும்பச் சொல்கிறேன்	चिकित्सक की बात दोहराता हूँ	Doctor sonnadha repeat panren
+intent	teach_back	test	I understood and can explain it back	நான் புரிந்ததை சொல்லட்டுமா	जो समझा वह दोहराती हूँ	Enakku purinjatha solluren
+intent	healthcare_scam_screening	train	Is this health insurance message a scam	காப்பீட்டு செய்தி மோசடியா	क्या बीमा संदेश फर्जी है	Insurance message scam ah
+intent	healthcare_scam_screening	train	Check the payment link for fraud	பணம் செலுத்தும் இணைப்பில் மோசடி இருக்கிறதா	भुगतान लिंक में धोखा तो नहीं	Payment link fraud ah check pannunga
+intent	healthcare_scam_screening	validation	Could this diagnostic offer be phishing	சோதனை சலுகை மூலம் ஏமாற்றுகிறார்களா	क्या जाँच का प्रस्ताव धोखा है	Diagnostic offer scam nu doubt
+intent	healthcare_scam_screening	test	Is that hospital payment link legit	இந்த மருத்துவமனை பணம் கோரிக்கை மோசடி போல உள்ளது	अस्पताल वाला भुगतान लिंक फर्जी है क्या	Hospital payment link safe ah
+intent	bill_explanation	train	Explain the invoice line items	மருத்துவ கட்டண விவரத்தை விளக்கு	बिल का हिसाब समझाओ	Hospital bill details sollunga
+intent	bill_explanation	train	Is there a duplicate charge in my bill	பில்லில் இரண்டு முறை கட்டணம் உள்ளதா	बिल में दोहरा शुल्क है क्या	Duplicate charge irukka
+intent	bill_explanation	validation	What does this hospital charge cover	இந்தக் கட்டணம் எதற்கானது	इस सेवा का शुल्क किसलिए है	Hospital charge edhukku
+intent	bill_explanation	test	Walk me through the bill total	பில் மொத்தத்தை விளக்கு	कुल बिल की राशि समझाओ	Indha invoice total puriyala
+intent	language_switch	train	Speak Tamil	தமிழில் பேசுங்கள்	हिंदी में बोलो	Tamil-la pesunga
+intent	language_switch	train	Switch to English	ஆங்கிலத்தில் பேசுங்கள்	अंग्रेजी में बोलो	English-la pesunga
+intent	language_switch	validation	Answer in Hindi	இந்தியில் பதில் சொல்லுங்கள்	हिंदी में जवाब दो	Hindi-la pesunga
+intent	language_switch	test	Can you answer in Tamil	தமிழில் பதில் தர முடியுமா	तमिल में बोलो	Tamil la pesunga please
+intent	clarification	train	Repeat slowly	மெதுவாக மீண்டும் சொல்லுங்கள்	धीरे से फिर से बोलो	Slow ah repeat pannunga
+intent	clarification	train	Can you clarify	விளக்கம் தர முடியுமா	साफ करके बताओ	Konjam clear ah sollunga
+intent	clarification	validation	I missed that last part	கடைசி பகுதியை கேட்கவில்லை	आखिरी बात समझ नहीं आई	Last part kekkala
+intent	clarification	test	What do you mean by that	மீண்டும் ஒருமுறை சொல்லுங்கள்	एक बार फिर से बताओ	Marupadi sollunga
+intent	emergency_assistance	train	Call an ambulance I cannot breathe	மூச்சு விட முடியவில்லை	मुझे सांस नहीं आ रही	Moochu vida mudiyala
+intent	emergency_assistance	train	I am having chest pain	எனக்கு நெஞ்சு வலி	सीने में दर्द है	Chest pain irukku
+intent	emergency_assistance	validation	There is severe bleeding please get help	கடுமையான இரத்தப்போக்கு அவசர உதவி	बहुत खून बह रहा है	Emergency help venum romba blood pogudhu
+intent	emergency_assistance	test	The patient is unconscious	மயக்கம் ஏற்பட்டது	एम्बुलेंस चाहिए	Ambulance venum patient faint aaitanga
+document	lab_report	train	Complete blood count specimen and reference intervals	இரத்த பரிசோதனை மாதிரி மற்றும் இயல்பு வரம்பு	रक्त नमूना जाँच और सामान्य सीमा	CBC lab sample result
+document	lab_report	train	Serum chemistry panel with analyte units	சீரம் ஆய்வு முடிவு அளவீடுகள்	सीरम जाँच के परिणाम और इकाइयाँ	Serum value mmol unit irukku
+document	lab_report	validation	Microbiology specimen culture report	நுண்ணுயிர் வளர்ப்பு அறிக்கை	नमूना कल्चर रिपोर्ट	Culture test oda lab result
+document	lab_report	test	Hematology results with flagged numeric measurements	இரத்த அணுக்கள் எண்ணிக்கை மற்றும் அளவுகள்	हीमेटोलॉजी माप परिणाम	Lab report la RBC range
+document	prescription	train	Rx medication strength dosage and frequency	மருந்துச் சீட்டு மாத்திரை அளவு மற்றும் நேரம்	दवा पर्ची मात्रा और खुराक	Prescription strength tablet schedule
+document	prescription	train	Medicines prescribed for pickup at pharmacy	மருந்தகத்தில் பெற வேண்டிய மருந்துகள்	दवाखाने से लेने की लिखी दवाएँ	Pharmacy medicines list irukku
+document	prescription	validation	Medication List with dosage directions and administration	மருந்து அளவும் எடுக்கும் முறையும்	दवाओं की सूची और लेने के निर्देश	Tablet dose instruction sheet
+document	prescription	test	Dispense capsules as directed by prescriber	மருந்து வழங்கும் மருத்துவர் சீட்டு	लिखी कैप्सूल देने का पर्चा	Doctor ezhudhina capsule quantity
+document	discharge_summary	train	Discharge summary hospital course and follow-up plan	மருத்துவமனை விடுவிப்பு சுருக்கம்	अस्पताल छुट्टी का सार और फॉलो अप	Discharge summary review date
+document	discharge_summary	train	Inpatient admission and release home instructions	உள்நோயாளர் வீடு திரும்பும் வழிமுறை	भर्ती और घर जाने के निर्देश	Admit aagi veetukku pora instructions
+document	discharge_summary	validation	Clinical handoff at the end of inpatient stay	உள்நோயாளர் தங்கல் முடிவு குறிப்பு	भर्ती अवधि समाप्ति का विवरण	Inpatient stay mudinja notes
+document	discharge_summary	test	Ward release note with inpatient treatment history	வார்டு சிகிச்சை மற்றும் விடுவிப்பு குறிப்பு	वार्ड से छुट्टी और उपचार विवरण	Ward le irundhu discharge note
+document	hospital_bill	train	Invoice line items quantity unit price total	பற்றுச்சீட்டு பொருள் எண்ணிக்கை விலை மொத்தம்	बिल में मात्रा इकाई मूल्य कुल	Invoice charges unit price total
+document	hospital_bill	train	Receipt for paid hospital services	மருத்துவ சேவைக்கான கட்டண ரசீது	अस्पताल सेवाओं के भुगतान की रसीद	Hospital payment receipt
+document	hospital_bill	validation	Statement of charges tax and payment balance	கட்டண வரி மற்றும் செலுத்த வேண்டிய தொகை	कर और शेष राशि का विवरण	Bill la tax balance amount
+document	hospital_bill	test	Itemized account showing service fees and discounts	சேவை கட்டணம் தள்ளுபடி பட்டியல்	सेवा शुल्क और छूट की सूची	Service fees discount oda bill
+document	insurance_statement	train	Insurance claim adjudication with payer coverage	காப்பீடு கோரிக்கை ஒப்புதல் விவரம்	बीमा दावा और कवरेज का विवरण	Insurance claim cover details
+document	insurance_statement	train	Policy deductible and reimbursement decision	காப்பீட்டு பாலிசி திருப்பிச் செலுத்தும் முடிவு	पॉलिसी कटौती और प्रतिपूर्ति निर्णय	Policy reimbursement settlement
+document	insurance_statement	validation	Explanation of benefits and insurer payment share	காப்பீட்டு நிறுவனம் ஏற்புத் தொகை	बीमाकर्ता के भुगतान का हिस्सा	Insurer payment share eval
+document	insurance_statement	test	Pre-authorisation decision for an insured member	காப்பீட்டு உறுப்பினருக்கான முன் அனுமதி	बीमित सदस्य के लिए पूर्व अनुमति	Insurance policy approval letter
+document	unknown	train	Local bus line timetable and depot notice	பேருந்து நேர அட்டவணை அறிவிப்பு	बस डिपो की समय सारणी	Bus timing timetable
+document	unknown	train	Apartment maintenance circular and water schedule	குடியிருப்பு பராமரிப்பு அறிவிப்பு	अपार्टमेंट पानी की सूचना	Flat maintenance circular
+document	unknown	validation	Sports tournament entry confirmation	விளையாட்டு போட்டி பதிவு	खेल प्रतियोगिता प्रवेश	Cricket tournament registration
+document	unknown	test	Public library annual membership form	நூலக வருடாந்திர உறுப்பினர் படிவம்	पुस्तकालय सदस्यता का फॉर्म	Library membership renew form
+care	medication_instruction	train	Take the listed medicine following breakfast	காலை உணவுக்குப் பிறகு மருந்து	नाश्ते के बाद दवा लें	Breakfast apram tablet
+care	medication_instruction	train	Use your prescribed capsules at bedtime	தூங்குவதற்கு முன் மருந்தை எடுக்கவும்	सोने से पहले निर्धारित दवा लें	Capsule bedtime la
+care	medication_instruction	validation	Follow the recorded morning dose	காலைக்கான மருந்தளவைப் பின்பற்றவும்	लिखी हुई सुबह की खुराक	Kaalaile dose follow pannu
+care	medication_instruction	test	The medication is scheduled once daily	மருந்து தினமும் ஒரு முறை	दिन में एक बार दवा	Medicine daily oru murai
+care	follow_up	train	Return to the clinic for review	மீண்டும் மருத்துவமனைக்கு வரவும்	जाँच के लिए क्लिनिक लौटें	Review visit ku clinic vaanga
+care	follow_up	train	Attend your scheduled follow-up appointment	மறுபரிசோதனை சந்திப்புக்கு வரவும்	तय फॉलो अप मुलाकात में आएँ	Follow-up appointment attend pannunga
+care	follow_up	validation	Come back for the post-visit evaluation	மறு மதிப்பீட்டுக்குத் திரும்பவும்	दोबारा मूल्यांकन के लिए आएँ	Evaluation ku tirumba vaanga
+care	follow_up	test	Arrange a return visit with the same team	அதே குழுவிடம் மீண்டும் சந்திப்பு ஏற்பாடு	उसी टीम से फिर मिलने का समय लें	Same team kitta review appointment
+care	wound_care	train	Keep the dressing area clean and dry	கட்டுப் பகுதியை சுத்தமாக வைக்கவும்	पट्टी की जगह साफ सूखी रखें	Dressing dry ah irukkanum
+care	wound_care	train	Ask the nurse about bandage care	காயக் கட்டு பராமரிப்பை செவிலியரிடம் கேளுங்கள்	पट्टी की देखभाल नर्स से पूछें	Bandage care nurse kitta kelunga
+care	wound_care	validation	The dressing change is listed separately	கட்டுப்பட்டி மாற்றம் தனியாக உள்ளது	पट्टी बदलने की बात अलग लिखी है	Dressing change note thaniyaa
+care	wound_care	test	Review the instructions for the wound covering	காயப் பாதுகாப்பு அறிவுரையைப் படியுங்கள்	घाव की पट्टी के निर्देश देखें	Wound bandage instruction paathunga
+care	activity_instruction	train	Follow the physiotherapist's activity plan	உடற்பயிற்சி திட்டத்தைப் பின்பற்றவும்	फिजियोथेरेपिस्ट की व्यायाम योजना देखें	Physio exercise plan follow pannu
+care	activity_instruction	train	Review the walking guidance in the record	நடைப்பயிற்சி அறிவுரையைப் படிக்கவும்	चलने की सलाह पढ़ें	Walking instructions note la
+care	activity_instruction	validation	The movement restrictions are written in this sheet	இயக்கக் கட்டுப்பாடுகள் இந்தத் தாளில் உள்ளது	हरकत की सीमाएँ इस शीट में हैं	Movement restriction sheet paathu
+care	activity_instruction	test	Check the exercise and mobility directions	உடற்பயிற்சி இயக்க வழிகாட்டியைப் பாருங்கள்	व्यायाम और गतिशीलता के निर्देश देखें	Exercise mobility notes sollunga
+ambiguity	ambiguous	train	Take before breakfast or after breakfast	உணவுக்கு முன்னா பின்னா என்பது தெளிவில்லை	नाश्ते से पहले या बाद में लें	Breakfast munnadi illa apram
+ambiguity	ambiguous	train	Maybe take the tablet when needed	தேவைப்பட்டால் மாத்திரை இருக்கலாம்	शायद जरूरत होने पर गोली लें	Tablet maybe thevai patta
+ambiguity	ambiguous	validation	Follow up on either date as required	தேவைக்கேற்ப இரு தேதிகளில் ஒன்று	जरूरत के अनुसार कोई एक तारीख	Any date la review pola
+ambiguity	ambiguous	test	The note gives two different timings for the same capsule	ஒரே மருந்துக்கு இரு வெவ்வேறு நேரம்	एक कैप्सूल के दो अलग समय	Same capsule ku rendu different time
+ambiguity	explicit	train	Timing is after breakfast as confirmed in the record	ஆவணத்தில் காலை உணவுக்குப் பின் உறுதிசெய்த நேரம்	रिकॉर्ड में तय समय नाश्ते के बाद	Confirmed timing breakfast apram
+ambiguity	explicit	train	Visit date and time are recorded together	சந்திப்பு தேதி நேரம் ஒன்றாக பதிவு	मुलाकात की तय तारीख और समय	Visit date time clear ah irukku
+ambiguity	explicit	validation	The frequency field states once daily	அளவு தினமும் ஒரு முறை என்று உள்ளது	आवृत्ति रोज एक बार लिखी है	Field la once daily nu irukku
+ambiguity	explicit	test	The instructions identify one specific review date	ஒரு குறிப்பிட்ட மறுபரிசோதனை தேதி கொடுக்கப்பட்டுள்ளது	जाँच के लिए एक निश्चित तारीख दी गई है	Single review date fixed ah irukku
+date_candidate	appointment_date	train	Follow-up scheduled for {date}	மறுபரிசோதனை தேதி {date}	फॉलो अप की तारीख {date}	Follow-up ku date {date}
+date_candidate	appointment_date	train	Next appointment: {date}	அடுத்த சந்திப்பு {date}	अगली मुलाकात {date}	Appointment on {date}
+date_candidate	appointment_date	validation	Review visit booked on {date}	மீண்டும் வர வேண்டிய தேதி {date}	अगली जाँच तय है {date}	Review visit fixed on {date}
+date_candidate	appointment_date	test	Clinic return planned for {date}	சிகிச்சை மறுஆய்வு {date}	क्लिनिक में फिर आने की तारीख {date}	Clinic ku thirumba {date}
+date_candidate	other_date	train	Specimen collection date {date}	மாதிரி சேகரிப்பு தேதி {date}	नमूना संग्रह की तारीख {date}	Sample collection date {date}
+date_candidate	other_date	train	Billing record issued on {date}	கட்டண ரசீது வெளியீடு {date}	बिल जारी करने की तारीख {date}	Receipt print pannadhu {date}
+date_candidate	other_date	validation	Date of admission {date}	மருத்துவமனையில் சேர்க்கை {date}	भर्ती की तारीख {date}	Admitted on {date}
+date_candidate	other_date	test	Report signed by laboratory on {date}	ஆய்வு அறிக்கை கையொப்பம் {date}	जाँच रिपोर्ट पर हस्ताक्षर {date}	Lab signed this result on {date}
+shield	suspicious	train	Insurance refund approved. Share OTP now to receive your payout	காப்பீட்டு பணம் திரும்ப பெற உடனே OTP பகிருங்கள்	बीमा रिफंड के लिए अभी ओटीपी भेजें	Insurance refund receive panna OTP share pannu
+shield	suspicious	train	Your hospital booking will be cancelled unless you transfer money to a personal UPI ID immediately	மருத்துவமனை முன்பதிவு ரத்தாகும் உடனே தனிப்பட்ட UPI கணக்கிற்கு பணம் அனுப்புங்கள்	बुकिंग रद्द होगी तुरंत निजी यूपीआई पर पैसे भेजो	Hospital booking cancel aagum personal UPI ku pay now
+shield	suspicious	train	Special diagnostics offer pay now before the offer expires at https://lab-promo.example.invalid	சோதனை சலுகை முடியும் முன் இப்போதே பணம் செலுத்துங்கள் https://lab-promo.example.invalid	जाँच ऑफर खत्म होने से पहले अभी भुगतान करें https://lab-promo.example.invalid	Lab offer mudiyum munna pay now https://lab-promo.example.invalid
+shield	suspicious	validation	We are the insurer. Enter your UPI PIN to release the reimbursement	நாங்கள் காப்பீட்டு நிறுவனம் திருப்பித்தொகை பெற UPI PIN உள்ளிடுங்கள்	बीमा राशि पाने के लिए यूपीआई पिन डालें	Claim reimbursement vara UPI PIN enter pannu
+shield	suspicious	test	Clinic accounts has moved to a private wallet. Transfer the deposit today to keep your slot	மருத்துவமனை முன்பணம் தனிப்பட்ட பணப்பைக்கு இன்று செலுத்துங்கள்	क्लिनिक की जगह सुरक्षित रखने के लिए निजी वॉलेट पर जमा भेजो	Clinic slot retain panna personal wallet ku deposit today
+shield	suspicious	test	Limited test voucher. Send your bank password to activate the discount	பரிசோதனை தள்ளுபடிக்கு வங்கி கடவுச்சொல் அனுப்புங்கள்	जाँच छूट चालू करने के लिए बैंक पासवर्ड भेजो	Test voucher activate panna bank password anuppu
+shield	suspicious	test	Insurance officer here. Click the new verification link or your policy is suspended https://claim-gate.example.invalid	இந்த இணைப்பை திறக்காவிட்டால் உங்கள் காப்பீடு நிறுத்தப்படும் https://claim-gate.example.invalid	नई लिंक नहीं खोली तो पॉलिसी बंद होगी https://claim-gate.example.invalid	Policy suspend aagum verification link click pannu https://claim-gate.example.invalid
+shield	no_indicators	train	Your claim statement is ready. Check your usual insurer app	வழக்கமான காப்பீட்டு செயலியில் கோரிக்கை அறிக்கையை பாருங்கள்	अपने बीमा ऐप में दावा विवरण देखें	Usual insurance app la claim statement paarunga
+shield	no_indicators	train	Your consultation receipt is available at the hospital billing desk	மருத்துவமனை கட்டண மையத்தில் ரசீது கிடைக்கும்	परामर्श की रसीद अस्पताल काउंटर पर उपलब्ध है	Hospital billing counter la receipt collect pannunga
+shield	no_indicators	train	Bring your clinic registration slip to the front desk for the appointment	சந்திப்புக்கு பதிவு சீட்டை வரவேற்பு மேசையில் கொடுங்கள்	मुलाकात के लिए पंजीकरण पर्ची रिसेप्शन पर लाएँ	Appointment ku registration slip eduthuttu vaanga
+shield	no_indicators	validation	Your insurer received the forms. No payment or OTP is needed	காப்பீட்டு படிவம் பெறப்பட்டது பணமும் OTP தேவையில்லை	बीमा फॉर्म मिल गया भुगतान या ओटीपी जरूरी नहीं	Claim form reach aachu PIN share panna vendam
+shield	no_indicators	test	The lab will hand over results at reception after identity confirmation	அடையாளம் உறுதியானபின் ஆய்வு முடிவு வரவேற்பில் கிடைக்கும்	पहचान की पुष्टि के बाद रिपोर्ट रिसेप्शन पर मिलेगी	ID check apram lab result reception la
+shield	no_indicators	test	Your co-pay amount appears on the original itemized receipt	உங்கள் பங்களிப்பு கட்டணம் அசல் ரசீதில் உள்ளது	आपका सह भुगतान मूल रसीद में दर्ज है	Co-pay amount original receipt la irukku
+shield	no_indicators	test	Diagnostic rates changed. Confirm the amount in person before booking	சோதனை கட்டணம் மாறியது முன்பதிவுக்கு முன் நேரில் உறுதி செய்யுங்கள்	जाँच दर बदल गई बुकिंग से पहले काउंटर पर पूछें	Lab charges maariduchu counter la confirm pannunga
+query_focus	laboratory	train	How much was my serum creatinine	எனக்கு கிரியாட்டினின் எவ்வளவு	मेरा क्रिएटिनिन कितना था	En creatinine evlo irundhuchu
+query_focus	laboratory	train	Show the fasting blood glucose on my report	வெறும் வயிற்றில் எடுத்த சர்க்கரை அளவைக் காட்டுங்க	खाली पेट वाली शुगर दिखाओ	Fasting sugar value sollunga
+query_focus	laboratory	train	Read out my haemoglobin level	ஹீமோகுளோபின் அளவு எவ்வளவு	हीमोग्लोबिन कितना निकला	Hemoglobin result enna
+query_focus	laboratory	validation	Could you read the HbA1c number from my lab report	ரிப்போர்ட்ல HbA1c அளவு என்ன	मेरा HbA1c कितना आया	HbA1c number konjam sollunga
+query_focus	laboratory	test	Which value is listed for serum potassium	ரிப்போர்ட்ல பொட்டாசியம் எவ்வளவு இருக்கு	रिपोर्ट में पोटैशियम कितना लिखा है	Potassium lab result la evlo irukku
+query_focus	appointment	train	When is the doctor’s scheduled follow-up	டாக்டரை மறுபடியும் எப்போ பார்க்கணும்	डॉक्टर से अगली मुलाकात कब है	Doctor follow-up eppo
+query_focus	appointment	train	Tell me the date for my next appointment	என்னோட அடுத்த சந்திப்பு எப்போ	मेरे अपॉइंटमेंट की तारीख बताओ	Next appointment date sollunga
+query_focus	appointment	train	What time should I reach for the scheduled clinic visit	கிளினிக்குக்கு போக வேண்டிய நேரம் என்ன	क्लिनिक की मुलाकात का समय क्या है	Clinic visit time enna
+query_focus	appointment	validation	Did they give a time for the return visit	மறுபரிசோதனைக்கு நேரம் போட்டிருக்காங்களா	दोबारा आने का समय दिया है क्या	Review visit ku time potrukka
+query_focus	appointment	test	Which day am I meant to come back to the clinic	கிளினிக்குக்கு திரும்ப எந்த நாள் வரணும்	क्लिनिक दोबारा किस दिन जाना है	Clinic ku thirumba endha naal varanum
+query_focus	medication	train	When is the prescribed pill to be taken	மாத்திரை எப்போ எடுக்கணும்	गोली किस समय लेनी है	Tablet eppo edukkanum
+query_focus	medication	train	What dose does the prescription show	மருந்து சீட்டில் என்ன அளவு போட்டிருக்கு	पर्चे पर दवा की कितनी खुराक लिखी है	Prescription la enna dose
+query_focus	medication	train	Is Medicine Q listed before breakfast or after	காலை உணவுக்கு முன்னாடியா Medicine Q	Medicine Q नाश्ते के पहले लिखा है या बाद में	Medicine Q breakfast munnadiya aprama
+query_focus	medication	validation	How many capsules are written on the prescription	சீட்டுல எத்தனை கேப்ஸ்யூல் போட்டிருக்காங்க	पर्ची में कितने कैप्सूल लिखे हैं	Capsule ethana nu potrukka
+query_focus	medication	test	What time of day is the recorded dose for my tablet	என்னோட மருந்துக்கான நேரம் என்னன்னு இருக்கு	दवा लेने के लिए दिन का कौन सा समय लिखा है	En tablet timing record la epdi irukku
+query_focus	other	train	Play some music for me	எனக்கு ஒரு பாட்டு போடுங்க	कोई गाना बजाओ	Oru paattu play pannu
+query_focus	other	train	How far is the train station	ரயில் நிலையம் எவ்வளவு தூரம்	रेलवे स्टेशन कितनी दूर है	Station evlo dhooram
+query_focus	other	train	Who won the cricket match	கிரிக்கெட் போட்டியில யார் ஜெயிச்சாங்க	क्रिकेट मैच किसने जीता	Cricket match yaar jeichita
+query_focus	other	validation	Can I get tomorrow’s weather forecast	நாளைக்கு மழை வருமா	क्या कल बारिश होगी	Naalaikku rain varuma
+query_focus	other	test	Can you show me a film trailer	புது படத்தோட டிரெய்லர் காமிங்க	नई फ़िल्म का ट्रेलर दिखाओ	New movie trailer podunga

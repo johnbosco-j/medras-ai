@@ -1,0 +1,14 @@
+[
+  {"language":"en","query":"Which line reports creatinine?","quotes":["Results: glucose 91 mg/dL","Results: creatinine 0.9 mg/dL","Results: hemoglobin 12 g/dL"],"expected":1},
+  {"language":"en","query":"Where is the intake desk?","quotes":["The intake desk is on floor 2","The report was issued on 22 July 2027","The laboratory is closed on Sunday"],"expected":0},
+  {"language":"en","query":"Which entry says a result is pending?","quotes":["The report was finalized on 1 May 2027","All prices are in INR","Culture test result: pending"],"expected":2},
+  {"language":"ta","query":"சர்க்கரை அளவைக் கூறும் வரி எது?","quotes":["பில் மொத்தம் ரூ. 150","ஹீமோகுளோபின் அளவு 12 g/dL","சர்க்கரை அளவு 91 mg/dL"],"expected":2},
+  {"language":"ta","query":"ஆய்வகம் எந்த நாளில் மூடப்படும்?","quotes":["பதிவு மையம் இரண்டாம் தளத்தில்","ஆய்வகம் ஞாயிற்றுக்கிழமை மூடப்படும்","அறிக்கை தேதி 15 ஜனவரி 2027"],"expected":1},
+  {"language":"ta","query":"அறிக்கை வெளியான தேதி எது?","quotes":["அறிக்கை வெளியான தேதி 19 மார்ச் 2027","மாதிரி சேகரிப்பு நேரம் 11:15","இரத்த அணுக்கள் எண்ணிக்கை நிலுவையில் உள்ளது"],"expected":0},
+  {"language":"hi","query":"बिल की कुल राशि किस पंक्ति में है?","quotes":["रिपोर्ट की तारीख 21 जून 2027","बिल की कुल राशि 210 रुपये","लैब तीसरी मंजिल पर है"],"expected":1},
+  {"language":"hi","query":"हीमोग्लोबिन किस पंक्ति में है?","quotes":["रक्त शर्करा 95 mg/dL","रिपोर्ट जारी हुई","हीमोग्लोबिन 12 g/dL"],"expected":2},
+  {"language":"hi","query":"कौन सा परिणाम अभी बाकी है?","quotes":["कल्चर जाँच का नतीजा अभी बाकी है","प्रयोगशाला सुबह खुलती है","प्रवेश शुल्क जमा हुआ"],"expected":0},
+  {"language":"ta-Latn","query":"Ennoda glucose value enna?","quotes":["Hemoglobin measured 13 g/dL","Discharge note signed","Glucose 87 mg/dL"],"expected":2},
+  {"language":"ta-Latn","query":"Bill amount evlo irukku?","quotes":["Bill total INR 610","Blood report printed","Hospital registration number DEMO-900"],"expected":0},
+  {"language":"ta-Latn","query":"Report date sollunga","quotes":["Laboratory sample number SYN-820","Lab report dated 08 February 2027","Reception open from 10:00"],"expected":1}
+]

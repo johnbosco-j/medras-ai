@@ -1,0 +1,12 @@
+.venv/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+*.gguf
+
+# The root ignores intelligence/models/ for weights. Allow this reviewed config only.
+!/models/
+/models/*
+!/models/gguf-candidates.json

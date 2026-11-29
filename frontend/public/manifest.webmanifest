@@ -1,0 +1,18 @@
+{
+  "name": "MEDRAS AI — Voice-First Patient Care OS",
+  "short_name": "MEDRAS AI",
+  "description": "Your Health. Your Language. Your Voice. Evidence-driven medical document retrieval and care action support by Riven.",
+  "start_url": "/app",
+  "display": "standalone",
+  "background_color": "#FAFAE9",
+  "theme_color": "#17191F",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

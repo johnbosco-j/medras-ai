@@ -1,0 +1,289 @@
+[
+  {
+    "id": "health",
+    "suite": "system",
+    "profiles": [
+      "full",
+      "release",
+      "quick"
+    ]
+  },
+  {
+    "id": "landing",
+    "suite": "system",
+    "profiles": [
+      "full",
+      "release",
+      "quick"
+    ]
+  },
+  {
+    "id": "auth_required",
+    "suite": "system",
+    "profiles": [
+      "full",
+      "release",
+      "quick"
+    ]
+  },
+  {
+    "id": "isolation",
+    "suite": "system",
+    "profiles": [
+      "full",
+      "release",
+      "quick"
+    ]
+  },
+  {
+    "id": "no_store",
+    "suite": "system",
+    "profiles": [
+      "full",
+      "release",
+      "quick"
+    ]
+  },
+  {
+    "id": "csrf",
+    "suite": "system",
+    "profiles": [
+      "full",
+      "release",
+      "quick"
+    ]
+  },
+  {
+    "id": "provider_fallback",
+    "suite": "system",
+    "profiles": [
+      "full",
+      "release",
+      "quick"
+    ]
+  },
+  {
+    "id": "text_pdf",
+    "suite": "documents",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "duplicate",
+    "suite": "documents",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "invalid_files",
+    "suite": "documents",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "oversized",
+    "suite": "documents",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "ocr_png",
+    "suite": "documents",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "ocr_jpeg",
+    "suite": "documents",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "ocr_scanned_pdf",
+    "suite": "documents",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "ocr_rotated",
+    "suite": "documents",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "degraded_and_unknown",
+    "suite": "documents",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "bill_review",
+    "suite": "documents",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "grounded_and_spoken",
+    "suite": "retrieval",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "comparisons",
+    "suite": "retrieval",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "independent_blood_urea",
+    "suite": "independent_document_intelligence",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "independent_observation_queries",
+    "suite": "independent_document_intelligence",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "independent_history_and_followup",
+    "suite": "independent_document_intelligence",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "refresh_persistence",
+    "suite": "persistence",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "safe_restart_persistence",
+    "suite": "persistence",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "absent_observation_and_isolation",
+    "suite": "independent_document_intelligence",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "independent_document_deletion",
+    "suite": "privacy",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "unsupported_and_injection",
+    "suite": "retrieval",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "paid_audio",
+    "suite": "voice",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "audio_recognition",
+    "suite": "voice",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "human_voice",
+    "suite": "voice",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "action_workflow",
+    "suite": "care",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "teachback",
+    "suite": "care",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "calendar_external",
+    "suite": "care",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "deletion",
+    "suite": "privacy",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  },
+  {
+    "id": "browser",
+    "suite": "browser",
+    "profiles": [
+      "full",
+      "release"
+    ]
+  }
+]

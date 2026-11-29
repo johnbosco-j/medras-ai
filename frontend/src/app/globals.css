@@ -1,0 +1,161 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-ivory: #FAFAE9;
+  --surface-linen: #F4F3DF;
+  --ink: #17191F;
+  --ink-muted: #505664;
+  --surface: #FFFFFF;
+  --border-hairline: rgba(23, 25, 31, 0.11);
+  --border-strong: rgba(23, 25, 31, 0.22);
+  --border-ink: rgba(23, 25, 31, 0.14);
+  --shadow-ink: rgba(23, 25, 31, 0.08);
+  --ink-stroke: #17191F;
+  --teal-accent: #087F78;
+  --electric: #0047DF;
+  --electric-tint: #EBF1FF;
+  --yellow-tint: #FFF6CC;
+  --lilac: #EADBF8;
+  --powder-blue: #DCE6FF;
+  --mint: #D4EDDF;
+  --peach: #FBE3C5;
+  --dark-canvas: #11161D;
+  --surface-tint-lilac: rgba(234, 219, 248, 0.42);
+  --surface-tint-blue: rgba(220, 230, 255, 0.46);
+  --surface-tint-mint: rgba(212, 237, 223, 0.50);
+  --surface-tint-peach: rgba(251, 227, 197, 0.55);
+}
+
+[data-theme="dark"] {
+  --bg-ivory: #11161D;
+  --surface-linen: #18202B;
+  --ink: #F5F4E8;
+  --ink-muted: rgba(245, 244, 232, 0.72);
+  --surface: #1A222E;
+  --border-hairline: rgba(245, 244, 232, 0.12);
+  --border-strong: rgba(245, 244, 232, 0.24);
+  --border-ink: rgba(245, 244, 232, 0.16);
+  --shadow-ink: rgba(0, 0, 0, 0.35);
+  --ink-stroke: #EADBF8;
+  --teal-accent: #2DD4BF;
+  --electric: #4D88FF;
+  --electric-tint: rgba(0, 71, 223, 0.22);
+  --yellow-tint: rgba(255, 228, 107, 0.16);
+  --surface-tint-lilac: rgba(234, 219, 248, 0.12);
+  --surface-tint-blue: rgba(220, 230, 255, 0.12);
+  --surface-tint-mint: rgba(212, 237, 223, 0.12);
+  --surface-tint-peach: rgba(251, 227, 197, 0.13);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink);
+  font-family: var(--font-sans), var(--font-tamil), 'Avenir Next', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Light pastel surfaces always maintain crisp readable deep ink text in dark mode */
+.pastel-surface {
+  color: #17191F;
+}
+
+/* Primary editorial consumer surface: delicate hairline border + gentle depth */
+.medras-card {
+  border: 1px solid var(--border-hairline);
+  border-radius: 22px;
+  box-shadow: 0 1px 2px rgba(23, 25, 31, 0.04), 0 14px 36px -16px var(--shadow-ink);
+}
+
+.medras-card-sm {
+  border: 1px solid var(--border-hairline);
+  border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(23, 25, 31, 0.03), 0 6px 18px -8px var(--shadow-ink);
+}
+
+.medras-btn {
+  border: 1px solid var(--border-hairline);
+  border-radius: 9999px;
+  box-shadow: 0 1px 2px rgba(23, 25, 31, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.medras-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px -6px rgba(23, 25, 31, 0.14);
+}
+
+.medras-btn:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(23, 25, 31, 0.06);
+}
+
+.medras-btn-primary {
+  background-color: #0047DF;
+  color: #FFFFFF;
+  border: 1px solid #003CC0;
+  border-radius: 9999px;
+  box-shadow: 0 8px 20px -8px rgba(0, 71, 223, 0.45);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.medras-btn-primary:hover:not(:disabled) {
+  background-color: #0038B8;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px -8px rgba(0, 71, 223, 0.55);
+}
+
+.medras-btn:focus-visible,
+.medras-btn-primary:focus-visible,
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #0047DF;
+  outline-offset: 2px;
+}
+
+.editorial-italic {
+  font-family: var(--font-serif), Georgia, 'Times New Roman', serif;
+  font-style: italic;
+}
+
+.editorial-dots {
+  background-image: radial-gradient(rgba(23, 25, 31, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+[data-theme="dark"] .editorial-dots {
+  background-image: radial-gradient(rgba(234, 219, 248, 0.08) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+@keyframes medrasPulseSoft {
+  0%, 100% { transform: scale(1); opacity: 0.55; }
+  50% { transform: scale(1.06); opacity: 0.9; }
+}
+
+.orb-halo-breathe {
+  animation: medrasPulseSoft 3.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .orb-halo-breathe {
+    animation: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

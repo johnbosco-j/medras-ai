@@ -1,0 +1,61 @@
+{
+  "provider_status": "key_not_set",
+  "runs": [
+    {
+      "language": "en",
+      "model": "bulbul:v4-flash",
+      "speaker": "simran_en_customer",
+      "pace": 0.95,
+      "status": "provider_unavailable",
+      "speakable_chars": 246,
+      "segments_count": 1,
+      "ttfa_ms": null,
+      "total_ms": null,
+      "projected_cost_inr_if_live": 0.492,
+      "audio_file": null,
+      "speakable_text": "H b A 1 c: 6.9 percent and haemoglobin: 12.6 grams per deciliter, creatinine 1.1 milligrams per deciliter, e G F R 78 milliliters per minute, E C G and M R I normal. Follow-up on 5 December 2026 at 10:00 AM. Take Medicine A 500mg after breakfast."
+    },
+    {
+      "language": "en",
+      "model": "bulbul:v3",
+      "speaker": "ritu",
+      "pace": 0.95,
+      "status": "provider_unavailable",
+      "speakable_chars": 246,
+      "segments_count": 1,
+      "ttfa_ms": null,
+      "total_ms": null,
+      "projected_cost_inr_if_live": 0.738,
+      "audio_file": null,
+      "speakable_text": "H b A 1 c: 6.9 percent and haemoglobin: 12.6 grams per deciliter, creatinine 1.1 milligrams per deciliter, e G F R 78 milliliters per minute, E C G and M R I normal. Follow-up on 5 December 2026 at 10:00 AM. Take Medicine A 500mg after breakfast."
+    },
+    {
+      "language": "ta",
+      "model": "bulbul:v4-flash",
+      "speaker": "gokul_ta_narration",
+      "pace": 0.95,
+      "status": "provider_unavailable",
+      "speakable_chars": 281,
+      "segments_count": 1,
+      "ttfa_ms": null,
+      "total_ms": null,
+      "projected_cost_inr_if_live": 0.562,
+      "audio_file": null,
+      "speakable_text": "உங்கள் haemoglobin அளவு 12.6 grams per deciliter மற்றும் H b A 1 c 6.9 சதவீதம் ஆக உள்ளது. creatinine 1.1 milligrams per deciliter, e G F R 78 milliliters per minute. அடுத்த சந்திப்பு டிசம்பர் 5, 2026 காலை 10 மணிக்கு அன்று. Medicine A 500mg காலை உணவுக்குப் பிறகு எடுத்துக்கொள்ளவும்."
+    },
+    {
+      "language": "ta",
+      "model": "bulbul:v3",
+      "speaker": "priya",
+      "pace": 0.95,
+      "status": "provider_unavailable",
+      "speakable_chars": 281,
+      "segments_count": 1,
+      "ttfa_ms": null,
+      "total_ms": null,
+      "projected_cost_inr_if_live": 0.843,
+      "audio_file": null,
+      "speakable_text": "உங்கள் haemoglobin அளவு 12.6 grams per deciliter மற்றும் H b A 1 c 6.9 சதவீதம் ஆக உள்ளது. creatinine 1.1 milligrams per deciliter, e G F R 78 milliliters per minute. அடுத்த சந்திப்பு டிசம்பர் 5, 2026 காலை 10 மணிக்கு அன்று. Medicine A 500mg காலை உணவுக்குப் பிறகு எடுத்துக்கொள்ளவும்."
+    }
+  ]
+}

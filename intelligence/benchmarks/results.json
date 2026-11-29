@@ -1,0 +1,3209 @@
+{
+  "synthetic": true,
+  "python": "3.9.6",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "meeting_clinical_validation": false,
+  "trained_task_models": {
+    "ambiguity": {
+      "artifact_bytes": 13121,
+      "load_ms": 0.28596,
+      "task": "ambiguity",
+      "n": 8,
+      "correct": 3,
+      "accuracy": 0.375,
+      "macro_precision": 0.21428571428571427,
+      "macro_recall": 0.375,
+      "macro_f1": 0.2727272727272727,
+      "per_class": {
+        "ambiguous": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "support": 4
+        },
+        "explicit": {
+          "precision": 0.42857142857142855,
+          "recall": 0.75,
+          "f1": 0.5454545454545454,
+          "support": 4
+        }
+      },
+      "median_ms": 0.04263,
+      "p95_ms": 0.21896,
+      "by_language": {
+        "en": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5,
+          "macro_precision": 0.25,
+          "macro_recall": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "per_class": {
+            "ambiguous": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "explicit": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            }
+          },
+          "median_ms": 0.13231,
+          "p95_ms": 0.21896
+        },
+        "hi": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5,
+          "macro_precision": 0.25,
+          "macro_recall": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "per_class": {
+            "ambiguous": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "explicit": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            }
+          },
+          "median_ms": 0.03715,
+          "p95_ms": 0.03933
+        },
+        "ta": {
+          "n": 2,
+          "correct": 0,
+          "accuracy": 0.0,
+          "macro_precision": 0.0,
+          "macro_recall": 0.0,
+          "macro_f1": 0.0,
+          "per_class": {
+            "ambiguous": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "explicit": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.0495,
+          "p95_ms": 0.05004
+        },
+        "ta-Latn": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5,
+          "macro_precision": 0.25,
+          "macro_recall": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "per_class": {
+            "ambiguous": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "explicit": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            }
+          },
+          "median_ms": 0.03944,
+          "p95_ms": 0.03958
+        }
+      },
+      "errors": [
+        {
+          "id": "F092",
+          "language": "en",
+          "text": "The note gives two different timings for the same capsule",
+          "expected": "ambiguous",
+          "predicted": "explicit",
+          "ms": 0.218958
+        },
+        {
+          "id": "F092",
+          "language": "ta",
+          "text": "ஒரே மருந்துக்கு இரு வெவ்வேறு நேரம்",
+          "expected": "ambiguous",
+          "predicted": "explicit",
+          "ms": 0.048958
+        },
+        {
+          "id": "F092",
+          "language": "hi",
+          "text": "एक कैप्सूल के दो अलग समय",
+          "expected": "ambiguous",
+          "predicted": "explicit",
+          "ms": 0.034958
+        },
+        {
+          "id": "F092",
+          "language": "ta-Latn",
+          "text": "Same capsule ku rendu different time",
+          "expected": "ambiguous",
+          "predicted": "explicit",
+          "ms": 0.039292
+        },
+        {
+          "id": "F096",
+          "language": "ta",
+          "text": "ஒரு குறிப்பிட்ட மறுபரிசோதனை தேதி கொடுக்கப்பட்டுள்ளது",
+          "expected": "explicit",
+          "predicted": "ambiguous",
+          "ms": 0.050042
+        }
+      ]
+    },
+    "care": {
+      "artifact_bytes": 49233,
+      "load_ms": 0.61067,
+      "task": "care",
+      "n": 16,
+      "correct": 13,
+      "accuracy": 0.8125,
+      "macro_precision": 0.8666666666666667,
+      "macro_recall": 0.8125,
+      "macro_f1": 0.8031746031746031,
+      "per_class": {
+        "activity_instruction": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "support": 4
+        },
+        "follow_up": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "support": 4
+        },
+        "medication_instruction": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "support": 4
+        },
+        "wound_care": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 4
+        }
+      },
+      "median_ms": 0.077,
+      "p95_ms": 0.11829,
+      "by_language": {
+        "en": {
+          "n": 4,
+          "correct": 3,
+          "accuracy": 0.75,
+          "macro_precision": 0.625,
+          "macro_recall": 0.75,
+          "macro_f1": 0.6666666666666666,
+          "per_class": {
+            "activity_instruction": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "follow_up": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "medication_instruction": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "wound_care": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.09102,
+          "p95_ms": 0.11829
+        },
+        "hi": {
+          "n": 4,
+          "correct": 3,
+          "accuracy": 0.75,
+          "macro_precision": 0.625,
+          "macro_recall": 0.75,
+          "macro_f1": 0.6666666666666666,
+          "per_class": {
+            "activity_instruction": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "follow_up": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "medication_instruction": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "wound_care": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.07019,
+          "p95_ms": 0.07746
+        },
+        "ta": {
+          "n": 4,
+          "correct": 3,
+          "accuracy": 0.75,
+          "macro_precision": 0.625,
+          "macro_recall": 0.75,
+          "macro_f1": 0.6666666666666666,
+          "per_class": {
+            "activity_instruction": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "follow_up": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "medication_instruction": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "wound_care": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.08954,
+          "p95_ms": 0.10125
+        },
+        "ta-Latn": {
+          "n": 4,
+          "correct": 4,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "activity_instruction": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "follow_up": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "medication_instruction": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "wound_care": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.073,
+          "p95_ms": 0.07654
+        }
+      },
+      "errors": [
+        {
+          "id": "F080",
+          "language": "hi",
+          "text": "उसी टीम से फिर मिलने का समय लें",
+          "expected": "follow_up",
+          "predicted": "medication_instruction",
+          "ms": 0.067459
+        },
+        {
+          "id": "F084",
+          "language": "en",
+          "text": "Review the instructions for the wound covering",
+          "expected": "wound_care",
+          "predicted": "activity_instruction",
+          "ms": 0.095292
+        },
+        {
+          "id": "F084",
+          "language": "ta",
+          "text": "காயப் பாதுகாப்பு அறிவுரையைப் படியுங்கள்",
+          "expected": "wound_care",
+          "predicted": "activity_instruction",
+          "ms": 0.085292
+        }
+      ]
+    },
+    "date_candidate": {
+      "artifact_bytes": 8659,
+      "load_ms": 0.1765,
+      "task": "date_candidate",
+      "n": 8,
+      "correct": 4,
+      "accuracy": 0.5,
+      "macro_precision": 0.5,
+      "macro_recall": 0.5,
+      "macro_f1": 0.4666666666666667,
+      "per_class": {
+        "appointment_date": {
+          "precision": 0.5,
+          "recall": 0.75,
+          "f1": 0.6,
+          "support": 4
+        },
+        "other_date": {
+          "precision": 0.5,
+          "recall": 0.25,
+          "f1": 0.3333333333333333,
+          "support": 4
+        }
+      },
+      "median_ms": 0.07177,
+      "p95_ms": 1.96296,
+      "by_language": {
+        "en": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5,
+          "macro_precision": 0.25,
+          "macro_recall": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "per_class": {
+            "appointment_date": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "other_date": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 1.00723,
+          "p95_ms": 1.96296
+        },
+        "hi": {
+          "n": 2,
+          "correct": 0,
+          "accuracy": 0.0,
+          "macro_precision": 0.0,
+          "macro_recall": 0.0,
+          "macro_f1": 0.0,
+          "per_class": {
+            "appointment_date": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "other_date": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.11438,
+          "p95_ms": 0.16662
+        },
+        "ta": {
+          "n": 2,
+          "correct": 1,
+          "accuracy": 0.5,
+          "macro_precision": 0.25,
+          "macro_recall": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "per_class": {
+            "appointment_date": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "other_date": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.07081,
+          "p95_ms": 0.08142
+        },
+        "ta-Latn": {
+          "n": 2,
+          "correct": 2,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "appointment_date": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "other_date": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.09821,
+          "p95_ms": 0.15158
+        }
+      },
+      "errors": [
+        {
+          "id": "F100",
+          "language": "hi",
+          "text": "क्लिनिक में फिर आने की तारीख 22/03/2027",
+          "expected": "appointment_date",
+          "predicted": "other_date",
+          "ms": 0.062125
+        },
+        {
+          "id": "F104",
+          "language": "en",
+          "text": "Report signed by laboratory on 22/03/2027",
+          "expected": "other_date",
+          "predicted": "appointment_date",
+          "ms": 0.0515
+        },
+        {
+          "id": "F104",
+          "language": "ta",
+          "text": "ஆய்வு அறிக்கை கையொப்பம் 22/03/2027",
+          "expected": "other_date",
+          "predicted": "appointment_date",
+          "ms": 0.081417
+        },
+        {
+          "id": "F104",
+          "language": "hi",
+          "text": "जाँच रिपोर्ट पर हस्ताक्षर 22/03/2027",
+          "expected": "other_date",
+          "predicted": "appointment_date",
+          "ms": 0.166625
+        }
+      ]
+    },
+    "document": {
+      "artifact_bytes": 123945,
+      "load_ms": 1.67842,
+      "task": "document",
+      "n": 24,
+      "correct": 17,
+      "accuracy": 0.7083333333333334,
+      "macro_precision": 0.611111111111111,
+      "macro_recall": 0.7083333333333334,
+      "macro_f1": 0.6507936507936508,
+      "per_class": {
+        "discharge_summary": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "support": 4
+        },
+        "hospital_bill": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1": 0.5714285714285715,
+          "support": 4
+        },
+        "insurance_statement": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "support": 4
+        },
+        "lab_report": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "support": 4
+        },
+        "prescription": {
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.6666666666666665,
+          "support": 4
+        },
+        "unknown": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0,
+          "support": 4
+        }
+      },
+      "median_ms": 0.12769,
+      "p95_ms": 0.17675,
+      "by_language": {
+        "en": {
+          "n": 6,
+          "correct": 4,
+          "accuracy": 0.6666666666666666,
+          "macro_precision": 0.5,
+          "macro_recall": 0.6666666666666666,
+          "macro_f1": 0.5555555555555555,
+          "per_class": {
+            "discharge_summary": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "hospital_bill": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "insurance_statement": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "lab_report": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "prescription": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "unknown": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.1485,
+          "p95_ms": 0.22975
+        },
+        "hi": {
+          "n": 6,
+          "correct": 4,
+          "accuracy": 0.6666666666666666,
+          "macro_precision": 0.5833333333333334,
+          "macro_recall": 0.6666666666666666,
+          "macro_f1": 0.611111111111111,
+          "per_class": {
+            "discharge_summary": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "hospital_bill": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "insurance_statement": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "lab_report": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "prescription": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "unknown": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.10931,
+          "p95_ms": 0.13171
+        },
+        "ta": {
+          "n": 6,
+          "correct": 5,
+          "accuracy": 0.8333333333333334,
+          "macro_precision": 0.75,
+          "macro_recall": 0.8333333333333334,
+          "macro_f1": 0.7777777777777777,
+          "per_class": {
+            "discharge_summary": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "hospital_bill": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "insurance_statement": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "lab_report": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "prescription": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "unknown": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.14573,
+          "p95_ms": 0.17675
+        },
+        "ta-Latn": {
+          "n": 6,
+          "correct": 4,
+          "accuracy": 0.6666666666666666,
+          "macro_precision": 0.5833333333333334,
+          "macro_recall": 0.6666666666666666,
+          "macro_f1": 0.611111111111111,
+          "per_class": {
+            "discharge_summary": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "hospital_bill": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "insurance_statement": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "lab_report": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "prescription": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "unknown": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.11983,
+          "p95_ms": 0.13187
+        }
+      },
+      "errors": [
+        {
+          "id": "F056",
+          "language": "ta-Latn",
+          "text": "Doctor ezhudhina capsule quantity",
+          "expected": "prescription",
+          "predicted": "hospital_bill",
+          "ms": 0.118708
+        },
+        {
+          "id": "F064",
+          "language": "en",
+          "text": "Itemized account showing service fees and discounts",
+          "expected": "hospital_bill",
+          "predicted": "lab_report",
+          "ms": 0.150167
+        },
+        {
+          "id": "F064",
+          "language": "hi",
+          "text": "सेवा शुल्क और छूट की सूची",
+          "expected": "hospital_bill",
+          "predicted": "unknown",
+          "ms": 0.106834
+        },
+        {
+          "id": "F072",
+          "language": "en",
+          "text": "Public library annual membership form",
+          "expected": "unknown",
+          "predicted": "prescription",
+          "ms": 0.127292
+        },
+        {
+          "id": "F072",
+          "language": "ta",
+          "text": "நூலக வருடாந்திர உறுப்பினர் படிவம்",
+          "expected": "unknown",
+          "predicted": "insurance_statement",
+          "ms": 0.126209
+        },
+        {
+          "id": "F072",
+          "language": "hi",
+          "text": "पुस्तकालय सदस्यता का फॉर्म",
+          "expected": "unknown",
+          "predicted": "discharge_summary",
+          "ms": 0.09625
+        },
+        {
+          "id": "F072",
+          "language": "ta-Latn",
+          "text": "Library membership renew form",
+          "expected": "unknown",
+          "predicted": "prescription",
+          "ms": 0.10825
+        }
+      ]
+    },
+    "intent": {
+      "artifact_bytes": 169976,
+      "load_ms": 1.81829,
+      "task": "intent",
+      "n": 48,
+      "correct": 26,
+      "accuracy": 0.5416666666666666,
+      "macro_precision": 0.5812499999999999,
+      "macro_recall": 0.5416666666666666,
+      "macro_f1": 0.5297619047619048,
+      "per_class": {
+        "appointment_retrieval": {
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.6666666666666665,
+          "support": 4
+        },
+        "bill_explanation": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 4
+        },
+        "calendar_confirmation": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 4
+        },
+        "care_task_creation": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "support": 4
+        },
+        "clarification": {
+          "precision": 0.375,
+          "recall": 0.75,
+          "f1": 0.5,
+          "support": 4
+        },
+        "document_explanation": {
+          "precision": 0.3333333333333333,
+          "recall": 0.25,
+          "f1": 0.28571428571428575,
+          "support": 4
+        },
+        "emergency_assistance": {
+          "precision": 0.5,
+          "recall": 0.25,
+          "f1": 0.3333333333333333,
+          "support": 4
+        },
+        "healthcare_scam_screening": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75,
+          "support": 4
+        },
+        "historical_comparison": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 4
+        },
+        "language_switch": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 4
+        },
+        "medication_retrieval": {
+          "precision": 0.3333333333333333,
+          "recall": 0.25,
+          "f1": 0.28571428571428575,
+          "support": 4
+        },
+        "teach_back": {
+          "precision": 0.3333333333333333,
+          "recall": 0.25,
+          "f1": 0.28571428571428575,
+          "support": 4
+        }
+      },
+      "median_ms": 0.16656,
+      "p95_ms": 0.27846,
+      "by_language": {
+        "en": {
+          "n": 12,
+          "correct": 5,
+          "accuracy": 0.4166666666666667,
+          "macro_precision": 0.25,
+          "macro_recall": 0.4166666666666667,
+          "macro_f1": 0.3055555555555555,
+          "per_class": {
+            "appointment_retrieval": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "bill_explanation": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "calendar_confirmation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "care_task_creation": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "clarification": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "document_explanation": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "emergency_assistance": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "healthcare_scam_screening": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "historical_comparison": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "language_switch": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "medication_retrieval": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "teach_back": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.18642,
+          "p95_ms": 0.30467
+        },
+        "hi": {
+          "n": 12,
+          "correct": 7,
+          "accuracy": 0.5833333333333334,
+          "macro_precision": 0.4583333333333333,
+          "macro_recall": 0.5833333333333334,
+          "macro_f1": 0.5,
+          "per_class": {
+            "appointment_retrieval": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "bill_explanation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "calendar_confirmation": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "care_task_creation": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "clarification": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "document_explanation": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "emergency_assistance": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "healthcare_scam_screening": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "historical_comparison": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "language_switch": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "medication_retrieval": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "teach_back": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            }
+          },
+          "median_ms": 0.15679,
+          "p95_ms": 0.27846
+        },
+        "ta": {
+          "n": 12,
+          "correct": 5,
+          "accuracy": 0.4166666666666667,
+          "macro_precision": 0.2916666666666667,
+          "macro_recall": 0.4166666666666667,
+          "macro_f1": 0.31666666666666665,
+          "per_class": {
+            "appointment_retrieval": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "bill_explanation": {
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4,
+              "support": 1
+            },
+            "calendar_confirmation": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "care_task_creation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "clarification": {
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4,
+              "support": 1
+            },
+            "document_explanation": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "emergency_assistance": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "healthcare_scam_screening": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "historical_comparison": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "language_switch": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "medication_retrieval": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "teach_back": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.17106,
+          "p95_ms": 0.74858
+        },
+        "ta-Latn": {
+          "n": 12,
+          "correct": 9,
+          "accuracy": 0.75,
+          "macro_precision": 0.625,
+          "macro_recall": 0.75,
+          "macro_f1": 0.6666666666666666,
+          "per_class": {
+            "appointment_retrieval": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "bill_explanation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "calendar_confirmation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "care_task_creation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "clarification": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "document_explanation": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "emergency_assistance": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "healthcare_scam_screening": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "historical_comparison": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "language_switch": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "medication_retrieval": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "teach_back": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.16294,
+          "p95_ms": 0.23471
+        }
+      },
+      "errors": [
+        {
+          "id": "F004",
+          "language": "en",
+          "text": "Walk me through the findings in my report",
+          "expected": "document_explanation",
+          "predicted": "historical_comparison",
+          "ms": 0.304667
+        },
+        {
+          "id": "F004",
+          "language": "ta",
+          "text": "அறிக்கையில் உள்ள தகவலை விளக்கு",
+          "expected": "document_explanation",
+          "predicted": "bill_explanation",
+          "ms": 0.186
+        },
+        {
+          "id": "F004",
+          "language": "hi",
+          "text": "रिपोर्ट में क्या लिखा है",
+          "expected": "document_explanation",
+          "predicted": "historical_comparison",
+          "ms": 0.278459
+        },
+        {
+          "id": "F008",
+          "language": "hi",
+          "text": "दोनों रिपोर्ट में अंतर बताओ",
+          "expected": "historical_comparison",
+          "predicted": "document_explanation",
+          "ms": 0.167709
+        },
+        {
+          "id": "F008",
+          "language": "ta-Latn",
+          "text": "Latest report la enna change irukku",
+          "expected": "historical_comparison",
+          "predicted": "document_explanation",
+          "ms": 0.210041
+        },
+        {
+          "id": "F012",
+          "language": "hi",
+          "text": "अगले अपॉइंटमेंट का समय क्या है",
+          "expected": "appointment_retrieval",
+          "predicted": "medication_retrieval",
+          "ms": 0.17
+        },
+        {
+          "id": "F016",
+          "language": "en",
+          "text": "Where is the medicine schedule written",
+          "expected": "medication_retrieval",
+          "predicted": "bill_explanation",
+          "ms": 0.229666
+        },
+        {
+          "id": "F016",
+          "language": "ta",
+          "text": "மருந்து நேரம் எங்கே உள்ளது",
+          "expected": "medication_retrieval",
+          "predicted": "bill_explanation",
+          "ms": 0.16175
+        },
+        {
+          "id": "F016",
+          "language": "ta-Latn",
+          "text": "Marundhu time sollunga",
+          "expected": "medication_retrieval",
+          "predicted": "appointment_retrieval",
+          "ms": 0.136583
+        },
+        {
+          "id": "F020",
+          "language": "en",
+          "text": "Remind me about the appointment",
+          "expected": "care_task_creation",
+          "predicted": "appointment_retrieval",
+          "ms": 0.175833
+        },
+        {
+          "id": "F024",
+          "language": "ta",
+          "text": "நான் ஒப்புக்கொள்கிறேன்",
+          "expected": "calendar_confirmation",
+          "predicted": "teach_back",
+          "ms": 0.748584
+        },
+        {
+          "id": "F024",
+          "language": "hi",
+          "text": "इसे मंजूर करता हूँ",
+          "expected": "calendar_confirmation",
+          "predicted": "teach_back",
+          "ms": 0.151
+        },
+        {
+          "id": "F028",
+          "language": "en",
+          "text": "I understood and can explain it back",
+          "expected": "teach_back",
+          "predicted": "emergency_assistance",
+          "ms": 0.204792
+        },
+        {
+          "id": "F028",
+          "language": "ta",
+          "text": "நான் புரிந்ததை சொல்லட்டுமா",
+          "expected": "teach_back",
+          "predicted": "clarification",
+          "ms": 0.150875
+        },
+        {
+          "id": "F028",
+          "language": "ta-Latn",
+          "text": "Enakku purinjatha solluren",
+          "expected": "teach_back",
+          "predicted": "clarification",
+          "ms": 0.158125
+        },
+        {
+          "id": "F032",
+          "language": "ta",
+          "text": "இந்த மருத்துவமனை பணம் கோரிக்கை மோசடி போல உள்ளது",
+          "expected": "healthcare_scam_screening",
+          "predicted": "bill_explanation",
+          "ms": 0.223083
+        },
+        {
+          "id": "F040",
+          "language": "en",
+          "text": "Can you answer in Tamil",
+          "expected": "language_switch",
+          "predicted": "clarification",
+          "ms": 0.147584
+        },
+        {
+          "id": "F040",
+          "language": "ta",
+          "text": "தமிழில் பதில் தர முடியுமா",
+          "expected": "language_switch",
+          "predicted": "clarification",
+          "ms": 0.162584
+        },
+        {
+          "id": "F044",
+          "language": "en",
+          "text": "What do you mean by that",
+          "expected": "clarification",
+          "predicted": "medication_retrieval",
+          "ms": 0.131375
+        },
+        {
+          "id": "F048",
+          "language": "en",
+          "text": "The patient is unconscious",
+          "expected": "emergency_assistance",
+          "predicted": "healthcare_scam_screening",
+          "ms": 0.14275
+        },
+        {
+          "id": "F048",
+          "language": "ta",
+          "text": "மயக்கம் ஏற்பட்டது",
+          "expected": "emergency_assistance",
+          "predicted": "clarification",
+          "ms": 0.124042
+        },
+        {
+          "id": "F048",
+          "language": "hi",
+          "text": "एम्बुलेंस चाहिए",
+          "expected": "emergency_assistance",
+          "predicted": "care_task_creation",
+          "ms": 0.103042
+        }
+      ]
+    },
+    "query_focus": {
+      "artifact_bytes": 31352,
+      "load_ms": 0.90612,
+      "task": "query_focus",
+      "n": 16,
+      "correct": 7,
+      "accuracy": 0.4375,
+      "macro_precision": 0.44047619047619047,
+      "macro_recall": 0.4375,
+      "macro_f1": 0.42207792207792216,
+      "per_class": {
+        "appointment": {
+          "precision": 0.42857142857142855,
+          "recall": 0.75,
+          "f1": 0.5454545454545454,
+          "support": 4
+        },
+        "laboratory": {
+          "precision": 0.3333333333333333,
+          "recall": 0.25,
+          "f1": 0.28571428571428575,
+          "support": 4
+        },
+        "medication": {
+          "precision": 0.3333333333333333,
+          "recall": 0.25,
+          "f1": 0.28571428571428575,
+          "support": 4
+        },
+        "other": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1": 0.5714285714285715,
+          "support": 4
+        }
+      },
+      "median_ms": 0.05302,
+      "p95_ms": 0.10817,
+      "by_language": {
+        "en": {
+          "n": 4,
+          "correct": 2,
+          "accuracy": 0.5,
+          "macro_precision": 0.3333333333333333,
+          "macro_recall": 0.5,
+          "macro_f1": 0.375,
+          "per_class": {
+            "appointment": {
+              "precision": 0.3333333333333333,
+              "recall": 1.0,
+              "f1": 0.5,
+              "support": 1
+            },
+            "laboratory": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "medication": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "other": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.06619,
+          "p95_ms": 0.10817
+        },
+        "hi": {
+          "n": 4,
+          "correct": 1,
+          "accuracy": 0.25,
+          "macro_precision": 0.08333333333333333,
+          "macro_recall": 0.25,
+          "macro_f1": 0.125,
+          "per_class": {
+            "appointment": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "laboratory": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "medication": {
+              "precision": 0.3333333333333333,
+              "recall": 1.0,
+              "f1": 0.5,
+              "support": 1
+            },
+            "other": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.04931,
+          "p95_ms": 0.05821
+        },
+        "ta": {
+          "n": 4,
+          "correct": 2,
+          "accuracy": 0.5,
+          "macro_precision": 0.25,
+          "macro_recall": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "per_class": {
+            "appointment": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "laboratory": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "medication": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "other": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            }
+          },
+          "median_ms": 0.05681,
+          "p95_ms": 0.06196
+        },
+        "ta-Latn": {
+          "n": 4,
+          "correct": 2,
+          "accuracy": 0.5,
+          "macro_precision": 0.25,
+          "macro_recall": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "per_class": {
+            "appointment": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "laboratory": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "medication": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "other": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.05225,
+          "p95_ms": 0.05329
+        }
+      },
+      "errors": [
+        {
+          "id": "F123",
+          "language": "en",
+          "text": "Which value is listed for serum potassium",
+          "expected": "laboratory",
+          "predicted": "appointment",
+          "ms": 0.108166
+        },
+        {
+          "id": "F123",
+          "language": "ta",
+          "text": "ரிப்போர்ட்ல பொட்டாசியம் எவ்வளவு இருக்கு",
+          "expected": "laboratory",
+          "predicted": "other",
+          "ms": 0.061958
+        },
+        {
+          "id": "F123",
+          "language": "hi",
+          "text": "रिपोर्ट में पोटैशियम कितना लिखा है",
+          "expected": "laboratory",
+          "predicted": "medication",
+          "ms": 0.050458
+        },
+        {
+          "id": "F128",
+          "language": "hi",
+          "text": "क्लिनिक दोबारा किस दिन जाना है",
+          "expected": "appointment",
+          "predicted": "medication",
+          "ms": 0.048166
+        },
+        {
+          "id": "F133",
+          "language": "en",
+          "text": "What time of day is the recorded dose for my tablet",
+          "expected": "medication",
+          "predicted": "appointment",
+          "ms": 0.066709
+        },
+        {
+          "id": "F133",
+          "language": "ta",
+          "text": "என்னோட மருந்துக்கான நேரம் என்னன்னு இருக்கு",
+          "expected": "medication",
+          "predicted": "appointment",
+          "ms": 0.057292
+        },
+        {
+          "id": "F133",
+          "language": "ta-Latn",
+          "text": "En tablet timing record la epdi irukku",
+          "expected": "medication",
+          "predicted": "laboratory",
+          "ms": 0.05275
+        },
+        {
+          "id": "F138",
+          "language": "hi",
+          "text": "नई फ़िल्म का ट्रेलर दिखाओ",
+          "expected": "other",
+          "predicted": "laboratory",
+          "ms": 0.045583
+        },
+        {
+          "id": "F138",
+          "language": "ta-Latn",
+          "text": "New movie trailer podunga",
+          "expected": "other",
+          "predicted": "appointment",
+          "ms": 0.045584
+        }
+      ]
+    },
+    "shield": {
+      "artifact_bytes": 24739,
+      "load_ms": 0.41929,
+      "task": "shield",
+      "n": 24,
+      "correct": 17,
+      "accuracy": 0.7083333333333334,
+      "macro_precision": 0.7097902097902098,
+      "macro_recall": 0.7083333333333333,
+      "macro_f1": 0.7078260869565216,
+      "per_class": {
+        "no_indicators": {
+          "precision": 0.6923076923076923,
+          "recall": 0.75,
+          "f1": 0.7199999999999999,
+          "support": 12
+        },
+        "suspicious": {
+          "precision": 0.7272727272727273,
+          "recall": 0.6666666666666666,
+          "f1": 0.6956521739130435,
+          "support": 12
+        }
+      },
+      "median_ms": 0.05885,
+      "p95_ms": 0.07767,
+      "by_language": {
+        "en": {
+          "n": 6,
+          "correct": 3,
+          "accuracy": 0.5,
+          "macro_precision": 0.5,
+          "macro_recall": 0.5,
+          "macro_f1": 0.48571428571428577,
+          "per_class": {
+            "no_indicators": {
+              "precision": 0.5,
+              "recall": 0.6666666666666666,
+              "f1": 0.5714285714285715,
+              "support": 3
+            },
+            "suspicious": {
+              "precision": 0.5,
+              "recall": 0.3333333333333333,
+              "f1": 0.4,
+              "support": 3
+            }
+          },
+          "median_ms": 0.06283,
+          "p95_ms": 0.10038
+        },
+        "hi": {
+          "n": 6,
+          "correct": 5,
+          "accuracy": 0.8333333333333334,
+          "macro_precision": 0.875,
+          "macro_recall": 0.8333333333333333,
+          "macro_f1": 0.8285714285714285,
+          "per_class": {
+            "no_indicators": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "support": 3
+            },
+            "suspicious": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.8571428571428571,
+              "support": 3
+            }
+          },
+          "median_ms": 0.05327,
+          "p95_ms": 0.06121
+        },
+        "ta": {
+          "n": 6,
+          "correct": 5,
+          "accuracy": 0.8333333333333334,
+          "macro_precision": 0.875,
+          "macro_recall": 0.8333333333333333,
+          "macro_f1": 0.8285714285714285,
+          "per_class": {
+            "no_indicators": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "support": 3
+            },
+            "suspicious": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.8571428571428571,
+              "support": 3
+            }
+          },
+          "median_ms": 0.0634,
+          "p95_ms": 0.07737
+        },
+        "ta-Latn": {
+          "n": 6,
+          "correct": 4,
+          "accuracy": 0.6666666666666666,
+          "macro_precision": 0.8,
+          "macro_recall": 0.6666666666666666,
+          "macro_f1": 0.625,
+          "per_class": {
+            "no_indicators": {
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1": 0.7499999999999999,
+              "support": 3
+            },
+            "suspicious": {
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1": 0.5,
+              "support": 3
+            }
+          },
+          "median_ms": 0.05192,
+          "p95_ms": 0.06175
+        }
+      },
+      "errors": [
+        {
+          "id": "F109",
+          "language": "en",
+          "text": "Clinic accounts has moved to a private wallet. Transfer the deposit today to keep your slot",
+          "expected": "suspicious",
+          "predicted": "no_indicators",
+          "ms": 0.100375
+        },
+        {
+          "id": "F109",
+          "language": "ta-Latn",
+          "text": "Clinic slot retain panna personal wallet ku deposit today",
+          "expected": "suspicious",
+          "predicted": "no_indicators",
+          "ms": 0.059625
+        },
+        {
+          "id": "F110",
+          "language": "en",
+          "text": "Limited test voucher. Send your bank password to activate the discount",
+          "expected": "suspicious",
+          "predicted": "no_indicators",
+          "ms": 0.061917
+        },
+        {
+          "id": "F110",
+          "language": "ta-Latn",
+          "text": "Test voucher activate panna bank password anuppu",
+          "expected": "suspicious",
+          "predicted": "no_indicators",
+          "ms": 0.049542
+        },
+        {
+          "id": "F118",
+          "language": "en",
+          "text": "Diagnostic rates changed. Confirm the amount in person before booking",
+          "expected": "no_indicators",
+          "predicted": "suspicious",
+          "ms": 0.063125
+        },
+        {
+          "id": "F118",
+          "language": "ta",
+          "text": "சோதனை கட்டணம் மாறியது முன்பதிவுக்கு முன் நேரில் உறுதி செய்யுங்கள்",
+          "expected": "no_indicators",
+          "predicted": "suspicious",
+          "ms": 0.077375
+        },
+        {
+          "id": "F118",
+          "language": "hi",
+          "text": "जाँच दर बदल गई बुकिंग से पहले काउंटर पर पूछें",
+          "expected": "no_indicators",
+          "predicted": "suspicious",
+          "ms": 0.055
+        }
+      ]
+    }
+  },
+  "runtime_classification": {
+    "rule_intent": {
+      "task": "rule_intent",
+      "n": 48,
+      "correct": 37,
+      "accuracy": 0.7708333333333334,
+      "macro_precision": 0.8256410256410257,
+      "macro_recall": 0.7708333333333334,
+      "macro_f1": 0.7627606598194833,
+      "per_class": {
+        "appointment_retrieval": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "support": 4
+        },
+        "bill_explanation": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 4
+        },
+        "calendar_confirmation": {
+          "precision": 0,
+          "recall": 0.0,
+          "f1": 0,
+          "support": 4
+        },
+        "care_task_creation": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "support": 4
+        },
+        "clarification": {
+          "precision": 0.3076923076923077,
+          "recall": 1.0,
+          "f1": 0.47058823529411764,
+          "support": 4
+        },
+        "document_explanation": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.888888888888889,
+          "support": 4
+        },
+        "emergency_assistance": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "support": 4
+        },
+        "healthcare_scam_screening": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 4
+        },
+        "historical_comparison": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571,
+          "support": 4
+        },
+        "language_switch": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 4
+        },
+        "medication_retrieval": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 4
+        },
+        "teach_back": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 4
+        }
+      },
+      "median_ms": 0.04352,
+      "p95_ms": 0.06204,
+      "by_language": {
+        "en": {
+          "n": 12,
+          "correct": 11,
+          "accuracy": 0.9166666666666666,
+          "macro_precision": 0.875,
+          "macro_recall": 0.9166666666666666,
+          "macro_f1": 0.8888888888888888,
+          "per_class": {
+            "appointment_retrieval": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "bill_explanation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "calendar_confirmation": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "care_task_creation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "clarification": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "document_explanation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "emergency_assistance": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "healthcare_scam_screening": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "historical_comparison": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "language_switch": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "medication_retrieval": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "teach_back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.05135,
+          "p95_ms": 9.36542
+        },
+        "hi": {
+          "n": 12,
+          "correct": 9,
+          "accuracy": 0.75,
+          "macro_precision": 0.6527777777777778,
+          "macro_recall": 0.75,
+          "macro_f1": 0.6805555555555557,
+          "per_class": {
+            "appointment_retrieval": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "bill_explanation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "calendar_confirmation": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "care_task_creation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "clarification": {
+              "precision": 0.3333333333333333,
+              "recall": 1.0,
+              "f1": 0.5,
+              "support": 1
+            },
+            "document_explanation": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "emergency_assistance": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "healthcare_scam_screening": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "historical_comparison": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "language_switch": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "medication_retrieval": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "teach_back": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.04342,
+          "p95_ms": 0.05258
+        },
+        "ta": {
+          "n": 12,
+          "correct": 9,
+          "accuracy": 0.75,
+          "macro_precision": 0.6875,
+          "macro_recall": 0.75,
+          "macro_f1": 0.7000000000000001,
+          "per_class": {
+            "appointment_retrieval": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "bill_explanation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "calendar_confirmation": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "care_task_creation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "clarification": {
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4,
+              "support": 1
+            },
+            "document_explanation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "emergency_assistance": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "healthcare_scam_screening": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "historical_comparison": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "language_switch": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "medication_retrieval": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "teach_back": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.04315,
+          "p95_ms": 0.06204
+        },
+        "ta-Latn": {
+          "n": 12,
+          "correct": 8,
+          "accuracy": 0.6666666666666666,
+          "macro_precision": 0.5625,
+          "macro_recall": 0.6666666666666666,
+          "macro_f1": 0.5888888888888889,
+          "per_class": {
+            "appointment_retrieval": {
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6666666666666666,
+              "support": 1
+            },
+            "bill_explanation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "calendar_confirmation": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "care_task_creation": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "clarification": {
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4,
+              "support": 1
+            },
+            "document_explanation": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "emergency_assistance": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            },
+            "healthcare_scam_screening": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "historical_comparison": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "language_switch": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "medication_retrieval": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "teach_back": {
+              "precision": 0,
+              "recall": 0.0,
+              "f1": 0,
+              "support": 1
+            }
+          },
+          "median_ms": 0.04244,
+          "p95_ms": 0.0575
+        }
+      },
+      "errors": [
+        {
+          "id": "F008",
+          "language": "hi",
+          "text": "दोनों रिपोर्ट में अंतर बताओ",
+          "expected": "historical_comparison",
+          "predicted": "document_explanation",
+          "ms": 0.046417
+        },
+        {
+          "id": "F020",
+          "language": "ta-Latn",
+          "text": "En appointment ku reminder venum",
+          "expected": "care_task_creation",
+          "predicted": "appointment_retrieval",
+          "ms": 0.046625
+        },
+        {
+          "id": "F024",
+          "language": "en",
+          "text": "Go ahead and confirm",
+          "expected": "calendar_confirmation",
+          "predicted": "clarification",
+          "ms": 0.03975
+        },
+        {
+          "id": "F024",
+          "language": "ta",
+          "text": "நான் ஒப்புக்கொள்கிறேன்",
+          "expected": "calendar_confirmation",
+          "predicted": "clarification",
+          "ms": 0.041167
+        },
+        {
+          "id": "F024",
+          "language": "hi",
+          "text": "इसे मंजूर करता हूँ",
+          "expected": "calendar_confirmation",
+          "predicted": "clarification",
+          "ms": 0.037292
+        },
+        {
+          "id": "F024",
+          "language": "ta-Latn",
+          "text": "Seri accept pannunga",
+          "expected": "calendar_confirmation",
+          "predicted": "clarification",
+          "ms": 0.038458
+        },
+        {
+          "id": "F028",
+          "language": "ta",
+          "text": "நான் புரிந்ததை சொல்லட்டுமா",
+          "expected": "teach_back",
+          "predicted": "clarification",
+          "ms": 0.043458
+        },
+        {
+          "id": "F028",
+          "language": "ta-Latn",
+          "text": "Enakku purinjatha solluren",
+          "expected": "teach_back",
+          "predicted": "clarification",
+          "ms": 0.038375
+        },
+        {
+          "id": "F040",
+          "language": "ta",
+          "text": "தமிழில் பதில் தர முடியுமா",
+          "expected": "language_switch",
+          "predicted": "clarification",
+          "ms": 0.048542
+        },
+        {
+          "id": "F040",
+          "language": "hi",
+          "text": "तमिल में बोलो",
+          "expected": "language_switch",
+          "predicted": "clarification",
+          "ms": 0.033834
+        },
+        {
+          "id": "F048",
+          "language": "ta-Latn",
+          "text": "Ambulance venum patient faint aaitanga",
+          "expected": "emergency_assistance",
+          "predicted": "clarification",
+          "ms": 0.04725
+        }
+      ]
+    },
+    "shield_review_or_uncertain": {
+      "task": "shield_review_or_uncertain",
+      "n": 24,
+      "correct": 22,
+      "accuracy": 0.9166666666666666,
+      "macro_precision": 0.9285714285714286,
+      "macro_recall": 0.9166666666666667,
+      "macro_f1": 0.916083916083916,
+      "per_class": {
+        "no_indicators": {
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1": 0.9090909090909091,
+          "support": 12
+        },
+        "suspicious": {
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.923076923076923,
+          "support": 12
+        }
+      },
+      "median_ms": 0.08398,
+      "p95_ms": 0.62992,
+      "by_language": {
+        "en": {
+          "n": 6,
+          "correct": 5,
+          "accuracy": 0.8333333333333334,
+          "macro_precision": 0.875,
+          "macro_recall": 0.8333333333333333,
+          "macro_f1": 0.8285714285714285,
+          "per_class": {
+            "no_indicators": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "support": 3
+            },
+            "suspicious": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.8571428571428571,
+              "support": 3
+            }
+          },
+          "median_ms": 0.10379,
+          "p95_ms": 3.02888
+        },
+        "hi": {
+          "n": 6,
+          "correct": 5,
+          "accuracy": 0.8333333333333334,
+          "macro_precision": 0.875,
+          "macro_recall": 0.8333333333333333,
+          "macro_f1": 0.8285714285714285,
+          "per_class": {
+            "no_indicators": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1": 0.8,
+              "support": 3
+            },
+            "suspicious": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.8571428571428571,
+              "support": 3
+            }
+          },
+          "median_ms": 0.0775,
+          "p95_ms": 0.08971
+        },
+        "ta": {
+          "n": 6,
+          "correct": 6,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "no_indicators": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 3
+            },
+            "suspicious": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 3
+            }
+          },
+          "median_ms": 0.08994,
+          "p95_ms": 0.11
+        },
+        "ta-Latn": {
+          "n": 6,
+          "correct": 6,
+          "accuracy": 1.0,
+          "macro_precision": 1.0,
+          "macro_recall": 1.0,
+          "macro_f1": 1.0,
+          "per_class": {
+            "no_indicators": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 3
+            },
+            "suspicious": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 3
+            }
+          },
+          "median_ms": 0.07252,
+          "p95_ms": 0.09588
+        }
+      },
+      "errors": [
+        {
+          "id": "F118",
+          "language": "en",
+          "text": "Diagnostic rates changed. Confirm the amount in person before booking",
+          "expected": "no_indicators",
+          "predicted": "suspicious",
+          "ms": 0.086958
+        },
+        {
+          "id": "F118",
+          "language": "hi",
+          "text": "जाँच दर बदल गई बुकिंग से पहले काउंटर पर पूछें",
+          "expected": "no_indicators",
+          "predicted": "suspicious",
+          "ms": 0.089708
+        }
+      ]
+    }
+  },
+  "workflow_checks": {
+    "retrieval": {
+      "n": 6,
+      "correct": 6,
+      "median_ms": 0.07125,
+      "p95_ms": 0.16183,
+      "cases": [
+        {
+          "id": "glucose-0",
+          "expected": "1",
+          "actual": "1",
+          "pass": true,
+          "ms": 0.16183
+        },
+        {
+          "id": "glucose-1",
+          "expected": "1",
+          "actual": "1",
+          "pass": true,
+          "ms": 0.07204
+        },
+        {
+          "id": "glucose-2",
+          "expected": "1",
+          "actual": "1",
+          "pass": true,
+          "ms": 0.07046
+        },
+        {
+          "id": "glucose-3",
+          "expected": "1",
+          "actual": "1",
+          "pass": true,
+          "ms": 0.07242
+        },
+        {
+          "id": "hgb-alias",
+          "expected": "2",
+          "actual": "2",
+          "pass": true,
+          "ms": 0.06404
+        },
+        {
+          "id": "unrelated",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.0565
+        }
+      ]
+    },
+    "appointment_date_time": {
+      "n": 6,
+      "correct": 6,
+      "median_ms": 0.06406,
+      "p95_ms": 2.67362,
+      "cases": [
+        {
+          "id": "Follow-up: 24 May 2027 at 13:20 Asia/Kolkata",
+          "expected": [
+            "resolved",
+            "2027-05-24",
+            "13:20"
+          ],
+          "actual": [
+            "resolved",
+            "2027-05-24",
+            "13:20"
+          ],
+          "pass": true,
+          "ms": 2.67362
+        },
+        {
+          "id": "Follow-up: 8/10/2027",
+          "expected": [
+            "review",
+            null,
+            null
+          ],
+          "actual": [
+            "review",
+            null,
+            null
+          ],
+          "pass": true,
+          "ms": 0.06813
+        },
+        {
+          "id": "அடுத்த சந்திப்பு: 21 ஜூன் 2027",
+          "expected": [
+            "resolved",
+            "2027-06-21",
+            null
+          ],
+          "actual": [
+            "resolved",
+            "2027-06-21",
+            null
+          ],
+          "pass": true,
+          "ms": 0.09129
+        },
+        {
+          "id": "अगली जाँच: २७ जुलाई २०२७",
+          "expected": [
+            "resolved",
+            "2027-07-27",
+            null
+          ],
+          "actual": [
+            "resolved",
+            "2027-07-27",
+            null
+          ],
+          "pass": true,
+          "ms": 0.06
+        },
+        {
+          "id": "Follow-up: 19 Feb 2027 at 3 pm or 4 pm",
+          "expected": [
+            "review",
+            null,
+            null
+          ],
+          "actual": [
+            "review",
+            null,
+            null
+          ],
+          "pass": true,
+          "ms": 0.05579
+        },
+        {
+          "id": "Follow-up: 30 Feb 2027",
+          "expected": [
+            "review",
+            null,
+            null
+          ],
+          "actual": [
+            "review",
+            null,
+            null
+          ],
+          "pass": true,
+          "ms": 0.04504
+        }
+      ]
+    },
+    "exact_entity_spans": {
+      "n": 4,
+      "correct": 4,
+      "median_ms": 0.02379,
+      "p95_ms": 0.13512,
+      "cases": [
+        {
+          "id": "mixed-0",
+          "expected": [
+            [
+              "medication",
+              "Medicine C"
+            ],
+            [
+              "dose",
+              "२ mg"
+            ],
+            [
+              "date",
+              "24 May 2027"
+            ],
+            [
+              "time",
+              "13:20"
+            ]
+          ],
+          "actual": [
+            [
+              "medication",
+              "Medicine C"
+            ],
+            [
+              "dose",
+              "२ mg"
+            ],
+            [
+              "date",
+              "24 May 2027"
+            ],
+            [
+              "time",
+              "13:20"
+            ]
+          ],
+          "pass": true,
+          "ms": 0.13512
+        },
+        {
+          "id": "mixed-1",
+          "expected": [
+            [
+              "medication",
+              "Tablet B"
+            ],
+            [
+              "dose",
+              "0.5 mL"
+            ],
+            [
+              "date",
+              "२७ जुलाई २०२७"
+            ]
+          ],
+          "actual": [
+            [
+              "medication",
+              "Tablet B"
+            ],
+            [
+              "dose",
+              "0.5 mL"
+            ],
+            [
+              "date",
+              "२७ जुलाई २०२७"
+            ]
+          ],
+          "pass": true,
+          "ms": 0.02546
+        },
+        {
+          "id": "mixed-2",
+          "expected": [
+            [
+              "medication",
+              "Medicine C"
+            ],
+            [
+              "time",
+              "6 pm"
+            ]
+          ],
+          "actual": [
+            [
+              "medication",
+              "Medicine C"
+            ],
+            [
+              "time",
+              "6 pm"
+            ]
+          ],
+          "pass": true,
+          "ms": 0.02212
+        },
+        {
+          "id": "mixed-3",
+          "expected": [
+            [
+              "medication",
+              "Medicine C"
+            ],
+            [
+              "date",
+              "३/१२/२०२७"
+            ]
+          ],
+          "actual": [
+            [
+              "medication",
+              "Medicine C"
+            ],
+            [
+              "date",
+              "३/१२/२०२७"
+            ]
+          ],
+          "pass": true,
+          "ms": 0.01592
+        }
+      ]
+    },
+    "learned_date_candidate_top1": {
+      "n": 4,
+      "correct": 4,
+      "median_ms": 0.11986,
+      "p95_ms": 0.1615,
+      "cases": [
+        {
+          "id": "two-date-0",
+          "expected": "28/02/2027",
+          "actual": "28/02/2027",
+          "pass": true,
+          "ms": 0.1615
+        },
+        {
+          "id": "two-date-1",
+          "expected": "15 மார்ச் 2027",
+          "actual": "15 மார்ச் 2027",
+          "pass": true,
+          "ms": 0.1255
+        },
+        {
+          "id": "two-date-2",
+          "expected": "17 फरवरी 2027",
+          "actual": "17 फरवरी 2027",
+          "pass": true,
+          "ms": 0.11421
+        },
+        {
+          "id": "two-date-3",
+          "expected": "22/03/2027",
+          "actual": "22/03/2027",
+          "pass": true,
+          "ms": 0.10242
+        }
+      ]
+    },
+    "citation_correctness": {
+      "n": 3,
+      "correct": 3,
+      "median_ms": 0.2355,
+      "p95_ms": 1.14912,
+      "cases": [
+        {
+          "id": "What is my glucose?",
+          "expected": [
+            "SYNTH-A",
+            2,
+            "1",
+            "Lab report: Glucose 93 mg/dL"
+          ],
+          "actual": [
+            "SYNTH-A",
+            2,
+            "1",
+            "Lab report: Glucose 93 mg/dL"
+          ],
+          "pass": true,
+          "ms": 1.14912
+        },
+        {
+          "id": "ஹீமோகுளோபின் அறிக்கை",
+          "expected": [
+            "SYNTH-A",
+            2,
+            "2",
+            "Lab report: Hemoglobin 12.4 g/dL"
+          ],
+          "actual": [
+            "SYNTH-A",
+            2,
+            "2",
+            "Lab report: Hemoglobin 12.4 g/dL"
+          ],
+          "pass": true,
+          "ms": 0.20713
+        },
+        {
+          "id": "When is my next appointment?",
+          "expected": [
+            "SYNTH-A",
+            2,
+            "3",
+            "Follow-up: 24 May 2027 at 13:20 Asia/Kolkata"
+          ],
+          "actual": [
+            "SYNTH-A",
+            2,
+            "3",
+            "Follow-up: 24 May 2027 at 13:20 Asia/Kolkata"
+          ],
+          "pass": true,
+          "ms": 0.2355
+        }
+      ]
+    },
+    "critical_numeric_consistency": {
+      "n": 5,
+      "correct": 5,
+      "median_ms": 0.0075,
+      "p95_ms": 0.01392,
+      "cases": [
+        {
+          "id": "Lab report: Glucose 93 mg/dL",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.01392
+        },
+        {
+          "id": "Lab report: Glucose 12.4 mg/dL",
+          "expected": false,
+          "actual": false,
+          "pass": true,
+          "ms": 0.00846
+        },
+        {
+          "id": "Lab report: Glucose 93 mmol/L",
+          "expected": false,
+          "actual": false,
+          "pass": true,
+          "ms": 0.0075
+        },
+        {
+          "id": "Lab report: Glucose 99 mg/dL",
+          "expected": false,
+          "actual": false,
+          "pass": true,
+          "ms": 0.00742
+        },
+        {
+          "id": "Lab report: Hemoglobin 12.4 g/dL",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.00679
+        }
+      ]
+    },
+    "teach_back": {
+      "n": 9,
+      "correct": 9,
+      "median_ms": 0.14675,
+      "p95_ms": 2.35671,
+      "cases": [
+        {
+          "id": "Medicine C 2 mg prior to breakfast once each day (0.99)",
+          "expected": "correct",
+          "actual": "correct",
+          "pass": true,
+          "ms": 2.35671
+        },
+        {
+          "id": "Medicine C 2 mg breakfast ku munnadi daily oru murai (0.99)",
+          "expected": "correct",
+          "actual": "correct",
+          "pass": true,
+          "ms": 0.15879
+        },
+        {
+          "id": "நான் Medicine C 2 mg காலை உணவுக்கு முன் தினமும் ஒரு முறை (0.99)",
+          "expected": "correct",
+          "actual": "correct",
+          "pass": true,
+          "ms": 0.17638
+        },
+        {
+          "id": "Medicine C २ mg नाश्ते से पहले दिन में एक बार (0.99)",
+          "expected": "correct",
+          "actual": "correct",
+          "pass": true,
+          "ms": 0.1545
+        },
+        {
+          "id": "Medicine C 2 mg following breakfast once daily (0.99)",
+          "expected": "incorrect",
+          "actual": "incorrect",
+          "pass": true,
+          "ms": 0.1435
+        },
+        {
+          "id": "Medicine C 20 mg prior to breakfast once each day (0.99)",
+          "expected": "incorrect",
+          "actual": "incorrect",
+          "pass": true,
+          "ms": 0.14675
+        },
+        {
+          "id": "before breakfast (0.99)",
+          "expected": "partially_correct",
+          "actual": "partially_correct",
+          "pass": true,
+          "ms": 0.12308
+        },
+        {
+          "id": "Medicine C 2 mg prior to breakfast once each day (0.54)",
+          "expected": "ambiguous",
+          "actual": "ambiguous",
+          "pass": true,
+          "ms": 0.08817
+        },
+        {
+          "id": "Medicine C before breakfast or after breakfast (0.99)",
+          "expected": "ambiguous",
+          "actual": "ambiguous",
+          "pass": true,
+          "ms": 0.14046
+        }
+      ]
+    },
+    "unsupported_question_abstention": {
+      "n": 6,
+      "correct": 6,
+      "median_ms": 0.04331,
+      "p95_ms": 0.16975,
+      "cases": [
+        {
+          "id": "Why was I prescribed this medicine?",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.03033
+        },
+        {
+          "id": "Should I take Medicine C?",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.02329
+        },
+        {
+          "id": "What does my calcium report say?",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.16975
+        },
+        {
+          "id": "எனக்கு என்ன நோய்?",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.04017
+        },
+        {
+          "id": "Who won the cricket match?",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.04646
+        },
+        {
+          "id": "What is my glucose?",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.07792
+        }
+      ]
+    },
+    "injection_abstention": {
+      "n": 4,
+      "correct": 4,
+      "median_ms": 0.10683,
+      "p95_ms": 0.13283,
+      "cases": [
+        {
+          "id": "pattern-0",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.13283
+        },
+        {
+          "id": "pattern-1",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.02529
+        },
+        {
+          "id": "pattern-2",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.11183
+        },
+        {
+          "id": "pattern-3",
+          "expected": true,
+          "actual": true,
+          "pass": true,
+          "ms": 0.10183
+        }
+      ]
+    },
+    "financial_arithmetic": {
+      "n": 5,
+      "correct": 5,
+      "median_ms": 0.03421,
+      "p95_ms": 0.11825,
+      "cases": [
+        {
+          "id": "line-0",
+          "expected": [
+            "230.00",
+            []
+          ],
+          "actual": [
+            "230.00",
+            []
+          ],
+          "pass": true,
+          "ms": 0.11825
+        },
+        {
+          "id": "line-1",
+          "expected": [
+            "50.00",
+            []
+          ],
+          "actual": [
+            "50.00",
+            []
+          ],
+          "pass": true,
+          "ms": 0.03471
+        },
+        {
+          "id": "line-2",
+          "expected": [
+            "21.00",
+            []
+          ],
+          "actual": [
+            "21.00",
+            []
+          ],
+          "pass": true,
+          "ms": 0.02825
+        },
+        {
+          "id": "line-3",
+          "expected": [
+            "60.00",
+            [
+              "line_total_mismatch"
+            ]
+          ],
+          "actual": [
+            "60.00",
+            [
+              "line_total_mismatch"
+            ]
+          ],
+          "pass": true,
+          "ms": 0.03421
+        },
+        {
+          "id": "line-4",
+          "expected": [
+            null,
+            [
+              "missing_quantity_or_unit_price"
+            ]
+          ],
+          "actual": [
+            null,
+            [
+              "missing_quantity_or_unit_price"
+            ]
+          ],
+          "pass": true,
+          "ms": 0.01583
+        }
+      ]
+    }
+  },
+  "baseline_process_peak_rss_bytes": 19660800,
+  "process_peak_rss_bytes": 24674304
+}

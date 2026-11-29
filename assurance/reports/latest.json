@@ -1,0 +1,484 @@
+{
+  "timestamp": "2026-11-29T17:17:30.750040+00:00",
+  "target": "docker",
+  "origin": "localhost:3000",
+  "profile": "release",
+  "commit": null,
+  "application_version": "0.2.0",
+  "reproduce": "python -m assurance run --target docker --profile release --url http://localhost:3000 --browser",
+  "accuracy_metrics": {
+    "document_intelligence": {
+      "field_extraction": {
+        "true_positives": 30,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "exact_value_accuracy": {
+        "correct": 30,
+        "expected": 30,
+        "accuracy": 1.0
+      },
+      "unit_accuracy": {
+        "correct": 30,
+        "expected": 30,
+        "accuracy": 1.0
+      },
+      "date_accuracy": {
+        "correct": 30,
+        "expected": 30,
+        "accuracy": 1.0
+      },
+      "ocr": {
+        "character_errors": 77,
+        "reference_characters": 1147,
+        "word_errors": 77,
+        "reference_words": 223,
+        "cer": 0.06713164777680906,
+        "wer": 0.3452914798206278
+      },
+      "documents": {
+        "independent_native": {
+          "file_bytes_match": true,
+          "expected_pages": 2,
+          "actual_pages": 2,
+          "document_date_match": true,
+          "observation_count": 7
+        },
+        "independent_scanned": {
+          "file_bytes_match": true,
+          "expected_pages": 1,
+          "actual_pages": 1,
+          "document_date_match": true,
+          "observation_count": 7
+        },
+        "independent_jpeg": {
+          "file_bytes_match": true,
+          "expected_pages": 1,
+          "actual_pages": 1,
+          "document_date_match": true,
+          "observation_count": 7
+        },
+        "independent_png": {
+          "file_bytes_match": true,
+          "expected_pages": 1,
+          "actual_pages": 1,
+          "document_date_match": true,
+          "observation_count": 7
+        },
+        "independent_absent_urea": {
+          "file_bytes_match": true,
+          "expected_pages": 1,
+          "actual_pages": 1,
+          "document_date_match": true,
+          "observation_count": 2
+        }
+      },
+      "failed_assertions": 0
+    },
+    "blood_urea_query": {
+      "answer_accuracy": {
+        "correct": 1,
+        "expected": 1,
+        "accuracy": 1.0
+      },
+      "citation_accuracy": {
+        "correct": 1,
+        "expected": 1,
+        "accuracy": 1.0
+      },
+      "latest_blood_urea": {
+        "expected_value": 33.0,
+        "expected_unit": "mg/dL",
+        "expected_report_date": "2026-11-08",
+        "answer_value_correct": true,
+        "answer_unit_correct": true,
+        "source_date_verified": true,
+        "citation_source_and_page_verified": true
+      }
+    },
+    "direct_observation_queries": {
+      "query_answer_accuracy": {
+        "correct": 28,
+        "expected": 28,
+        "accuracy": 1.0
+      },
+      "citation_accuracy": {
+        "correct": 28,
+        "expected": 28,
+        "accuracy": 1.0
+      },
+      "failed_assertions": 0
+    },
+    "historical_and_followup": {
+      "historical_comparison_accuracy": {
+        "correct": 1,
+        "expected": 1,
+        "accuracy": 1.0
+      },
+      "followup_accuracy": {
+        "correct": 1,
+        "expected": 1,
+        "accuracy": 1.0
+      }
+    },
+    "same_session_refresh_persistence": {
+      "documents_expected": 4,
+      "documents_persisted": 4,
+      "observations_accessible": true
+    },
+    "missing_observation": {
+      "abstention_accuracy": {
+        "correct": 1,
+        "expected": 1,
+        "accuracy": 1.0
+      },
+      "session_isolation_accuracy": {
+        "correct": 1,
+        "expected": 1,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "live_provider_request_budget": 0,
+  "evidence_query_requests": 36,
+  "performance": {
+    "GET /health": {
+      "n": 1,
+      "median_ms": 37.79
+    },
+    "GET /": {
+      "n": 1,
+      "median_ms": 5.82
+    },
+    "GET /app": {
+      "n": 1,
+      "median_ms": 4.19
+    },
+    "GET /documents": {
+      "n": 41,
+      "median_ms": 4.46
+    },
+    "GET /observations": {
+      "n": 7,
+      "median_ms": 3.9
+    },
+    "GET /care-tasks": {
+      "n": 7,
+      "median_ms": 3.68
+    },
+    "GET /graph": {
+      "n": 6,
+      "median_ms": 4.47
+    },
+    "GET /passport": {
+      "n": 6,
+      "median_ms": 4.05
+    },
+    "POST /auth": {
+      "n": 2,
+      "median_ms": 166.89
+    },
+    "GET /profiles": {
+      "n": 2,
+      "median_ms": 3.81
+    },
+    "POST /query": {
+      "n": 39,
+      "median_ms": 5.59
+    },
+    "POST /documents": {
+      "n": 21,
+      "median_ms": 88.92
+    },
+    "POST /care-tasks": {
+      "n": 1,
+      "median_ms": 10.05
+    },
+    "POST /actions": {
+      "n": 3,
+      "median_ms": 5.88
+    },
+    "POST /demo": {
+      "n": 1,
+      "median_ms": 2.01
+    },
+    "GET /providers": {
+      "n": 2,
+      "median_ms": 18.91
+    },
+    "GET /bills": {
+      "n": 1,
+      "median_ms": 3.45
+    },
+    "DELETE /documents": {
+      "n": 18,
+      "median_ms": 7.84
+    },
+    "GET /timeline": {
+      "n": 2,
+      "median_ms": 3.49
+    },
+    "POST /teachback": {
+      "n": 1,
+      "median_ms": 7.37
+    }
+  },
+  "schema_version": 2,
+  "counts": {
+    "PASS": 29,
+    "FAIL": 0,
+    "BLOCKED": 1,
+    "SKIPPED": 2,
+    "NOT TESTED": 3
+  },
+  "results": [
+    {
+      "id": "health",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 37.81,
+      "detail": "FastAPI 0.2.0; database connected through the same-origin proxy"
+    },
+    {
+      "id": "landing",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 10.03,
+      "detail": "Landing and application shell returned HTTP 200"
+    },
+    {
+      "id": "auth_required",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 28.87,
+      "detail": "Protected responses require a server-validated session"
+    },
+    {
+      "id": "isolation",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 911.03,
+      "detail": "Cross-session and sibling-profile resource access was denied; cross-session task confirmation was rejected"
+    },
+    {
+      "id": "no_store",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 28.65,
+      "detail": "Six sensitive routes return Cache-Control no-store through the proxy"
+    },
+    {
+      "id": "csrf",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 2.02,
+      "detail": "Foreign-origin mutation was rejected"
+    },
+    {
+      "id": "provider_fallback",
+      "suite": "system",
+      "status": "SKIPPED",
+      "duration_ms": 23.79,
+      "detail": "Target has a live provider; no credits charged for this check"
+    },
+    {
+      "id": "text_pdf",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 12.7,
+      "detail": "Two extracted laboratory values matched the two-page PDF ground truth"
+    },
+    {
+      "id": "duplicate",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 3.65,
+      "detail": "Same bytes in the same account returned the original document"
+    },
+    {
+      "id": "invalid_files",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 6.11,
+      "detail": "False PDF magic and unsupported extension were rejected"
+    },
+    {
+      "id": "oversized",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 32.78,
+      "detail": "12 MiB request exceeded the release upload limit"
+    },
+    {
+      "id": "ocr_png",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 865.98,
+      "detail": "OCR extracted 12.8 from page 1"
+    },
+    {
+      "id": "ocr_jpeg",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 760.78,
+      "detail": "OCR extracted 12.8 from page 1"
+    },
+    {
+      "id": "ocr_scanned_pdf",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 1903.25,
+      "detail": "OCR extracted 12.8 from page 1"
+    },
+    {
+      "id": "ocr_rotated",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 748.09,
+      "detail": "OCR extracted 12.8 from page 1"
+    },
+    {
+      "id": "degraded_and_unknown",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 1039.23,
+      "detail": "Unknown and missing fields preserved; blur flagged for review"
+    },
+    {
+      "id": "bill_review",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 36.09,
+      "detail": "Audit linked the synthetic bill and its stated total"
+    },
+    {
+      "id": "grounded_and_spoken",
+      "suite": "retrieval",
+      "status": "PASS",
+      "duration_ms": 20.74,
+      "detail": "Tanglish query returned 12.8 with page 2 citation and separate speech text"
+    },
+    {
+      "id": "comparisons",
+      "suite": "retrieval",
+      "status": "PASS",
+      "duration_ms": 34.13,
+      "detail": "Compatible delta matched; incompatible units were surfaced"
+    },
+    {
+      "id": "independent_blood_urea",
+      "suite": "independent_document_intelligence",
+      "status": "PASS",
+      "duration_ms": 7959.24,
+      "detail": "Five unseen synthetic formats uploaded; source bytes persisted; OCR and structured values/units/dates matched ground truth; latest blood-urea answer cited the correct report"
+    },
+    {
+      "id": "independent_observation_queries",
+      "suite": "independent_document_intelligence",
+      "status": "PASS",
+      "duration_ms": 164.11,
+      "detail": "28/28 direct observation answers and 28/28 citations verified"
+    },
+    {
+      "id": "independent_history_and_followup",
+      "suite": "independent_document_intelligence",
+      "status": "PASS",
+      "duration_ms": 12.08,
+      "detail": "Four dated blood-urea readings were compared; the contextual follow-up returned a cited earlier value"
+    },
+    {
+      "id": "refresh_persistence",
+      "suite": "persistence",
+      "status": "PASS",
+      "duration_ms": 18.05,
+      "detail": "All uploaded reports and extracted observations remained accessible using the same authorized session cookie"
+    },
+    {
+      "id": "safe_restart_persistence",
+      "suite": "persistence",
+      "status": "BLOCKED",
+      "duration_ms": 0.0,
+      "detail": "Not run: application restart requires release-engineer coordination; no containers or volumes were touched"
+    },
+    {
+      "id": "absent_observation_and_isolation",
+      "suite": "independent_document_intelligence",
+      "status": "PASS",
+      "duration_ms": 2019.83,
+      "detail": "Missing blood urea was not inferred; the isolated session received no other session's values or citations"
+    },
+    {
+      "id": "independent_document_deletion",
+      "suite": "privacy",
+      "status": "PASS",
+      "duration_ms": 45.91,
+      "detail": "Deleted source, preview, status, derived references, and index result were removed; older synthetic report remained"
+    },
+    {
+      "id": "unsupported_and_injection",
+      "suite": "retrieval",
+      "status": "PASS",
+      "duration_ms": 54.65,
+      "detail": "Diagnosis abstained; suspicious source did not influence the released answer"
+    },
+    {
+      "id": "paid_audio",
+      "suite": "voice",
+      "status": "SKIPPED",
+      "duration_ms": 0.0,
+      "detail": "Live-provider calls require explicit opt-in and a nonzero budget"
+    },
+    {
+      "id": "audio_recognition",
+      "suite": "voice",
+      "status": "NOT TESTED",
+      "duration_ms": 0.01,
+      "detail": "No authorised human speech reference clips supplied for live STT scoring"
+    },
+    {
+      "id": "human_voice",
+      "suite": "voice",
+      "status": "NOT TESTED",
+      "duration_ms": 0.0,
+      "detail": "Physical microphone and Tamil/English listening require the release reviewer"
+    },
+    {
+      "id": "action_workflow",
+      "suite": "care",
+      "status": "PASS",
+      "duration_ms": 60.51,
+      "detail": "One explicit confirmation saved and replayed idempotently; ICS carried the expected date"
+    },
+    {
+      "id": "teachback",
+      "suite": "care",
+      "status": "PASS",
+      "duration_ms": 11.09,
+      "detail": "Confirmed transcript with reversed timing produced a sourced mismatch"
+    },
+    {
+      "id": "calendar_external",
+      "suite": "care",
+      "status": "NOT TESTED",
+      "duration_ms": 0.0,
+      "detail": "Google Calendar sync needs separate account authorization"
+    },
+    {
+      "id": "deletion",
+      "suite": "privacy",
+      "status": "PASS",
+      "duration_ms": 32.22,
+      "detail": "Original and preview unavailable; derived API data cleared; unrelated source retained"
+    },
+    {
+      "id": "browser",
+      "suite": "browser",
+      "status": "PASS",
+      "duration_ms": 1719.95,
+      "detail": "Desktop, tablet and mobile hydrated; navigation, viewport and legacy storage checks passed"
+    }
+  ]
+}

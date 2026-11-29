@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel>=0.42.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medras-vision"
+version = "0.1.0"
+description = "MEDRAS Vision: Table-aware medical document understanding, column-role intelligence, and critical value validation."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.9"
+dependencies = [
+    "pypdfium2==5.15.2",
+    "pdfplumber==0.11.9",
+    "pillow>=10.4.0,<12.0.0",
+    "numpy>=1.26.0,<3.0.0",
+    "pytesseract>=0.3.13,<0.4.0",
+    "python-dateutil>=2.9.0,<3.0.0",
+]
+
+[project.optional-dependencies]
+docling = [
+    "docling>=2.20.0",
+]
+mlx = [
+    "mlx-vlm>=0.1.18; platform_system == 'Darwin' and platform_machine == 'arm64'",
+]
+transformers = [
+    "transformers>=4.49.0",
+    "torch>=2.4.0",
+]
+paddle = [
+    "paddleocr>=2.9.0",
+    "paddlepaddle>=2.6.0",
+]
+training = [
+    "scikit-learn>=1.5.0",
+]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["medras_vision*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+medras_vision = ["models/*.json", "py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

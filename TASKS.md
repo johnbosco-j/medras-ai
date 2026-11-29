@@ -1,0 +1,24 @@
+# MEDRAS AI task status
+
+- [x] Build keyless Docker Compose services with SQLite persistence, health checks, and same-origin API proxy.
+- [x] Verify the isolated 21:45 frontend snapshot. Typecheck, 44 Vitest tests, ESLint, and production build passed.
+- [x] Integrate the existing Intelligence SDK; run 47 SDK regression tests and 35 backend tests.
+- [x] Fix sibling synthetic-profile consent bypass; add endpoint regression coverage and black-box isolation assertions.
+- [x] Run full synthetic Assurance: 23 PASS, 0 FAIL, 1 BLOCKED, 1 SKIPPED, 3 NOT TESTED.
+- [x] Rebuild primary Sarvam-enabled and isolated keyless Compose stacks; verify health and explicit provider availability/fallback.
+- [x] Make one short synthetic TTS call through the app proxy; verify actual WAV metadata without exposing credentials.
+- [x] Fix microphone permission-pending UX; regression-check explicit consent, cancellation, refresh persistence, denial handling, and duplicate-start prevention.
+- [x] Record synthetic WebAudio through browser `MediaRecorder` and verify one live Sarvam Saaras v4 transcript through the frontend proxy.
+- [x] Verify empty fresh-profile demo state is isolated and explicit synthetic-pack loading adds four reports and its journey milestone.
+- [x] Regenerate the pitch deck and recheck page count, size, selectable text, and required topics.
+- [x] Add an independent Vision table-reading corpus, source-independent ground truth, range-substitution detection, processing-time metrics, and comparison/report command.
+- [x] Run focused fixture and metric tests (9 passed) and the corpus against the currently available application API; record field-level failures without modifying backend/frontend implementation.
+- [ ] Run the same table corpus against a separately available old-reader target and MEDRAS Vision target; both must be distinct API origins.
+- [x] Record the rights holder’s MIT permission for the listed internal Riven derivatives and prepare a tested PDFium/ReportLab port.
+- [ ] Merge the release-compatible PDF stack after the directory handovers. Verify the actual reader, citations, history, and record deletion against the integrated app.
+- [x] Prepare and run the keyless runtime verifier. Prepare the anonymous clean-clone Compose verification command.
+- [x] Produce a genuine 70-second demo candidate with real Sarvam requests using synthetic audio and separately verified local calendar confirmation.
+- [ ] Verify physical Tamil/English microphone and human listening. Publish and verify the approved demo on YouTube.
+- [ ] Deploy to Vercel and a durable FastAPI runtime when an authorised persistent host is available. GitHub and Docker take priority.
+- [ ] Run final secret/history/license review after any license changes; then publish only the reviewed app.
+- [ ] Obtain explicit approval before final hackathon portal submission.

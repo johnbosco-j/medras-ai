@@ -1,0 +1,784 @@
+{
+  "synthetic": true,
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "python": "3.9.6",
+  "groups": [
+    {
+      "group": "fidelity_mutation",
+      "pass": 21,
+      "n": 21,
+      "median_ms": 0.0265
+    },
+    {
+      "group": "presentation",
+      "pass": 14,
+      "n": 14,
+      "median_ms": 0.1074
+    },
+    {
+      "group": "retrieval",
+      "pass": 11,
+      "n": 11,
+      "median_ms": 0.165
+    },
+    {
+      "group": "teachback",
+      "pass": 11,
+      "n": 11,
+      "median_ms": 0.1018
+    }
+  ],
+  "cases": [
+    {
+      "id": "en-decimal",
+      "group": "presentation",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 1.858583
+    },
+    {
+      "id": "en-decimal-0",
+      "group": "fidelity_mutation",
+      "language": "en-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.029958
+    },
+    {
+      "id": "en-decimal-1",
+      "group": "fidelity_mutation",
+      "language": "en-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.027292
+    },
+    {
+      "id": "en-decimal-2",
+      "group": "fidelity_mutation",
+      "language": "en-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.025583
+    },
+    {
+      "id": "en-decimal-3",
+      "group": "fidelity_mutation",
+      "language": "en-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.024583
+    },
+    {
+      "id": "en-decimal-4",
+      "group": "fidelity_mutation",
+      "language": "en-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.026666
+    },
+    {
+      "id": "ta-negative-measurement",
+      "group": "presentation",
+      "language": "ta-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.115208
+    },
+    {
+      "id": "ta-negative-measurement-0",
+      "group": "fidelity_mutation",
+      "language": "ta-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.026541
+    },
+    {
+      "id": "ta-negative-measurement-1",
+      "group": "fidelity_mutation",
+      "language": "ta-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.024458
+    },
+    {
+      "id": "ta-negative-measurement-2",
+      "group": "fidelity_mutation",
+      "language": "ta-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.022959
+    },
+    {
+      "id": "mixed-lab",
+      "group": "presentation",
+      "language": "ta-mixed",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.078333
+    },
+    {
+      "id": "mixed-lab-0",
+      "group": "fidelity_mutation",
+      "language": "ta-mixed",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.02175
+    },
+    {
+      "id": "mixed-lab-1",
+      "group": "fidelity_mutation",
+      "language": "ta-mixed",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.020417
+    },
+    {
+      "id": "mixed-lab-2",
+      "group": "fidelity_mutation",
+      "language": "ta-mixed",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.019584
+    },
+    {
+      "id": "hi-appointment",
+      "group": "presentation",
+      "language": "hi-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 1.682041
+    },
+    {
+      "id": "hi-appointment-0",
+      "group": "fidelity_mutation",
+      "language": "hi-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.060667
+    },
+    {
+      "id": "hi-appointment-1",
+      "group": "fidelity_mutation",
+      "language": "hi-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.057083
+    },
+    {
+      "id": "hi-appointment-2",
+      "group": "fidelity_mutation",
+      "language": "hi-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.056709
+    },
+    {
+      "id": "hi-appointment-3",
+      "group": "fidelity_mutation",
+      "language": "hi-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.058292
+    },
+    {
+      "id": "mixed-date-only",
+      "group": "presentation",
+      "language": "ta-mixed",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.107834
+    },
+    {
+      "id": "en-ambiguous-date",
+      "group": "presentation",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.107
+    },
+    {
+      "id": "en-unverified-zone",
+      "group": "presentation",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.099459
+    },
+    {
+      "id": "mixed-confirmed-med",
+      "group": "presentation",
+      "language": "ta-mixed",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.128416
+    },
+    {
+      "id": "mixed-confirmed-med-0",
+      "group": "fidelity_mutation",
+      "language": "ta-mixed",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.029041
+    },
+    {
+      "id": "mixed-confirmed-med-1",
+      "group": "fidelity_mutation",
+      "language": "ta-mixed",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.028042
+    },
+    {
+      "id": "mixed-confirmed-med-2",
+      "group": "fidelity_mutation",
+      "language": "ta-mixed",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.027375
+    },
+    {
+      "id": "hi-unconfirmed-med",
+      "group": "presentation",
+      "language": "hi-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.074958
+    },
+    {
+      "id": "ta-med-negation",
+      "group": "presentation",
+      "language": "ta-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.582791
+    },
+    {
+      "id": "ta-med-negation-0",
+      "group": "fidelity_mutation",
+      "language": "ta-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.024291
+    },
+    {
+      "id": "en-record-negation",
+      "group": "presentation",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.441542
+    },
+    {
+      "id": "en-record-negation-0",
+      "group": "fidelity_mutation",
+      "language": "en-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.022917
+    },
+    {
+      "id": "en-record-negation-1",
+      "group": "fidelity_mutation",
+      "language": "en-IN",
+      "checks": {
+        "mutation_applied": true,
+        "rejected": true,
+        "routes_to_review": true
+      },
+      "passed": true,
+      "ms": 0.021458
+    },
+    {
+      "id": "en-lab-unknown-unit",
+      "group": "presentation",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.031292
+    },
+    {
+      "id": "ta-unsupported",
+      "group": "presentation",
+      "language": "ta-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.013625
+    },
+    {
+      "id": "en-unsafe-link",
+      "group": "presentation",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "display": true,
+        "speech": true,
+        "provenance": true,
+        "exact_anchors": true,
+        "canonical_render_accepted": true
+      },
+      "passed": true,
+      "ms": 0.021042
+    },
+    {
+      "id": "ta-analyte",
+      "group": "retrieval",
+      "language": "ta-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 4.484709
+    },
+    {
+      "id": "mixed-fasting",
+      "group": "retrieval",
+      "language": "ta-mixed",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 0.6335
+    },
+    {
+      "id": "ta-followup",
+      "group": "retrieval",
+      "language": "ta-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 0.075416
+    },
+    {
+      "id": "hi-followup",
+      "group": "retrieval",
+      "language": "hi-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 0.053625
+    },
+    {
+      "id": "en-followup-no-context",
+      "group": "retrieval",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 0.228792
+    },
+    {
+      "id": "en-followup-foreign-context",
+      "group": "retrieval",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 0.031958
+    },
+    {
+      "id": "en-latest",
+      "group": "retrieval",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 0.165
+    },
+    {
+      "id": "en-appointment",
+      "group": "retrieval",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 0.288792
+    },
+    {
+      "id": "en-named-medicine",
+      "group": "retrieval",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 0.170084
+    },
+    {
+      "id": "en-ambiguous-medicine",
+      "group": "retrieval",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 0.057959
+    },
+    {
+      "id": "hi-unsupported",
+      "group": "retrieval",
+      "language": "hi-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "exact_source_ids": true
+      },
+      "passed": true,
+      "ms": 0.054541
+    },
+    {
+      "id": "mixed-paraphrase",
+      "group": "teachback",
+      "language": "ta-mixed",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 1.591833
+    },
+    {
+      "id": "hi-paraphrase",
+      "group": "teachback",
+      "language": "hi-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 0.119167
+    },
+    {
+      "id": "ta-before",
+      "group": "teachback",
+      "language": "ta-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 0.109667
+    },
+    {
+      "id": "en-missing-dose",
+      "group": "teachback",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 0.1035
+    },
+    {
+      "id": "en-negated",
+      "group": "teachback",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 0.094542
+    },
+    {
+      "id": "ta-negated",
+      "group": "teachback",
+      "language": "ta-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 0.090417
+    },
+    {
+      "id": "en-uncertain-name",
+      "group": "teachback",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 0.088583
+    },
+    {
+      "id": "en-low-confidence",
+      "group": "teachback",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 0.059709
+    },
+    {
+      "id": "en-wrong-clock",
+      "group": "teachback",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 0.101791
+    },
+    {
+      "id": "en-equivalent-clock",
+      "group": "teachback",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 0.08875
+    },
+    {
+      "id": "en-contradiction",
+      "group": "teachback",
+      "language": "en-IN",
+      "checks": {
+        "status": true,
+        "reason": true,
+        "citation": true,
+        "source_explanation": true
+      },
+      "passed": true,
+      "ms": 0.154583
+    }
+  ]
+}

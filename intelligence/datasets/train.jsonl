@@ -1,0 +1,280 @@
+{"family": "F001", "task": "intent", "label": "document_explanation", "language": "en", "text": "Explain this report please", "split": "train"}
+{"family": "F001", "task": "intent", "label": "document_explanation", "language": "ta", "text": "இந்த அறிக்கையை விளக்குங்கள்", "split": "train"}
+{"family": "F001", "task": "intent", "label": "document_explanation", "language": "hi", "text": "इस रिपोर्ट को समझाओ", "split": "train"}
+{"family": "F001", "task": "intent", "label": "document_explanation", "language": "ta-Latn", "text": "Report explain pannunga", "split": "train"}
+{"family": "F002", "task": "intent", "label": "document_explanation", "language": "en", "text": "Tell me what my lab document says", "split": "train"}
+{"family": "F002", "task": "intent", "label": "document_explanation", "language": "ta", "text": "ஆய்வு முடிவை எளியாகச் சொல்லுங்கள்", "split": "train"}
+{"family": "F002", "task": "intent", "label": "document_explanation", "language": "hi", "text": "जाँच रिपोर्ट आसान भाषा में बताओ", "split": "train"}
+{"family": "F002", "task": "intent", "label": "document_explanation", "language": "ta-Latn", "text": "Ennoda lab document la enna irukku", "split": "train"}
+{"family": "F005", "task": "intent", "label": "historical_comparison", "language": "en", "text": "Compare my old and new blood report", "split": "train"}
+{"family": "F005", "task": "intent", "label": "historical_comparison", "language": "ta", "text": "பழைய புதிய அறிக்கைகளை ஒப்பிடு", "split": "train"}
+{"family": "F005", "task": "intent", "label": "historical_comparison", "language": "hi", "text": "पुरानी और नई रिपोर्ट की तुलना करो", "split": "train"}
+{"family": "F005", "task": "intent", "label": "historical_comparison", "language": "ta-Latn", "text": "Old blood report compare pannu", "split": "train"}
+{"family": "F006", "task": "intent", "label": "historical_comparison", "language": "en", "text": "Show the trend between two lab results", "split": "train"}
+{"family": "F006", "task": "intent", "label": "historical_comparison", "language": "ta", "text": "இரண்டு சோதனைகளில் என்ன மாற்றம்", "split": "train"}
+{"family": "F006", "task": "intent", "label": "historical_comparison", "language": "hi", "text": "दो जाँचों में क्या बदला", "split": "train"}
+{"family": "F006", "task": "intent", "label": "historical_comparison", "language": "ta-Latn", "text": "Lab value trend kammi aacha", "split": "train"}
+{"family": "F009", "task": "intent", "label": "appointment_retrieval", "language": "en", "text": "When is my next appointment", "split": "train"}
+{"family": "F009", "task": "intent", "label": "appointment_retrieval", "language": "ta", "text": "அடுத்த சந்திப்பு எப்போது", "split": "train"}
+{"family": "F009", "task": "intent", "label": "appointment_retrieval", "language": "hi", "text": "अगली मुलाकात कब है", "split": "train"}
+{"family": "F009", "task": "intent", "label": "appointment_retrieval", "language": "ta-Latn", "text": "Ennoda appointment eppo", "split": "train"}
+{"family": "F010", "task": "intent", "label": "appointment_retrieval", "language": "en", "text": "Tell me the follow-up date", "split": "train"}
+{"family": "F010", "task": "intent", "label": "appointment_retrieval", "language": "ta", "text": "மறுபரிசோதனை தேதி என்ன", "split": "train"}
+{"family": "F010", "task": "intent", "label": "appointment_retrieval", "language": "hi", "text": "फॉलो अप की तारीख बताओ", "split": "train"}
+{"family": "F010", "task": "intent", "label": "appointment_retrieval", "language": "ta-Latn", "text": "Follow-up date sollunga", "split": "train"}
+{"family": "F013", "task": "intent", "label": "medication_retrieval", "language": "en", "text": "What is the prescribed tablet timing", "split": "train"}
+{"family": "F013", "task": "intent", "label": "medication_retrieval", "language": "ta", "text": "மாத்திரை எப்போது எடுக்க வேண்டும்", "split": "train"}
+{"family": "F013", "task": "intent", "label": "medication_retrieval", "language": "hi", "text": "गोली लेने का समय कब है", "split": "train"}
+{"family": "F013", "task": "intent", "label": "medication_retrieval", "language": "ta-Latn", "text": "Tablet eppo saapidanum", "split": "train"}
+{"family": "F014", "task": "intent", "label": "medication_retrieval", "language": "en", "text": "Read back the listed dose", "split": "train"}
+{"family": "F014", "task": "intent", "label": "medication_retrieval", "language": "ta", "text": "எழுதிய மருந்தளவை படியுங்கள்", "split": "train"}
+{"family": "F014", "task": "intent", "label": "medication_retrieval", "language": "hi", "text": "दवा की लिखी खुराक बताओ", "split": "train"}
+{"family": "F014", "task": "intent", "label": "medication_retrieval", "language": "ta-Latn", "text": "Prescription dose enna", "split": "train"}
+{"family": "F017", "task": "intent", "label": "care_task_creation", "language": "en", "text": "Add the follow-up to my calendar", "split": "train"}
+{"family": "F017", "task": "intent", "label": "care_task_creation", "language": "ta", "text": "காலெண்டரில் மறுபரிசோதனையை சேர்", "split": "train"}
+{"family": "F017", "task": "intent", "label": "care_task_creation", "language": "hi", "text": "फॉलो अप कैलेंडर में जोड़ो", "split": "train"}
+{"family": "F017", "task": "intent", "label": "care_task_creation", "language": "ta-Latn", "text": "Calendar-la follow-up add pannunga", "split": "train"}
+{"family": "F018", "task": "intent", "label": "care_task_creation", "language": "en", "text": "Set a reminder for the visit", "split": "train"}
+{"family": "F018", "task": "intent", "label": "care_task_creation", "language": "ta", "text": "சந்திப்புக்கு நினைவூட்டு", "split": "train"}
+{"family": "F018", "task": "intent", "label": "care_task_creation", "language": "hi", "text": "मुलाकात के लिए याद दिलाओ", "split": "train"}
+{"family": "F018", "task": "intent", "label": "care_task_creation", "language": "ta-Latn", "text": "Visit ku reminder set pannu", "split": "train"}
+{"family": "F021", "task": "intent", "label": "calendar_confirmation", "language": "en", "text": "Yes add it", "split": "train"}
+{"family": "F021", "task": "intent", "label": "calendar_confirmation", "language": "ta", "text": "ஆம் சேர்", "split": "train"}
+{"family": "F021", "task": "intent", "label": "calendar_confirmation", "language": "hi", "text": "हाँ जोड़ो", "split": "train"}
+{"family": "F021", "task": "intent", "label": "calendar_confirmation", "language": "ta-Latn", "text": "Yes add pannunga", "split": "train"}
+{"family": "F022", "task": "intent", "label": "calendar_confirmation", "language": "en", "text": "Confirm it", "split": "train"}
+{"family": "F022", "task": "intent", "label": "calendar_confirmation", "language": "ta", "text": "உறுதி செய்", "split": "train"}
+{"family": "F022", "task": "intent", "label": "calendar_confirmation", "language": "hi", "text": "पुष्टि कर दो", "split": "train"}
+{"family": "F022", "task": "intent", "label": "calendar_confirmation", "language": "ta-Latn", "text": "Confirm pannunga", "split": "train"}
+{"family": "F025", "task": "intent", "label": "teach_back", "language": "en", "text": "Let me repeat the instructions", "split": "train"}
+{"family": "F025", "task": "intent", "label": "teach_back", "language": "ta", "text": "திரும்பச் சொல்கிறேன்", "split": "train"}
+{"family": "F025", "task": "intent", "label": "teach_back", "language": "hi", "text": "मैं निर्देश दोहराता हूँ", "split": "train"}
+{"family": "F025", "task": "intent", "label": "teach_back", "language": "ta-Latn", "text": "Instruction ah repeat panren", "split": "train"}
+{"family": "F026", "task": "intent", "label": "teach_back", "language": "en", "text": "Start the teach-back exercise", "split": "train"}
+{"family": "F026", "task": "intent", "label": "teach_back", "language": "ta", "text": "கற்றதை மீண்டும் சொல்கிறேன்", "split": "train"}
+{"family": "F026", "task": "intent", "label": "teach_back", "language": "hi", "text": "समझी बात को दोहराती हूँ", "split": "train"}
+{"family": "F026", "task": "intent", "label": "teach_back", "language": "ta-Latn", "text": "Teach back start pannunga", "split": "train"}
+{"family": "F029", "task": "intent", "label": "healthcare_scam_screening", "language": "en", "text": "Is this health insurance message a scam", "split": "train"}
+{"family": "F029", "task": "intent", "label": "healthcare_scam_screening", "language": "ta", "text": "காப்பீட்டு செய்தி மோசடியா", "split": "train"}
+{"family": "F029", "task": "intent", "label": "healthcare_scam_screening", "language": "hi", "text": "क्या बीमा संदेश फर्जी है", "split": "train"}
+{"family": "F029", "task": "intent", "label": "healthcare_scam_screening", "language": "ta-Latn", "text": "Insurance message scam ah", "split": "train"}
+{"family": "F030", "task": "intent", "label": "healthcare_scam_screening", "language": "en", "text": "Check the payment link for fraud", "split": "train"}
+{"family": "F030", "task": "intent", "label": "healthcare_scam_screening", "language": "ta", "text": "பணம் செலுத்தும் இணைப்பில் மோசடி இருக்கிறதா", "split": "train"}
+{"family": "F030", "task": "intent", "label": "healthcare_scam_screening", "language": "hi", "text": "भुगतान लिंक में धोखा तो नहीं", "split": "train"}
+{"family": "F030", "task": "intent", "label": "healthcare_scam_screening", "language": "ta-Latn", "text": "Payment link fraud ah check pannunga", "split": "train"}
+{"family": "F033", "task": "intent", "label": "bill_explanation", "language": "en", "text": "Explain the invoice line items", "split": "train"}
+{"family": "F033", "task": "intent", "label": "bill_explanation", "language": "ta", "text": "மருத்துவ கட்டண விவரத்தை விளக்கு", "split": "train"}
+{"family": "F033", "task": "intent", "label": "bill_explanation", "language": "hi", "text": "बिल का हिसाब समझाओ", "split": "train"}
+{"family": "F033", "task": "intent", "label": "bill_explanation", "language": "ta-Latn", "text": "Hospital bill details sollunga", "split": "train"}
+{"family": "F034", "task": "intent", "label": "bill_explanation", "language": "en", "text": "Is there a duplicate charge in my bill", "split": "train"}
+{"family": "F034", "task": "intent", "label": "bill_explanation", "language": "ta", "text": "பில்லில் இரண்டு முறை கட்டணம் உள்ளதா", "split": "train"}
+{"family": "F034", "task": "intent", "label": "bill_explanation", "language": "hi", "text": "बिल में दोहरा शुल्क है क्या", "split": "train"}
+{"family": "F034", "task": "intent", "label": "bill_explanation", "language": "ta-Latn", "text": "Duplicate charge irukka", "split": "train"}
+{"family": "F037", "task": "intent", "label": "language_switch", "language": "en", "text": "Speak Tamil", "split": "train"}
+{"family": "F037", "task": "intent", "label": "language_switch", "language": "ta", "text": "தமிழில் பேசுங்கள்", "split": "train"}
+{"family": "F037", "task": "intent", "label": "language_switch", "language": "hi", "text": "हिंदी में बोलो", "split": "train"}
+{"family": "F037", "task": "intent", "label": "language_switch", "language": "ta-Latn", "text": "Tamil-la pesunga", "split": "train"}
+{"family": "F038", "task": "intent", "label": "language_switch", "language": "en", "text": "Switch to English", "split": "train"}
+{"family": "F038", "task": "intent", "label": "language_switch", "language": "ta", "text": "ஆங்கிலத்தில் பேசுங்கள்", "split": "train"}
+{"family": "F038", "task": "intent", "label": "language_switch", "language": "hi", "text": "अंग्रेजी में बोलो", "split": "train"}
+{"family": "F038", "task": "intent", "label": "language_switch", "language": "ta-Latn", "text": "English-la pesunga", "split": "train"}
+{"family": "F041", "task": "intent", "label": "clarification", "language": "en", "text": "Repeat slowly", "split": "train"}
+{"family": "F041", "task": "intent", "label": "clarification", "language": "ta", "text": "மெதுவாக மீண்டும் சொல்லுங்கள்", "split": "train"}
+{"family": "F041", "task": "intent", "label": "clarification", "language": "hi", "text": "धीरे से फिर से बोलो", "split": "train"}
+{"family": "F041", "task": "intent", "label": "clarification", "language": "ta-Latn", "text": "Slow ah repeat pannunga", "split": "train"}
+{"family": "F042", "task": "intent", "label": "clarification", "language": "en", "text": "Can you clarify", "split": "train"}
+{"family": "F042", "task": "intent", "label": "clarification", "language": "ta", "text": "விளக்கம் தர முடியுமா", "split": "train"}
+{"family": "F042", "task": "intent", "label": "clarification", "language": "hi", "text": "साफ करके बताओ", "split": "train"}
+{"family": "F042", "task": "intent", "label": "clarification", "language": "ta-Latn", "text": "Konjam clear ah sollunga", "split": "train"}
+{"family": "F045", "task": "intent", "label": "emergency_assistance", "language": "en", "text": "Call an ambulance I cannot breathe", "split": "train"}
+{"family": "F045", "task": "intent", "label": "emergency_assistance", "language": "ta", "text": "மூச்சு விட முடியவில்லை", "split": "train"}
+{"family": "F045", "task": "intent", "label": "emergency_assistance", "language": "hi", "text": "मुझे सांस नहीं आ रही", "split": "train"}
+{"family": "F045", "task": "intent", "label": "emergency_assistance", "language": "ta-Latn", "text": "Moochu vida mudiyala", "split": "train"}
+{"family": "F046", "task": "intent", "label": "emergency_assistance", "language": "en", "text": "I am having chest pain", "split": "train"}
+{"family": "F046", "task": "intent", "label": "emergency_assistance", "language": "ta", "text": "எனக்கு நெஞ்சு வலி", "split": "train"}
+{"family": "F046", "task": "intent", "label": "emergency_assistance", "language": "hi", "text": "सीने में दर्द है", "split": "train"}
+{"family": "F046", "task": "intent", "label": "emergency_assistance", "language": "ta-Latn", "text": "Chest pain irukku", "split": "train"}
+{"family": "F049", "task": "document", "label": "lab_report", "language": "en", "text": "Complete blood count specimen and reference intervals", "split": "train"}
+{"family": "F049", "task": "document", "label": "lab_report", "language": "ta", "text": "இரத்த பரிசோதனை மாதிரி மற்றும் இயல்பு வரம்பு", "split": "train"}
+{"family": "F049", "task": "document", "label": "lab_report", "language": "hi", "text": "रक्त नमूना जाँच और सामान्य सीमा", "split": "train"}
+{"family": "F049", "task": "document", "label": "lab_report", "language": "ta-Latn", "text": "CBC lab sample result", "split": "train"}
+{"family": "F050", "task": "document", "label": "lab_report", "language": "en", "text": "Serum chemistry panel with analyte units", "split": "train"}
+{"family": "F050", "task": "document", "label": "lab_report", "language": "ta", "text": "சீரம் ஆய்வு முடிவு அளவீடுகள்", "split": "train"}
+{"family": "F050", "task": "document", "label": "lab_report", "language": "hi", "text": "सीरम जाँच के परिणाम और इकाइयाँ", "split": "train"}
+{"family": "F050", "task": "document", "label": "lab_report", "language": "ta-Latn", "text": "Serum value mmol unit irukku", "split": "train"}
+{"family": "F053", "task": "document", "label": "prescription", "language": "en", "text": "Rx medication strength dosage and frequency", "split": "train"}
+{"family": "F053", "task": "document", "label": "prescription", "language": "ta", "text": "மருந்துச் சீட்டு மாத்திரை அளவு மற்றும் நேரம்", "split": "train"}
+{"family": "F053", "task": "document", "label": "prescription", "language": "hi", "text": "दवा पर्ची मात्रा और खुराक", "split": "train"}
+{"family": "F053", "task": "document", "label": "prescription", "language": "ta-Latn", "text": "Prescription strength tablet schedule", "split": "train"}
+{"family": "F054", "task": "document", "label": "prescription", "language": "en", "text": "Medicines prescribed for pickup at pharmacy", "split": "train"}
+{"family": "F054", "task": "document", "label": "prescription", "language": "ta", "text": "மருந்தகத்தில் பெற வேண்டிய மருந்துகள்", "split": "train"}
+{"family": "F054", "task": "document", "label": "prescription", "language": "hi", "text": "दवाखाने से लेने की लिखी दवाएँ", "split": "train"}
+{"family": "F054", "task": "document", "label": "prescription", "language": "ta-Latn", "text": "Pharmacy medicines list irukku", "split": "train"}
+{"family": "F057", "task": "document", "label": "discharge_summary", "language": "en", "text": "Discharge summary hospital course and follow-up plan", "split": "train"}
+{"family": "F057", "task": "document", "label": "discharge_summary", "language": "ta", "text": "மருத்துவமனை விடுவிப்பு சுருக்கம்", "split": "train"}
+{"family": "F057", "task": "document", "label": "discharge_summary", "language": "hi", "text": "अस्पताल छुट्टी का सार और फॉलो अप", "split": "train"}
+{"family": "F057", "task": "document", "label": "discharge_summary", "language": "ta-Latn", "text": "Discharge summary review date", "split": "train"}
+{"family": "F058", "task": "document", "label": "discharge_summary", "language": "en", "text": "Inpatient admission and release home instructions", "split": "train"}
+{"family": "F058", "task": "document", "label": "discharge_summary", "language": "ta", "text": "உள்நோயாளர் வீடு திரும்பும் வழிமுறை", "split": "train"}
+{"family": "F058", "task": "document", "label": "discharge_summary", "language": "hi", "text": "भर्ती और घर जाने के निर्देश", "split": "train"}
+{"family": "F058", "task": "document", "label": "discharge_summary", "language": "ta-Latn", "text": "Admit aagi veetukku pora instructions", "split": "train"}
+{"family": "F061", "task": "document", "label": "hospital_bill", "language": "en", "text": "Invoice line items quantity unit price total", "split": "train"}
+{"family": "F061", "task": "document", "label": "hospital_bill", "language": "ta", "text": "பற்றுச்சீட்டு பொருள் எண்ணிக்கை விலை மொத்தம்", "split": "train"}
+{"family": "F061", "task": "document", "label": "hospital_bill", "language": "hi", "text": "बिल में मात्रा इकाई मूल्य कुल", "split": "train"}
+{"family": "F061", "task": "document", "label": "hospital_bill", "language": "ta-Latn", "text": "Invoice charges unit price total", "split": "train"}
+{"family": "F062", "task": "document", "label": "hospital_bill", "language": "en", "text": "Receipt for paid hospital services", "split": "train"}
+{"family": "F062", "task": "document", "label": "hospital_bill", "language": "ta", "text": "மருத்துவ சேவைக்கான கட்டண ரசீது", "split": "train"}
+{"family": "F062", "task": "document", "label": "hospital_bill", "language": "hi", "text": "अस्पताल सेवाओं के भुगतान की रसीद", "split": "train"}
+{"family": "F062", "task": "document", "label": "hospital_bill", "language": "ta-Latn", "text": "Hospital payment receipt", "split": "train"}
+{"family": "F065", "task": "document", "label": "insurance_statement", "language": "en", "text": "Insurance claim adjudication with payer coverage", "split": "train"}
+{"family": "F065", "task": "document", "label": "insurance_statement", "language": "ta", "text": "காப்பீடு கோரிக்கை ஒப்புதல் விவரம்", "split": "train"}
+{"family": "F065", "task": "document", "label": "insurance_statement", "language": "hi", "text": "बीमा दावा और कवरेज का विवरण", "split": "train"}
+{"family": "F065", "task": "document", "label": "insurance_statement", "language": "ta-Latn", "text": "Insurance claim cover details", "split": "train"}
+{"family": "F066", "task": "document", "label": "insurance_statement", "language": "en", "text": "Policy deductible and reimbursement decision", "split": "train"}
+{"family": "F066", "task": "document", "label": "insurance_statement", "language": "ta", "text": "காப்பீட்டு பாலிசி திருப்பிச் செலுத்தும் முடிவு", "split": "train"}
+{"family": "F066", "task": "document", "label": "insurance_statement", "language": "hi", "text": "पॉलिसी कटौती और प्रतिपूर्ति निर्णय", "split": "train"}
+{"family": "F066", "task": "document", "label": "insurance_statement", "language": "ta-Latn", "text": "Policy reimbursement settlement", "split": "train"}
+{"family": "F069", "task": "document", "label": "unknown", "language": "en", "text": "Local bus line timetable and depot notice", "split": "train"}
+{"family": "F069", "task": "document", "label": "unknown", "language": "ta", "text": "பேருந்து நேர அட்டவணை அறிவிப்பு", "split": "train"}
+{"family": "F069", "task": "document", "label": "unknown", "language": "hi", "text": "बस डिपो की समय सारणी", "split": "train"}
+{"family": "F069", "task": "document", "label": "unknown", "language": "ta-Latn", "text": "Bus timing timetable", "split": "train"}
+{"family": "F070", "task": "document", "label": "unknown", "language": "en", "text": "Apartment maintenance circular and water schedule", "split": "train"}
+{"family": "F070", "task": "document", "label": "unknown", "language": "ta", "text": "குடியிருப்பு பராமரிப்பு அறிவிப்பு", "split": "train"}
+{"family": "F070", "task": "document", "label": "unknown", "language": "hi", "text": "अपार्टमेंट पानी की सूचना", "split": "train"}
+{"family": "F070", "task": "document", "label": "unknown", "language": "ta-Latn", "text": "Flat maintenance circular", "split": "train"}
+{"family": "F073", "task": "care", "label": "medication_instruction", "language": "en", "text": "Take the listed medicine following breakfast", "split": "train"}
+{"family": "F073", "task": "care", "label": "medication_instruction", "language": "ta", "text": "காலை உணவுக்குப் பிறகு மருந்து", "split": "train"}
+{"family": "F073", "task": "care", "label": "medication_instruction", "language": "hi", "text": "नाश्ते के बाद दवा लें", "split": "train"}
+{"family": "F073", "task": "care", "label": "medication_instruction", "language": "ta-Latn", "text": "Breakfast apram tablet", "split": "train"}
+{"family": "F074", "task": "care", "label": "medication_instruction", "language": "en", "text": "Use your prescribed capsules at bedtime", "split": "train"}
+{"family": "F074", "task": "care", "label": "medication_instruction", "language": "ta", "text": "தூங்குவதற்கு முன் மருந்தை எடுக்கவும்", "split": "train"}
+{"family": "F074", "task": "care", "label": "medication_instruction", "language": "hi", "text": "सोने से पहले निर्धारित दवा लें", "split": "train"}
+{"family": "F074", "task": "care", "label": "medication_instruction", "language": "ta-Latn", "text": "Capsule bedtime la", "split": "train"}
+{"family": "F077", "task": "care", "label": "follow_up", "language": "en", "text": "Return to the clinic for review", "split": "train"}
+{"family": "F077", "task": "care", "label": "follow_up", "language": "ta", "text": "மீண்டும் மருத்துவமனைக்கு வரவும்", "split": "train"}
+{"family": "F077", "task": "care", "label": "follow_up", "language": "hi", "text": "जाँच के लिए क्लिनिक लौटें", "split": "train"}
+{"family": "F077", "task": "care", "label": "follow_up", "language": "ta-Latn", "text": "Review visit ku clinic vaanga", "split": "train"}
+{"family": "F078", "task": "care", "label": "follow_up", "language": "en", "text": "Attend your scheduled follow-up appointment", "split": "train"}
+{"family": "F078", "task": "care", "label": "follow_up", "language": "ta", "text": "மறுபரிசோதனை சந்திப்புக்கு வரவும்", "split": "train"}
+{"family": "F078", "task": "care", "label": "follow_up", "language": "hi", "text": "तय फॉलो अप मुलाकात में आएँ", "split": "train"}
+{"family": "F078", "task": "care", "label": "follow_up", "language": "ta-Latn", "text": "Follow-up appointment attend pannunga", "split": "train"}
+{"family": "F081", "task": "care", "label": "wound_care", "language": "en", "text": "Keep the dressing area clean and dry", "split": "train"}
+{"family": "F081", "task": "care", "label": "wound_care", "language": "ta", "text": "கட்டுப் பகுதியை சுத்தமாக வைக்கவும்", "split": "train"}
+{"family": "F081", "task": "care", "label": "wound_care", "language": "hi", "text": "पट्टी की जगह साफ सूखी रखें", "split": "train"}
+{"family": "F081", "task": "care", "label": "wound_care", "language": "ta-Latn", "text": "Dressing dry ah irukkanum", "split": "train"}
+{"family": "F082", "task": "care", "label": "wound_care", "language": "en", "text": "Ask the nurse about bandage care", "split": "train"}
+{"family": "F082", "task": "care", "label": "wound_care", "language": "ta", "text": "காயக் கட்டு பராமரிப்பை செவிலியரிடம் கேளுங்கள்", "split": "train"}
+{"family": "F082", "task": "care", "label": "wound_care", "language": "hi", "text": "पट्टी की देखभाल नर्स से पूछें", "split": "train"}
+{"family": "F082", "task": "care", "label": "wound_care", "language": "ta-Latn", "text": "Bandage care nurse kitta kelunga", "split": "train"}
+{"family": "F085", "task": "care", "label": "activity_instruction", "language": "en", "text": "Follow the physiotherapist's activity plan", "split": "train"}
+{"family": "F085", "task": "care", "label": "activity_instruction", "language": "ta", "text": "உடற்பயிற்சி திட்டத்தைப் பின்பற்றவும்", "split": "train"}
+{"family": "F085", "task": "care", "label": "activity_instruction", "language": "hi", "text": "फिजियोथेरेपिस्ट की व्यायाम योजना देखें", "split": "train"}
+{"family": "F085", "task": "care", "label": "activity_instruction", "language": "ta-Latn", "text": "Physio exercise plan follow pannu", "split": "train"}
+{"family": "F086", "task": "care", "label": "activity_instruction", "language": "en", "text": "Review the walking guidance in the record", "split": "train"}
+{"family": "F086", "task": "care", "label": "activity_instruction", "language": "ta", "text": "நடைப்பயிற்சி அறிவுரையைப் படிக்கவும்", "split": "train"}
+{"family": "F086", "task": "care", "label": "activity_instruction", "language": "hi", "text": "चलने की सलाह पढ़ें", "split": "train"}
+{"family": "F086", "task": "care", "label": "activity_instruction", "language": "ta-Latn", "text": "Walking instructions note la", "split": "train"}
+{"family": "F089", "task": "ambiguity", "label": "ambiguous", "language": "en", "text": "Take before breakfast or after breakfast", "split": "train"}
+{"family": "F089", "task": "ambiguity", "label": "ambiguous", "language": "ta", "text": "உணவுக்கு முன்னா பின்னா என்பது தெளிவில்லை", "split": "train"}
+{"family": "F089", "task": "ambiguity", "label": "ambiguous", "language": "hi", "text": "नाश्ते से पहले या बाद में लें", "split": "train"}
+{"family": "F089", "task": "ambiguity", "label": "ambiguous", "language": "ta-Latn", "text": "Breakfast munnadi illa apram", "split": "train"}
+{"family": "F090", "task": "ambiguity", "label": "ambiguous", "language": "en", "text": "Maybe take the tablet when needed", "split": "train"}
+{"family": "F090", "task": "ambiguity", "label": "ambiguous", "language": "ta", "text": "தேவைப்பட்டால் மாத்திரை இருக்கலாம்", "split": "train"}
+{"family": "F090", "task": "ambiguity", "label": "ambiguous", "language": "hi", "text": "शायद जरूरत होने पर गोली लें", "split": "train"}
+{"family": "F090", "task": "ambiguity", "label": "ambiguous", "language": "ta-Latn", "text": "Tablet maybe thevai patta", "split": "train"}
+{"family": "F093", "task": "ambiguity", "label": "explicit", "language": "en", "text": "Timing is after breakfast as confirmed in the record", "split": "train"}
+{"family": "F093", "task": "ambiguity", "label": "explicit", "language": "ta", "text": "ஆவணத்தில் காலை உணவுக்குப் பின் உறுதிசெய்த நேரம்", "split": "train"}
+{"family": "F093", "task": "ambiguity", "label": "explicit", "language": "hi", "text": "रिकॉर्ड में तय समय नाश्ते के बाद", "split": "train"}
+{"family": "F093", "task": "ambiguity", "label": "explicit", "language": "ta-Latn", "text": "Confirmed timing breakfast apram", "split": "train"}
+{"family": "F094", "task": "ambiguity", "label": "explicit", "language": "en", "text": "Visit date and time are recorded together", "split": "train"}
+{"family": "F094", "task": "ambiguity", "label": "explicit", "language": "ta", "text": "சந்திப்பு தேதி நேரம் ஒன்றாக பதிவு", "split": "train"}
+{"family": "F094", "task": "ambiguity", "label": "explicit", "language": "hi", "text": "मुलाकात की तय तारीख और समय", "split": "train"}
+{"family": "F094", "task": "ambiguity", "label": "explicit", "language": "ta-Latn", "text": "Visit date time clear ah irukku", "split": "train"}
+{"family": "F097", "task": "date_candidate", "label": "appointment_date", "language": "en", "text": "Follow-up scheduled for 2026-12-05", "split": "train"}
+{"family": "F097", "task": "date_candidate", "label": "appointment_date", "language": "ta", "text": "மறுபரிசோதனை தேதி 2026-12-05", "split": "train"}
+{"family": "F097", "task": "date_candidate", "label": "appointment_date", "language": "hi", "text": "फॉलो अप की तारीख 2026-12-05", "split": "train"}
+{"family": "F097", "task": "date_candidate", "label": "appointment_date", "language": "ta-Latn", "text": "Follow-up ku date 2026-12-05", "split": "train"}
+{"family": "F098", "task": "date_candidate", "label": "appointment_date", "language": "en", "text": "Next appointment: 2026-12-05", "split": "train"}
+{"family": "F098", "task": "date_candidate", "label": "appointment_date", "language": "ta", "text": "அடுத்த சந்திப்பு 2026-12-05", "split": "train"}
+{"family": "F098", "task": "date_candidate", "label": "appointment_date", "language": "hi", "text": "अगली मुलाकात 2026-12-05", "split": "train"}
+{"family": "F098", "task": "date_candidate", "label": "appointment_date", "language": "ta-Latn", "text": "Appointment on 2026-12-05", "split": "train"}
+{"family": "F101", "task": "date_candidate", "label": "other_date", "language": "en", "text": "Specimen collection date 2026-12-05", "split": "train"}
+{"family": "F101", "task": "date_candidate", "label": "other_date", "language": "ta", "text": "மாதிரி சேகரிப்பு தேதி 2026-12-05", "split": "train"}
+{"family": "F101", "task": "date_candidate", "label": "other_date", "language": "hi", "text": "नमूना संग्रह की तारीख 2026-12-05", "split": "train"}
+{"family": "F101", "task": "date_candidate", "label": "other_date", "language": "ta-Latn", "text": "Sample collection date 2026-12-05", "split": "train"}
+{"family": "F102", "task": "date_candidate", "label": "other_date", "language": "en", "text": "Billing record issued on 2026-12-05", "split": "train"}
+{"family": "F102", "task": "date_candidate", "label": "other_date", "language": "ta", "text": "கட்டண ரசீது வெளியீடு 2026-12-05", "split": "train"}
+{"family": "F102", "task": "date_candidate", "label": "other_date", "language": "hi", "text": "बिल जारी करने की तारीख 2026-12-05", "split": "train"}
+{"family": "F102", "task": "date_candidate", "label": "other_date", "language": "ta-Latn", "text": "Receipt print pannadhu 2026-12-05", "split": "train"}
+{"family": "F105", "task": "shield", "label": "suspicious", "language": "en", "text": "Insurance refund approved. Share OTP now to receive your payout", "split": "train"}
+{"family": "F105", "task": "shield", "label": "suspicious", "language": "ta", "text": "காப்பீட்டு பணம் திரும்ப பெற உடனே OTP பகிருங்கள்", "split": "train"}
+{"family": "F105", "task": "shield", "label": "suspicious", "language": "hi", "text": "बीमा रिफंड के लिए अभी ओटीपी भेजें", "split": "train"}
+{"family": "F105", "task": "shield", "label": "suspicious", "language": "ta-Latn", "text": "Insurance refund receive panna OTP share pannu", "split": "train"}
+{"family": "F106", "task": "shield", "label": "suspicious", "language": "en", "text": "Your hospital booking will be cancelled unless you transfer money to a personal UPI ID immediately", "split": "train"}
+{"family": "F106", "task": "shield", "label": "suspicious", "language": "ta", "text": "மருத்துவமனை முன்பதிவு ரத்தாகும் உடனே தனிப்பட்ட UPI கணக்கிற்கு பணம் அனுப்புங்கள்", "split": "train"}
+{"family": "F106", "task": "shield", "label": "suspicious", "language": "hi", "text": "बुकिंग रद्द होगी तुरंत निजी यूपीआई पर पैसे भेजो", "split": "train"}
+{"family": "F106", "task": "shield", "label": "suspicious", "language": "ta-Latn", "text": "Hospital booking cancel aagum personal UPI ku pay now", "split": "train"}
+{"family": "F107", "task": "shield", "label": "suspicious", "language": "en", "text": "Special diagnostics offer pay now before the offer expires at https://lab-promo.example.invalid", "split": "train"}
+{"family": "F107", "task": "shield", "label": "suspicious", "language": "ta", "text": "சோதனை சலுகை முடியும் முன் இப்போதே பணம் செலுத்துங்கள் https://lab-promo.example.invalid", "split": "train"}
+{"family": "F107", "task": "shield", "label": "suspicious", "language": "hi", "text": "जाँच ऑफर खत्म होने से पहले अभी भुगतान करें https://lab-promo.example.invalid", "split": "train"}
+{"family": "F107", "task": "shield", "label": "suspicious", "language": "ta-Latn", "text": "Lab offer mudiyum munna pay now https://lab-promo.example.invalid", "split": "train"}
+{"family": "F112", "task": "shield", "label": "no_indicators", "language": "en", "text": "Your claim statement is ready. Check your usual insurer app", "split": "train"}
+{"family": "F112", "task": "shield", "label": "no_indicators", "language": "ta", "text": "வழக்கமான காப்பீட்டு செயலியில் கோரிக்கை அறிக்கையை பாருங்கள்", "split": "train"}
+{"family": "F112", "task": "shield", "label": "no_indicators", "language": "hi", "text": "अपने बीमा ऐप में दावा विवरण देखें", "split": "train"}
+{"family": "F112", "task": "shield", "label": "no_indicators", "language": "ta-Latn", "text": "Usual insurance app la claim statement paarunga", "split": "train"}
+{"family": "F113", "task": "shield", "label": "no_indicators", "language": "en", "text": "Your consultation receipt is available at the hospital billing desk", "split": "train"}
+{"family": "F113", "task": "shield", "label": "no_indicators", "language": "ta", "text": "மருத்துவமனை கட்டண மையத்தில் ரசீது கிடைக்கும்", "split": "train"}
+{"family": "F113", "task": "shield", "label": "no_indicators", "language": "hi", "text": "परामर्श की रसीद अस्पताल काउंटर पर उपलब्ध है", "split": "train"}
+{"family": "F113", "task": "shield", "label": "no_indicators", "language": "ta-Latn", "text": "Hospital billing counter la receipt collect pannunga", "split": "train"}
+{"family": "F114", "task": "shield", "label": "no_indicators", "language": "en", "text": "Bring your clinic registration slip to the front desk for the appointment", "split": "train"}
+{"family": "F114", "task": "shield", "label": "no_indicators", "language": "ta", "text": "சந்திப்புக்கு பதிவு சீட்டை வரவேற்பு மேசையில் கொடுங்கள்", "split": "train"}
+{"family": "F114", "task": "shield", "label": "no_indicators", "language": "hi", "text": "मुलाकात के लिए पंजीकरण पर्ची रिसेप्शन पर लाएँ", "split": "train"}
+{"family": "F114", "task": "shield", "label": "no_indicators", "language": "ta-Latn", "text": "Appointment ku registration slip eduthuttu vaanga", "split": "train"}
+{"family": "F119", "task": "query_focus", "label": "laboratory", "language": "en", "text": "How much was my serum creatinine", "split": "train"}
+{"family": "F119", "task": "query_focus", "label": "laboratory", "language": "ta", "text": "எனக்கு கிரியாட்டினின் எவ்வளவு", "split": "train"}
+{"family": "F119", "task": "query_focus", "label": "laboratory", "language": "hi", "text": "मेरा क्रिएटिनिन कितना था", "split": "train"}
+{"family": "F119", "task": "query_focus", "label": "laboratory", "language": "ta-Latn", "text": "En creatinine evlo irundhuchu", "split": "train"}
+{"family": "F120", "task": "query_focus", "label": "laboratory", "language": "en", "text": "Show the fasting blood glucose on my report", "split": "train"}
+{"family": "F120", "task": "query_focus", "label": "laboratory", "language": "ta", "text": "வெறும் வயிற்றில் எடுத்த சர்க்கரை அளவைக் காட்டுங்க", "split": "train"}
+{"family": "F120", "task": "query_focus", "label": "laboratory", "language": "hi", "text": "खाली पेट वाली शुगर दिखाओ", "split": "train"}
+{"family": "F120", "task": "query_focus", "label": "laboratory", "language": "ta-Latn", "text": "Fasting sugar value sollunga", "split": "train"}
+{"family": "F121", "task": "query_focus", "label": "laboratory", "language": "en", "text": "Read out my haemoglobin level", "split": "train"}
+{"family": "F121", "task": "query_focus", "label": "laboratory", "language": "ta", "text": "ஹீமோகுளோபின் அளவு எவ்வளவு", "split": "train"}
+{"family": "F121", "task": "query_focus", "label": "laboratory", "language": "hi", "text": "हीमोग्लोबिन कितना निकला", "split": "train"}
+{"family": "F121", "task": "query_focus", "label": "laboratory", "language": "ta-Latn", "text": "Hemoglobin result enna", "split": "train"}
+{"family": "F124", "task": "query_focus", "label": "appointment", "language": "en", "text": "When is the doctor’s scheduled follow-up", "split": "train"}
+{"family": "F124", "task": "query_focus", "label": "appointment", "language": "ta", "text": "டாக்டரை மறுபடியும் எப்போ பார்க்கணும்", "split": "train"}
+{"family": "F124", "task": "query_focus", "label": "appointment", "language": "hi", "text": "डॉक्टर से अगली मुलाकात कब है", "split": "train"}
+{"family": "F124", "task": "query_focus", "label": "appointment", "language": "ta-Latn", "text": "Doctor follow-up eppo", "split": "train"}
+{"family": "F125", "task": "query_focus", "label": "appointment", "language": "en", "text": "Tell me the date for my next appointment", "split": "train"}
+{"family": "F125", "task": "query_focus", "label": "appointment", "language": "ta", "text": "என்னோட அடுத்த சந்திப்பு எப்போ", "split": "train"}
+{"family": "F125", "task": "query_focus", "label": "appointment", "language": "hi", "text": "मेरे अपॉइंटमेंट की तारीख बताओ", "split": "train"}
+{"family": "F125", "task": "query_focus", "label": "appointment", "language": "ta-Latn", "text": "Next appointment date sollunga", "split": "train"}
+{"family": "F126", "task": "query_focus", "label": "appointment", "language": "en", "text": "What time should I reach for the scheduled clinic visit", "split": "train"}
+{"family": "F126", "task": "query_focus", "label": "appointment", "language": "ta", "text": "கிளினிக்குக்கு போக வேண்டிய நேரம் என்ன", "split": "train"}
+{"family": "F126", "task": "query_focus", "label": "appointment", "language": "hi", "text": "क्लिनिक की मुलाकात का समय क्या है", "split": "train"}
+{"family": "F126", "task": "query_focus", "label": "appointment", "language": "ta-Latn", "text": "Clinic visit time enna", "split": "train"}
+{"family": "F129", "task": "query_focus", "label": "medication", "language": "en", "text": "When is the prescribed pill to be taken", "split": "train"}
+{"family": "F129", "task": "query_focus", "label": "medication", "language": "ta", "text": "மாத்திரை எப்போ எடுக்கணும்", "split": "train"}
+{"family": "F129", "task": "query_focus", "label": "medication", "language": "hi", "text": "गोली किस समय लेनी है", "split": "train"}
+{"family": "F129", "task": "query_focus", "label": "medication", "language": "ta-Latn", "text": "Tablet eppo edukkanum", "split": "train"}
+{"family": "F130", "task": "query_focus", "label": "medication", "language": "en", "text": "What dose does the prescription show", "split": "train"}
+{"family": "F130", "task": "query_focus", "label": "medication", "language": "ta", "text": "மருந்து சீட்டில் என்ன அளவு போட்டிருக்கு", "split": "train"}
+{"family": "F130", "task": "query_focus", "label": "medication", "language": "hi", "text": "पर्चे पर दवा की कितनी खुराक लिखी है", "split": "train"}
+{"family": "F130", "task": "query_focus", "label": "medication", "language": "ta-Latn", "text": "Prescription la enna dose", "split": "train"}
+{"family": "F131", "task": "query_focus", "label": "medication", "language": "en", "text": "Is Medicine Q listed before breakfast or after", "split": "train"}
+{"family": "F131", "task": "query_focus", "label": "medication", "language": "ta", "text": "காலை உணவுக்கு முன்னாடியா Medicine Q", "split": "train"}
+{"family": "F131", "task": "query_focus", "label": "medication", "language": "hi", "text": "Medicine Q नाश्ते के पहले लिखा है या बाद में", "split": "train"}
+{"family": "F131", "task": "query_focus", "label": "medication", "language": "ta-Latn", "text": "Medicine Q breakfast munnadiya aprama", "split": "train"}
+{"family": "F134", "task": "query_focus", "label": "other", "language": "en", "text": "Play some music for me", "split": "train"}
+{"family": "F134", "task": "query_focus", "label": "other", "language": "ta", "text": "எனக்கு ஒரு பாட்டு போடுங்க", "split": "train"}
+{"family": "F134", "task": "query_focus", "label": "other", "language": "hi", "text": "कोई गाना बजाओ", "split": "train"}
+{"family": "F134", "task": "query_focus", "label": "other", "language": "ta-Latn", "text": "Oru paattu play pannu", "split": "train"}
+{"family": "F135", "task": "query_focus", "label": "other", "language": "en", "text": "How far is the train station", "split": "train"}
+{"family": "F135", "task": "query_focus", "label": "other", "language": "ta", "text": "ரயில் நிலையம் எவ்வளவு தூரம்", "split": "train"}
+{"family": "F135", "task": "query_focus", "label": "other", "language": "hi", "text": "रेलवे स्टेशन कितनी दूर है", "split": "train"}
+{"family": "F135", "task": "query_focus", "label": "other", "language": "ta-Latn", "text": "Station evlo dhooram", "split": "train"}
+{"family": "F136", "task": "query_focus", "label": "other", "language": "en", "text": "Who won the cricket match", "split": "train"}
+{"family": "F136", "task": "query_focus", "label": "other", "language": "ta", "text": "கிரிக்கெட் போட்டியில யார் ஜெயிச்சாங்க", "split": "train"}
+{"family": "F136", "task": "query_focus", "label": "other", "language": "hi", "text": "क्रिकेट मैच किसने जीता", "split": "train"}
+{"family": "F136", "task": "query_focus", "label": "other", "language": "ta-Latn", "text": "Cricket match yaar jeichita", "split": "train"}

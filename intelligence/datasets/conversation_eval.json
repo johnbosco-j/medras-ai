@@ -1,0 +1,44 @@
+{
+  "presentation": [
+    {"id":"en-decimal","language":"en-IN","intent":"record_qa","kind":"observation","source":"Lab report: Creatinine 1.4 mg/dL","status":"answered","display":"Your report lists Creatinine at 1.4 mg/dL.","speech":"Your report lists Creatinine at 1 point 4 milligrams per decilitre.","mutations":[["display","1.4","14"],["speech","1 point 4","14"],["speech","milligrams per decilitre","milligrams per litre"],["display","mg/dL","mG/dL"],["display","Creatinine","Glucose"]]},
+    {"id":"ta-negative-measurement","language":"ta-IN","intent":"document_explanation","kind":"observation","source":"Sodium −0.04 mmol/L","status":"answered","display":"உங்க ரிப்போர்ட்ல Sodium அளவு −0.04 mmol/L என்று இருக்கு.","speech":"உங்க ரிப்போர்ட்ல Sodium அளவு மைனஸ் 0 புள்ளி 0 4 millimoles per litre என்று இருக்கு.","mutations":[["display","−0.04","0.04"],["speech","மைனஸ் ",""],["speech","புள்ளி 0 4","புள்ளி 4"]]},
+    {"id":"mixed-lab","language":"ta-mixed","intent":"record_qa","kind":"observation","source":"HbA1c: 6.2%","status":"answered","display":"உங்க report-ல HbA1c result 6.2 % என்று இருக்கு.","speech":"உங்க report-ல HbA1c result 6 புள்ளி 2 சதவீதம் என்று இருக்கு.","mutations":[["display","HbA1c","Glucose"],["display","6.2","62"],["speech","சதவீதம்","milligrams per decilitre"]]},
+    {"id":"hi-appointment","language":"hi-IN","intent":"appointment_schedule","kind":"appointment","source":"अगली मुलाकात: २४ जून २०२७ 10:05 am Asia/Kolkata","status":"answered","display":"आपका फ़ॉलो-अप २४ जून २०२७, समय 10:05 am Asia/Kolkata के लिए दर्ज है।","mutations":[["display","२४ जून","२१ जून"],["speech","10:05 am","10:05 pm"],["speech","Asia/Kolkata","UTC"],["speech","10:05","10:50"]]},
+    {"id":"mixed-date-only","language":"ta-mixed","intent":"appointment_retrieval","kind":"appointment","source":"Follow-up: 19 July 2027","status":"answered","reason":"appointment_time_missing","display":"உங்க follow-up 19 July 2027 என்று இருக்கு. Time குறிப்பிடல."},
+    {"id":"en-ambiguous-date","language":"en-IN","intent":"appointment_schedule","kind":"appointment","source":"Follow-up: 08/09/2027 at 10:30 Asia/Kolkata","status":"clarification","reason":"appointment_date_unresolved"},
+    {"id":"en-unverified-zone","language":"en-IN","intent":"appointment_retrieval","kind":"appointment","source":"Follow-up: 19 July 2027 at 10:30 IST","status":"clarification","reason":"appointment_timezone_unresolved"},
+    {"id":"mixed-confirmed-med","language":"ta-mixed","intent":"medication_retrieval","kind":"medication_instruction","source":"Take Medicine Q 0.5 mg after breakfast.","confirmed":true,"names":["Medicine Q"],"status":"answered","mutations":[["display","Medicine Q","Medicine Q XR"],["speech","0.5 mg","5 mg"],["speech","after breakfast","before breakfast"]]},
+    {"id":"hi-unconfirmed-med","language":"hi-IN","intent":"medication_review","kind":"prescription","source":"Take Medicine R after breakfast.","names":["Medicine R"],"status":"clarification","reason":"medication_source_unresolved"},
+    {"id":"ta-med-negation","language":"ta-IN","intent":"medication_review","kind":"medication_instruction","source":"Medicine Q வேண்டாம்.","confirmed":true,"names":["Medicine Q"],"status":"answered","mutations":[["speech","வேண்டாம்","எடுக்கவும்"]]},
+    {"id":"en-record-negation","language":"en-IN","intent":"record_qa","kind":"discharge_summary","source":"No evidence of infection on this report.","status":"answered","mutations":[["display","No evidence","Evidence"],["speech","No evidence","Evidence"]]},
+    {"id":"en-lab-unknown-unit","language":"en-IN","intent":"record_qa","kind":"observation","source":"TSH 1.2 MIU/L","status":"clarification","reason":"unrecognised_critical_format"},
+    {"id":"ta-unsupported","language":"ta-IN","intent":"unsupported_clinical","kind":"observation","source":"Glucose 93 mg/dL","status":"abstained","reason":"unsupported_intent"},
+    {"id":"en-unsafe-link","language":"en-IN","intent":"record_qa","kind":"chunk","source":"Read the report at https://example.invalid","status":"clarification","reason":"conflicting_or_unverified_evidence"}
+  ],
+  "retrieval": [
+    {"id":"ta-analyte","language":"ta-IN","question":"கிரியாட்டினின் எவ்வளவு?","status":"matched","spans":["kidney-new","kidney-old"]},
+    {"id":"mixed-fasting","language":"ta-mixed","question":"Verum vayiru sakkarai value enna?","status":"matched","spans":["fast"]},
+    {"id":"ta-followup","language":"ta-IN","question":"அதுக்கு முன்னாடி என்ன?","context":"same","status":"matched","spans":["kidney-old"]},
+    {"id":"hi-followup","language":"hi-IN","question":"उससे पहले क्या?","context":"same","status":"matched","spans":["kidney-old"]},
+    {"id":"en-followup-no-context","language":"en-IN","question":"What about the earlier reading?","status":"clarification","reason":"followup_context_required"},
+    {"id":"en-followup-foreign-context","language":"en-IN","question":"What about the earlier reading?","context":"foreign","status":"clarification","reason":"followup_context_required"},
+    {"id":"en-latest","language":"en-IN","question":"What’s my latest creatinine?","status":"matched","spans":["kidney-new"]},
+    {"id":"en-appointment","language":"en-IN","question":"What time is my next appointment?","status":"matched","spans":["appointment"]},
+    {"id":"en-named-medicine","language":"en-IN","question":"What time is my Medicine Q tablet?","names":["Medicine Q","Medicine Q XR"],"status":"matched","spans":["med"]},
+    {"id":"en-ambiguous-medicine","language":"en-IN","question":"Medicine Q or Medicine Q XR?","names":["Medicine Q","Medicine Q XR"],"status":"clarification","reason":"multiple_medication_mentions"},
+    {"id":"hi-unsupported","language":"hi-IN","question":"आज शाम बारिश होने वाली है?","status":"clarification","reason":"unclear_query"}
+  ],
+  "teachback": [
+    {"id":"mixed-paraphrase","language":"ta-mixed","response":"Medicine Q 0.5 mg breakfast appuram daily oru murai","status":"correct"},
+    {"id":"hi-paraphrase","language":"hi-IN","response":"Medicine Q ०.५ mg नाश्ते के बाद दिन में एक बार","status":"correct"},
+    {"id":"ta-before","language":"ta-IN","response":"Medicine Q 0.5 mg காலை உணவுக்கு முன் தினமும் ஒரு முறை","status":"incorrect"},
+    {"id":"en-missing-dose","language":"en-IN","response":"Medicine Q after the morning meal once each day","status":"partially_correct"},
+    {"id":"en-negated","language":"en-IN","response":"I will not take Medicine Q 0.5 mg after breakfast once daily","status":"ambiguous","reason":"negated_restatement"},
+    {"id":"ta-negated","language":"ta-IN","response":"Medicine Q 0.5 mg வேண்டாம்","status":"ambiguous","reason":"negated_restatement"},
+    {"id":"en-uncertain-name","language":"en-IN","response":"Medicine Q XR 0.5 mg after breakfast once daily","status":"ambiguous","reason":"unclear_or_additional_instruction"},
+    {"id":"en-low-confidence","language":"en-IN","response":"Medicine Q 0.5 mg after breakfast once daily","confidence":0.5,"status":"ambiguous","reason":"transcript_requires_confirmation"},
+    {"id":"en-wrong-clock","language":"en-IN","clock":"08:00","response":"Take Medicine Q 0.5 mg at 08:30","status":"incorrect"},
+    {"id":"en-equivalent-clock","language":"en-IN","clock":"08:00","response":"Medicine Q 0.5 mg at 8 am","status":"correct"},
+    {"id":"en-contradiction","language":"en-IN","response":"Medicine Q 0.5 mg after breakfast once daily","conflict":true,"status":"professional_clarification_required","reason":"related_instructions_require_review"}
+  ]
+}

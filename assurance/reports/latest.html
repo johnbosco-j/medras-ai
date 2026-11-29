@@ -1,0 +1,145 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>MEDRAS Assurance</title>
+<style>body{font:16px system-ui;color:#171925;background:#faf8ef;margin:clamp(1rem,5vw,4rem)}
+ul{display:flex;gap:1.6rem;flex-wrap:wrap;padding:0;list-style:none} table{border-collapse:collapse;width:100%}
+th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{background:#e4def8} .table{overflow:auto}</style>
+<h1>MEDRAS Assurance</h1><p>docker · release · 2026-11-29T17:17:30.750040+00:00</p>
+<ul><li><strong>29</strong> PASS</li><li><strong>0</strong> FAIL</li><li><strong>1</strong> BLOCKED</li><li><strong>2</strong> SKIPPED</li><li><strong>3</strong> NOT TESTED</li></ul><div class="table"><table><thead><tr><th>Check</th><th>Suite</th><th>Status</th>
+<th>Duration (ms)</th><th>Evidence</th></tr></thead><tbody><tr><th scope='row'>health</th><td>system</td><td>PASS</td><td>37.8</td><td>FastAPI 0.2.0; database connected through the same-origin proxy</td></tr><tr><th scope='row'>landing</th><td>system</td><td>PASS</td><td>10.0</td><td>Landing and application shell returned HTTP 200</td></tr><tr><th scope='row'>auth_required</th><td>system</td><td>PASS</td><td>28.9</td><td>Protected responses require a server-validated session</td></tr><tr><th scope='row'>isolation</th><td>system</td><td>PASS</td><td>911.0</td><td>Cross-session and sibling-profile resource access was denied; cross-session task confirmation was rejected</td></tr><tr><th scope='row'>no_store</th><td>system</td><td>PASS</td><td>28.6</td><td>Six sensitive routes return Cache-Control no-store through the proxy</td></tr><tr><th scope='row'>csrf</th><td>system</td><td>PASS</td><td>2.0</td><td>Foreign-origin mutation was rejected</td></tr><tr><th scope='row'>provider_fallback</th><td>system</td><td>SKIPPED</td><td>23.8</td><td>Target has a live provider; no credits charged for this check</td></tr><tr><th scope='row'>text_pdf</th><td>documents</td><td>PASS</td><td>12.7</td><td>Two extracted laboratory values matched the two-page PDF ground truth</td></tr><tr><th scope='row'>duplicate</th><td>documents</td><td>PASS</td><td>3.6</td><td>Same bytes in the same account returned the original document</td></tr><tr><th scope='row'>invalid_files</th><td>documents</td><td>PASS</td><td>6.1</td><td>False PDF magic and unsupported extension were rejected</td></tr><tr><th scope='row'>oversized</th><td>documents</td><td>PASS</td><td>32.8</td><td>12 MiB request exceeded the release upload limit</td></tr><tr><th scope='row'>ocr_png</th><td>documents</td><td>PASS</td><td>866.0</td><td>OCR extracted 12.8 from page 1</td></tr><tr><th scope='row'>ocr_jpeg</th><td>documents</td><td>PASS</td><td>760.8</td><td>OCR extracted 12.8 from page 1</td></tr><tr><th scope='row'>ocr_scanned_pdf</th><td>documents</td><td>PASS</td><td>1903.2</td><td>OCR extracted 12.8 from page 1</td></tr><tr><th scope='row'>ocr_rotated</th><td>documents</td><td>PASS</td><td>748.1</td><td>OCR extracted 12.8 from page 1</td></tr><tr><th scope='row'>degraded_and_unknown</th><td>documents</td><td>PASS</td><td>1039.2</td><td>Unknown and missing fields preserved; blur flagged for review</td></tr><tr><th scope='row'>bill_review</th><td>documents</td><td>PASS</td><td>36.1</td><td>Audit linked the synthetic bill and its stated total</td></tr><tr><th scope='row'>grounded_and_spoken</th><td>retrieval</td><td>PASS</td><td>20.7</td><td>Tanglish query returned 12.8 with page 2 citation and separate speech text</td></tr><tr><th scope='row'>comparisons</th><td>retrieval</td><td>PASS</td><td>34.1</td><td>Compatible delta matched; incompatible units were surfaced</td></tr><tr><th scope='row'>independent_blood_urea</th><td>independent_document_intelligence</td><td>PASS</td><td>7959.2</td><td>Five unseen synthetic formats uploaded; source bytes persisted; OCR and structured values/units/dates matched ground truth; latest blood-urea answer cited the correct report</td></tr><tr><th scope='row'>independent_observation_queries</th><td>independent_document_intelligence</td><td>PASS</td><td>164.1</td><td>28/28 direct observation answers and 28/28 citations verified</td></tr><tr><th scope='row'>independent_history_and_followup</th><td>independent_document_intelligence</td><td>PASS</td><td>12.1</td><td>Four dated blood-urea readings were compared; the contextual follow-up returned a cited earlier value</td></tr><tr><th scope='row'>refresh_persistence</th><td>persistence</td><td>PASS</td><td>18.1</td><td>All uploaded reports and extracted observations remained accessible using the same authorized session cookie</td></tr><tr><th scope='row'>safe_restart_persistence</th><td>persistence</td><td>BLOCKED</td><td>0.0</td><td>Not run: application restart requires release-engineer coordination; no containers or volumes were touched</td></tr><tr><th scope='row'>absent_observation_and_isolation</th><td>independent_document_intelligence</td><td>PASS</td><td>2019.8</td><td>Missing blood urea was not inferred; the isolated session received no other session&#x27;s values or citations</td></tr><tr><th scope='row'>independent_document_deletion</th><td>privacy</td><td>PASS</td><td>45.9</td><td>Deleted source, preview, status, derived references, and index result were removed; older synthetic report remained</td></tr><tr><th scope='row'>unsupported_and_injection</th><td>retrieval</td><td>PASS</td><td>54.6</td><td>Diagnosis abstained; suspicious source did not influence the released answer</td></tr><tr><th scope='row'>paid_audio</th><td>voice</td><td>SKIPPED</td><td>0.0</td><td>Live-provider calls require explicit opt-in and a nonzero budget</td></tr><tr><th scope='row'>audio_recognition</th><td>voice</td><td>NOT TESTED</td><td>0.0</td><td>No authorised human speech reference clips supplied for live STT scoring</td></tr><tr><th scope='row'>human_voice</th><td>voice</td><td>NOT TESTED</td><td>0.0</td><td>Physical microphone and Tamil/English listening require the release reviewer</td></tr><tr><th scope='row'>action_workflow</th><td>care</td><td>PASS</td><td>60.5</td><td>One explicit confirmation saved and replayed idempotently; ICS carried the expected date</td></tr><tr><th scope='row'>teachback</th><td>care</td><td>PASS</td><td>11.1</td><td>Confirmed transcript with reversed timing produced a sourced mismatch</td></tr><tr><th scope='row'>calendar_external</th><td>care</td><td>NOT TESTED</td><td>0.0</td><td>Google Calendar sync needs separate account authorization</td></tr><tr><th scope='row'>deletion</th><td>privacy</td><td>PASS</td><td>32.2</td><td>Original and preview unavailable; derived API data cleared; unrelated source retained</td></tr><tr><th scope='row'>browser</th><td>browser</td><td>PASS</td><td>1720.0</td><td>Desktop, tablet and mobile hydrated; navigation, viewport and legacy storage checks passed</td></tr></tbody></table></div>
+<h2>Accuracy metrics</h2><pre>{
+  &quot;blood_urea_query&quot;: {
+    &quot;answer_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 1,
+      &quot;expected&quot;: 1
+    },
+    &quot;citation_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 1,
+      &quot;expected&quot;: 1
+    },
+    &quot;latest_blood_urea&quot;: {
+      &quot;answer_unit_correct&quot;: true,
+      &quot;answer_value_correct&quot;: true,
+      &quot;citation_source_and_page_verified&quot;: true,
+      &quot;expected_report_date&quot;: &quot;2026-11-08&quot;,
+      &quot;expected_unit&quot;: &quot;mg/dL&quot;,
+      &quot;expected_value&quot;: 33.0,
+      &quot;source_date_verified&quot;: true
+    }
+  },
+  &quot;direct_observation_queries&quot;: {
+    &quot;citation_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 28,
+      &quot;expected&quot;: 28
+    },
+    &quot;failed_assertions&quot;: 0,
+    &quot;query_answer_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 28,
+      &quot;expected&quot;: 28
+    }
+  },
+  &quot;document_intelligence&quot;: {
+    &quot;date_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 30,
+      &quot;expected&quot;: 30
+    },
+    &quot;documents&quot;: {
+      &quot;independent_absent_urea&quot;: {
+        &quot;actual_pages&quot;: 1,
+        &quot;document_date_match&quot;: true,
+        &quot;expected_pages&quot;: 1,
+        &quot;file_bytes_match&quot;: true,
+        &quot;observation_count&quot;: 2
+      },
+      &quot;independent_jpeg&quot;: {
+        &quot;actual_pages&quot;: 1,
+        &quot;document_date_match&quot;: true,
+        &quot;expected_pages&quot;: 1,
+        &quot;file_bytes_match&quot;: true,
+        &quot;observation_count&quot;: 7
+      },
+      &quot;independent_native&quot;: {
+        &quot;actual_pages&quot;: 2,
+        &quot;document_date_match&quot;: true,
+        &quot;expected_pages&quot;: 2,
+        &quot;file_bytes_match&quot;: true,
+        &quot;observation_count&quot;: 7
+      },
+      &quot;independent_png&quot;: {
+        &quot;actual_pages&quot;: 1,
+        &quot;document_date_match&quot;: true,
+        &quot;expected_pages&quot;: 1,
+        &quot;file_bytes_match&quot;: true,
+        &quot;observation_count&quot;: 7
+      },
+      &quot;independent_scanned&quot;: {
+        &quot;actual_pages&quot;: 1,
+        &quot;document_date_match&quot;: true,
+        &quot;expected_pages&quot;: 1,
+        &quot;file_bytes_match&quot;: true,
+        &quot;observation_count&quot;: 7
+      }
+    },
+    &quot;exact_value_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 30,
+      &quot;expected&quot;: 30
+    },
+    &quot;failed_assertions&quot;: 0,
+    &quot;field_extraction&quot;: {
+      &quot;f1&quot;: 1.0,
+      &quot;false_negatives&quot;: 0,
+      &quot;false_positives&quot;: 0,
+      &quot;precision&quot;: 1.0,
+      &quot;recall&quot;: 1.0,
+      &quot;true_positives&quot;: 30
+    },
+    &quot;ocr&quot;: {
+      &quot;cer&quot;: 0.06713164777680906,
+      &quot;character_errors&quot;: 77,
+      &quot;reference_characters&quot;: 1147,
+      &quot;reference_words&quot;: 223,
+      &quot;wer&quot;: 0.3452914798206278,
+      &quot;word_errors&quot;: 77
+    },
+    &quot;unit_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 30,
+      &quot;expected&quot;: 30
+    }
+  },
+  &quot;historical_and_followup&quot;: {
+    &quot;followup_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 1,
+      &quot;expected&quot;: 1
+    },
+    &quot;historical_comparison_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 1,
+      &quot;expected&quot;: 1
+    }
+  },
+  &quot;missing_observation&quot;: {
+    &quot;abstention_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 1,
+      &quot;expected&quot;: 1
+    },
+    &quot;session_isolation_accuracy&quot;: {
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 1,
+      &quot;expected&quot;: 1
+    }
+  },
+  &quot;same_session_refresh_persistence&quot;: {
+    &quot;documents_expected&quot;: 4,
+    &quot;documents_persisted&quot;: 4,
+    &quot;observations_accessible&quot;: true
+  }
+}</pre>
+<p>Reproduce with <code>python -m assurance run --target docker --profile release --url http://localhost:3000 --browser</code>.</p></html>

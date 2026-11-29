@@ -1,0 +1,121 @@
+{
+  "synthetic": true,
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "python": "3.9.6",
+  "llama_cpp_python": "0.3.16",
+  "gpu_layers": -1,
+  "threads": 2,
+  "context": 2048,
+  "weight_bytes": 491400032,
+  "weight_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "startup_seconds": 0.319,
+  "median_ms": 166.578,
+  "process_peak_rss_bytes": 661127168,
+  "valid_selections": 5,
+  "correct": 1,
+  "n": 12,
+  "cases": [
+    {
+      "language": "en",
+      "expected": 1,
+      "selected": 0,
+      "correct": false,
+      "milliseconds": 93.35
+    },
+    {
+      "language": "en",
+      "expected": 0,
+      "selected": null,
+      "correct": false,
+      "milliseconds": 76.629
+    },
+    {
+      "language": "en",
+      "expected": 2,
+      "selected": null,
+      "correct": false,
+      "milliseconds": 89.913
+    },
+    {
+      "language": "ta",
+      "expected": 2,
+      "selected": 0,
+      "correct": false,
+      "milliseconds": 167.066
+    },
+    {
+      "language": "ta",
+      "expected": 1,
+      "selected": 2,
+      "correct": false,
+      "milliseconds": 243.721
+    },
+    {
+      "language": "ta",
+      "expected": 0,
+      "selected": null,
+      "correct": false,
+      "milliseconds": 219.903
+    },
+    {
+      "language": "hi",
+      "expected": 1,
+      "selected": 2,
+      "correct": false,
+      "milliseconds": 208.369
+    },
+    {
+      "language": "hi",
+      "expected": 2,
+      "selected": null,
+      "correct": false,
+      "milliseconds": 134.78
+    },
+    {
+      "language": "hi",
+      "expected": 0,
+      "selected": null,
+      "correct": false,
+      "milliseconds": 285.488
+    },
+    {
+      "language": "ta-Latn",
+      "expected": 2,
+      "selected": null,
+      "correct": false,
+      "milliseconds": 116.426
+    },
+    {
+      "language": "ta-Latn",
+      "expected": 0,
+      "selected": null,
+      "correct": false,
+      "milliseconds": 166.09
+    },
+    {
+      "language": "ta-Latn",
+      "expected": 1,
+      "selected": 1,
+      "correct": true,
+      "milliseconds": 321.297
+    }
+  ],
+  "by_language": {
+    "en": {
+      "correct": 0,
+      "n": 3
+    },
+    "hi": {
+      "correct": 0,
+      "n": 3
+    },
+    "ta": {
+      "correct": 0,
+      "n": 3
+    },
+    "ta-Latn": {
+      "correct": 1,
+      "n": 3
+    }
+  }
+}

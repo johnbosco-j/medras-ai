@@ -1,0 +1,25 @@
+{
+  "scope": "synthetic adapter audition; human listening remains separate",
+  "cases": [
+    {
+      "language": "ta-IN",
+      "model": "bulbul:v4-flash",
+      "speaker": "gokul_ta_narration",
+      "total_ms": 1611.3,
+      "status": "PASS",
+      "duration_s": 4.78,
+      "bytes": 76486,
+      "sample": "audition-ta-IN.mp3"
+    },
+    {
+      "language": "en-IN",
+      "model": "bulbul:v4-flash",
+      "speaker": "simran_en_customer",
+      "total_ms": 1735.9,
+      "status": "PASS",
+      "duration_s": 7.21,
+      "bytes": 115356,
+      "sample": "audition-en-IN.mp3"
+    }
+  ]
+}

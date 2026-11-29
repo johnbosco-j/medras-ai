@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <defs>
+    <radialGradient id="orbAura" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#DCE6FF" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#0047DF" stop-opacity="0.9"/>
+      <stop offset="78%" stop-color="#087F78" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#EADBF8" stop-opacity="0.25"/>
+    </radialGradient>
+    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0047DF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FAFAE9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="#FAFAE9"/>
+  <rect x="28" y="28" width="1224" height="664" rx="34" fill="#FFFFFF" stroke="#17191F" stroke-opacity="0.10" stroke-width="2"/>
+
+  <!-- Top Yellow Pill -->
+  <rect x="76" y="76" width="446" height="44" rx="22" fill="#FFE46B"/>
+  <text x="299" y="104" fill="#17191F" font-family="monospace" font-size="16" font-weight="bold" text-anchor="middle">VOICE-FIRST HEALTHCARE ACCESS</text>
+
+  <!-- Editorial Headline -->
+  <text x="76" y="242" fill="#17191F" font-family="Arial,sans-serif" font-size="78" font-weight="900">Your health.</text>
+  <text x="76" y="336" fill="#0047DF" font-family="Georgia,serif" font-size="84" font-style="italic">Your voice.</text>
+  <text x="76" y="418" fill="#17191F" font-family="Arial,sans-serif" font-size="32" font-weight="bold">MEDRAS AI · by Riven</text>
+
+  <!-- Crisp Value Pills -->
+  <rect x="76" y="476" width="222" height="54" rx="27" fill="#0047DF"/>
+  <text x="187" y="510" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="19" font-weight="bold" text-anchor="middle">Tamil &amp; English</text>
+
+  <rect x="314" y="476" width="228" height="54" rx="27" fill="#DCE6FF"/>
+  <text x="428" y="510" fill="#17191F" font-family="Arial,sans-serif" font-size="19" font-weight="bold" text-anchor="middle">Cited Evidence</text>
+
+  <rect x="558" y="476" width="218" height="54" rx="27" fill="#D4EDDF"/>
+  <text x="667" y="510" fill="#087F78" font-family="Arial,sans-serif" font-size="19" font-weight="bold" text-anchor="middle">Teach-Back</text>
+
+  <!-- Right Organic Pearlescent Living Voice Orb -->
+  <circle cx="995" cy="348" r="245" fill="url(#orbGlow)"/>
+  <circle cx="995" cy="348" r="186" fill="url(#orbAura)"/>
+  <circle cx="995" cy="348" r="204" stroke="#0047DF" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="995" cy="348" r="224" stroke="#087F78" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="10 10"/>
+
+  <!-- Luminous Acoustic Equalizer Inside Orb -->
+  <rect x="922" y="316" width="16" height="64" rx="8" fill="#FAFAE9" fill-opacity="0.9"/>
+  <rect x="952" y="280" width="16" height="136" rx="8" fill="#FFE46B"/>
+  <rect x="984" y="246" width="18" height="204" rx="9" fill="#FFFFFF"/>
+  <rect x="1018" y="286" width="16" height="124" rx="8" fill="#FFE46B"/>
+  <rect x="1048" y="318" width="16" height="60" rx="8" fill="#FAFAE9" fill-opacity="0.9"/>
+
+  <!-- Bottom Navy Telemetry Strip -->
+  <rect x="76" y="588" width="1128" height="68" rx="22" fill="#11161D"/>
+  <text x="112" y="629" fill="#FAFAE9" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Scan · Speak · Cite Source · Teach-Back · Confirm Local Schedule</text>
+  <rect x="938" y="603" width="242" height="38" rx="19" fill="#FFE46B"/>
+  <text x="1059" y="628" fill="#17191F" font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle">Keyless Docker Demo</text>
+</svg>

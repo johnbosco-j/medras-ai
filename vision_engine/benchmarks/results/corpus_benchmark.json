@@ -1,0 +1,795 @@
+{
+  "capabilities": {
+    "platform": {
+      "system": "Darwin",
+      "machine": "arm64",
+      "python_version": "3.11.18",
+      "apple_silicon": true
+    },
+    "engines": {
+      "spatial_table_v1": {
+        "available": true,
+        "license": "MIT (MEDRAS Vision)",
+        "weight_download_mb": 0,
+        "cpu_compatible": true,
+        "docker_ready": true,
+        "notes": "2D word-coordinate grid reconstruction + multiline merge + supervised column-role classifier."
+      },
+      "tesseract_ocr": {
+        "available": true,
+        "binary_path": "/opt/homebrew/bin/tesseract",
+        "license": "Apache-2.0",
+        "cpu_compatible": true,
+        "docker_ready": true
+      },
+      "docling_tableformer": {
+        "available": true,
+        "license": "MIT (Docling + TableFormer)",
+        "weight_download_mb": 550,
+        "cpu_compatible": true,
+        "docker_ready": true,
+        "notes": "Requires Python >=3.10; downloads TableFormer/layout weights on first use unless cached."
+      },
+      "granite_docling_258m": {
+        "available": true,
+        "mlx_available": true,
+        "hf_transformers_available": true,
+        "license": "Apache-2.0 (ibm-granite/granite-docling-258M)",
+        "weight_download_mb": 520,
+        "cpu_compatible": true,
+        "docker_ready": false,
+        "notes": "MLX runs on Apple Silicon macOS only (never Linux Docker); HF CPU inference is optional."
+      },
+      "paddleocr_pp_structure": {
+        "available": false,
+        "license": "Apache-2.0",
+        "cpu_compatible": true,
+        "docker_ready": false
+      },
+      "pdfplumber": {
+        "available": true
+      },
+      "opencv": {
+        "available": true
+      }
+    }
+  },
+  "baseline_reported_in_assurance": {
+    "complete_fields": 7,
+    "expected_fields": 24,
+    "complete_accuracy": 0.2917,
+    "exact_value_accuracy": 0.625,
+    "unit_accuracy": 0.3333,
+    "missing_values": 9,
+    "unexpected_observations": 3
+  },
+  "engines": [
+    {
+      "engine": "spatial_table_deterministic",
+      "expected_fields": 24,
+      "complete_fields": 24,
+      "complete_accuracy": 1.0,
+      "exact_value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "date_accuracy": 1.0,
+      "page_accuracy": 1.0,
+      "reference_range_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "missing_values": 0,
+      "incorrect_values": 0,
+      "reference_range_substitutions": 0,
+      "unexpected_observations": 0,
+      "review_required_count": 0,
+      "total_latency_ms": 2271.96,
+      "process_peak_rss_mb": 276.7,
+      "per_fixture": {
+        "renal_history": {
+          "complete": 12,
+          "expected": 12,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 16.73,
+          "mismatches": []
+        },
+        "borderless_reordered": {
+          "complete": 4,
+          "expected": 4,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 5.4,
+          "mismatches": []
+        },
+        "scanned_multipage": {
+          "complete": 5,
+          "expected": 5,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 1649.91,
+          "mismatches": []
+        },
+        "photographed_table": {
+          "complete": 3,
+          "expected": 3,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 599.38,
+          "mismatches": []
+        }
+      }
+    },
+    {
+      "engine": "spatial_table_supervised",
+      "expected_fields": 24,
+      "complete_fields": 24,
+      "complete_accuracy": 1.0,
+      "exact_value_accuracy": 1.0,
+      "unit_accuracy": 1.0,
+      "date_accuracy": 1.0,
+      "page_accuracy": 1.0,
+      "reference_range_accuracy": 1.0,
+      "flag_accuracy": 1.0,
+      "missing_values": 0,
+      "incorrect_values": 0,
+      "reference_range_substitutions": 0,
+      "unexpected_observations": 0,
+      "review_required_count": 0,
+      "total_latency_ms": 2295.67,
+      "process_peak_rss_mb": 276.7,
+      "per_fixture": {
+        "renal_history": {
+          "complete": 12,
+          "expected": 12,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 13.5,
+          "mismatches": []
+        },
+        "borderless_reordered": {
+          "complete": 4,
+          "expected": 4,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 5.5,
+          "mismatches": []
+        },
+        "scanned_multipage": {
+          "complete": 5,
+          "expected": 5,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 1670.15,
+          "mismatches": []
+        },
+        "photographed_table": {
+          "complete": 3,
+          "expected": 3,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 606.04,
+          "mismatches": []
+        }
+      }
+    },
+    {
+      "engine": "docling_tableformer_accurate",
+      "expected_fields": 24,
+      "complete_fields": 9,
+      "complete_accuracy": 0.375,
+      "exact_value_accuracy": 0.375,
+      "unit_accuracy": 0.375,
+      "date_accuracy": 0.375,
+      "page_accuracy": 0.375,
+      "reference_range_accuracy": 0.375,
+      "flag_accuracy": 0.375,
+      "missing_values": 15,
+      "incorrect_values": 0,
+      "reference_range_substitutions": 0,
+      "unexpected_observations": 0,
+      "review_required_count": 0,
+      "total_latency_ms": 29918.32,
+      "process_peak_rss_mb": 2676.2,
+      "per_fixture": {
+        "renal_history": {
+          "complete": 6,
+          "expected": 12,
+          "missing": 6,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 16147.02,
+          "mismatches": [
+            {
+              "metric": "blood_urea",
+              "page": 2,
+              "expected": {
+                "val": 42.1,
+                "unit": "mg/dL",
+                "date": "2026-11-09",
+                "range": "15 - 40",
+                "flag": "HIGH"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "bun",
+              "page": 2,
+              "expected": {
+                "val": 19.5,
+                "unit": "mg/dL",
+                "date": "2026-11-09",
+                "range": "7.0 - 20.0",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "creatinine",
+              "page": 2,
+              "expected": {
+                "val": 1.07,
+                "unit": "mg/dL",
+                "date": "2026-11-09",
+                "range": "0.60 - 1.20",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "hemoglobin",
+              "page": 2,
+              "expected": {
+                "val": 13.2,
+                "unit": "g/dL",
+                "date": "2026-11-09",
+                "range": "12.0 - 15.5",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "hba1c",
+              "page": 2,
+              "expected": {
+                "val": 5.4,
+                "unit": "%",
+                "date": "2026-11-09",
+                "range": "4.0 - 5.6",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "platelets",
+              "page": 2,
+              "expected": {
+                "val": 261000.0,
+                "unit": "/uL",
+                "date": "2026-11-09",
+                "range": "150 - 450",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            }
+          ]
+        },
+        "borderless_reordered": {
+          "complete": 0,
+          "expected": 4,
+          "missing": 4,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 701.72,
+          "mismatches": [
+            {
+              "metric": "blood_urea",
+              "page": 1,
+              "expected": {
+                "val": 37.4,
+                "unit": "mg/dL",
+                "date": "2026-11-18",
+                "range": "15 - 40",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "bun",
+              "page": 1,
+              "expected": {
+                "val": 17.9,
+                "unit": "mg/dL",
+                "date": "2026-11-18",
+                "range": "7.0 - 20.0",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "sodium",
+              "page": 1,
+              "expected": {
+                "val": 139.0,
+                "unit": "mmol/L",
+                "date": "2026-11-18",
+                "range": "135 - 145",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "glucose",
+              "page": 1,
+              "expected": {
+                "val": 68.0,
+                "unit": "mg/dL",
+                "date": "2026-11-18",
+                "range": "70 - 100",
+                "flag": "LOW"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            }
+          ]
+        },
+        "scanned_multipage": {
+          "complete": 0,
+          "expected": 5,
+          "missing": 5,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 8249.31,
+          "mismatches": [
+            {
+              "metric": "blood_urea",
+              "page": 1,
+              "expected": {
+                "val": 35.8,
+                "unit": "mg/dL",
+                "date": "2026-09-04",
+                "range": "15 - 40",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "bun",
+              "page": 1,
+              "expected": {
+                "val": 16.9,
+                "unit": "mg/dL",
+                "date": "2026-09-04",
+                "range": "7.0 - 20.0",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "blood_urea",
+              "page": 2,
+              "expected": {
+                "val": 40.7,
+                "unit": "mg/dL",
+                "date": "2026-11-12",
+                "range": "15 - 40",
+                "flag": "HIGH"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "bun",
+              "page": 2,
+              "expected": {
+                "val": 19.1,
+                "unit": "mg/dL",
+                "date": "2026-11-12",
+                "range": "7.0 - 20.0",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "hba1c",
+              "page": 2,
+              "expected": {
+                "val": 5.7,
+                "unit": "%",
+                "date": "2026-11-12",
+                "range": "4.0 - 5.6",
+                "flag": "HIGH"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            }
+          ]
+        },
+        "photographed_table": {
+          "complete": 3,
+          "expected": 3,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 4819.87,
+          "mismatches": []
+        }
+      }
+    },
+    {
+      "engine": "granite_docling_258m_mlx",
+      "expected_fields": 24,
+      "complete_fields": 13,
+      "complete_accuracy": 0.5417,
+      "exact_value_accuracy": 0.7917,
+      "unit_accuracy": 0.5417,
+      "date_accuracy": 0.7917,
+      "page_accuracy": 0.7917,
+      "reference_range_accuracy": 0.7917,
+      "flag_accuracy": 0.75,
+      "missing_values": 5,
+      "incorrect_values": 0,
+      "reference_range_substitutions": 0,
+      "unexpected_observations": 0,
+      "review_required_count": 6,
+      "total_latency_ms": 121525.6,
+      "process_peak_rss_mb": 2676.2,
+      "per_fixture": {
+        "renal_history": {
+          "complete": 6,
+          "expected": 12,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 102331.85,
+          "mismatches": [
+            {
+              "metric": "blood_urea",
+              "page": 1,
+              "expected": {
+                "val": 34.6,
+                "unit": "mg/dL",
+                "date": "2026-10-02",
+                "range": "15 - 40",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": 34.6,
+                "unit": null,
+                "date": "2026-10-02",
+                "range": "15 - 40",
+                "flag": "normal",
+                "page": 1
+              }
+            },
+            {
+              "metric": "bun",
+              "page": 1,
+              "expected": {
+                "val": 16.8,
+                "unit": "mg/dL",
+                "date": "2026-10-02",
+                "range": "7.0 - 20.0",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": 16.8,
+                "unit": null,
+                "date": "2026-10-02",
+                "range": "7.0 - 20.0",
+                "flag": "normal",
+                "page": 1
+              }
+            },
+            {
+              "metric": "creatinine",
+              "page": 1,
+              "expected": {
+                "val": 0.92,
+                "unit": "mg/dL",
+                "date": "2026-10-02",
+                "range": "0.60 - 1.20",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": 0.92,
+                "unit": null,
+                "date": "2026-10-02",
+                "range": "0.60 - 1.20",
+                "flag": "normal",
+                "page": 1
+              }
+            },
+            {
+              "metric": "hemoglobin",
+              "page": 1,
+              "expected": {
+                "val": 11.8,
+                "unit": "g/dL",
+                "date": "2026-10-02",
+                "range": "12.0 - 15.5",
+                "flag": "LOW"
+              },
+              "actual": {
+                "val": 11.8,
+                "unit": null,
+                "date": "2026-10-02",
+                "range": "12.0 - 15.5",
+                "flag": "low",
+                "page": 1
+              }
+            },
+            {
+              "metric": "hba1c",
+              "page": 1,
+              "expected": {
+                "val": 5.8,
+                "unit": "%",
+                "date": "2026-10-02",
+                "range": "4.0 - 5.6",
+                "flag": "HIGH"
+              },
+              "actual": {
+                "val": 5.8,
+                "unit": null,
+                "date": "2026-10-02",
+                "range": "4.0 - 5.6",
+                "flag": "high",
+                "page": 1
+              }
+            },
+            {
+              "metric": "platelets",
+              "page": 1,
+              "expected": {
+                "val": 245000.0,
+                "unit": "/uL",
+                "date": "2026-10-02",
+                "range": "150 - 450",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": 245000.0,
+                "unit": null,
+                "date": "2026-10-02",
+                "range": "150 - 450",
+                "flag": "high",
+                "page": 1
+              }
+            }
+          ]
+        },
+        "borderless_reordered": {
+          "complete": 4,
+          "expected": 4,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 5222.21,
+          "mismatches": []
+        },
+        "scanned_multipage": {
+          "complete": 0,
+          "expected": 5,
+          "missing": 5,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 8652.56,
+          "mismatches": [
+            {
+              "metric": "blood_urea",
+              "page": 1,
+              "expected": {
+                "val": 35.8,
+                "unit": "mg/dL",
+                "date": "2026-09-04",
+                "range": "15 - 40",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "bun",
+              "page": 1,
+              "expected": {
+                "val": 16.9,
+                "unit": "mg/dL",
+                "date": "2026-09-04",
+                "range": "7.0 - 20.0",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "blood_urea",
+              "page": 2,
+              "expected": {
+                "val": 40.7,
+                "unit": "mg/dL",
+                "date": "2026-11-12",
+                "range": "15 - 40",
+                "flag": "HIGH"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "bun",
+              "page": 2,
+              "expected": {
+                "val": 19.1,
+                "unit": "mg/dL",
+                "date": "2026-11-12",
+                "range": "7.0 - 20.0",
+                "flag": "NORMAL"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            },
+            {
+              "metric": "hba1c",
+              "page": 2,
+              "expected": {
+                "val": 5.7,
+                "unit": "%",
+                "date": "2026-11-12",
+                "range": "4.0 - 5.6",
+                "flag": "HIGH"
+              },
+              "actual": {
+                "val": null,
+                "unit": null,
+                "date": null,
+                "range": null,
+                "flag": null,
+                "page": null
+              }
+            }
+          ]
+        },
+        "photographed_table": {
+          "complete": 3,
+          "expected": 3,
+          "missing": 0,
+          "wrong": 0,
+          "unexpected": 0,
+          "latency_ms": 5317.52,
+          "mismatches": []
+        }
+      }
+    }
+  ]
+}

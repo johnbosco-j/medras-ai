@@ -1,0 +1,366 @@
+{
+  "timestamp": "2026-11-29T15:48:05.559365+00:00",
+  "target": "docker",
+  "origin": "localhost:13000",
+  "profile": "full",
+  "commit": null,
+  "application_version": "0.2.0",
+  "reproduce": "python -m assurance run --target docker --profile full --url http://localhost:13000",
+  "accuracy_metrics": {
+    "historical_and_followup": {
+      "historical_comparison_accuracy": {
+        "correct": 0,
+        "expected": 1,
+        "accuracy": 0.0
+      },
+      "followup_accuracy": {
+        "correct": 0,
+        "expected": 1,
+        "accuracy": 0.0
+      }
+    }
+  },
+  "live_provider_request_budget": 0,
+  "evidence_query_requests": 13,
+  "performance": {
+    "GET /health": {
+      "n": 1,
+      "median_ms": 20.02
+    },
+    "GET /": {
+      "n": 1,
+      "median_ms": 5.69
+    },
+    "GET /app": {
+      "n": 1,
+      "median_ms": 3.5
+    },
+    "GET /documents": {
+      "n": 26,
+      "median_ms": 11.26
+    },
+    "GET /observations": {
+      "n": 7,
+      "median_ms": 10.46
+    },
+    "GET /care-tasks": {
+      "n": 7,
+      "median_ms": 11.44
+    },
+    "GET /graph": {
+      "n": 6,
+      "median_ms": 12.02
+    },
+    "GET /passport": {
+      "n": 6,
+      "median_ms": 11.18
+    },
+    "POST /auth": {
+      "n": 2,
+      "median_ms": 30.71
+    },
+    "GET /profiles": {
+      "n": 2,
+      "median_ms": 19.01
+    },
+    "POST /query": {
+      "n": 16,
+      "median_ms": 14.49
+    },
+    "POST /documents": {
+      "n": 18,
+      "median_ms": 106.7
+    },
+    "POST /care-tasks": {
+      "n": 1,
+      "median_ms": 16.41
+    },
+    "POST /actions": {
+      "n": 3,
+      "median_ms": 14.79
+    },
+    "POST /demo": {
+      "n": 1,
+      "median_ms": 4.91
+    },
+    "GET /providers": {
+      "n": 2,
+      "median_ms": 4.99
+    },
+    "POST /voice": {
+      "n": 1,
+      "median_ms": 7.31
+    },
+    "GET /bills": {
+      "n": 1,
+      "median_ms": 8.47
+    },
+    "DELETE /documents": {
+      "n": 15,
+      "median_ms": 30.89
+    },
+    "GET /timeline": {
+      "n": 2,
+      "median_ms": 16.1
+    },
+    "POST /teachback": {
+      "n": 1,
+      "median_ms": 19.02
+    }
+  },
+  "schema_version": 2,
+  "counts": {
+    "PASS": 22,
+    "FAIL": 2,
+    "BLOCKED": 7,
+    "SKIPPED": 1,
+    "NOT TESTED": 3
+  },
+  "results": [
+    {
+      "id": "health",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 20.1,
+      "detail": "FastAPI 0.2.0; database connected through the same-origin proxy"
+    },
+    {
+      "id": "landing",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 9.24,
+      "detail": "Landing and application shell returned HTTP 200"
+    },
+    {
+      "id": "auth_required",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 43.8,
+      "detail": "Protected responses require a server-validated session"
+    },
+    {
+      "id": "isolation",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 1023.87,
+      "detail": "Cross-session and sibling-profile resource access was denied; cross-session task confirmation was rejected"
+    },
+    {
+      "id": "no_store",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 53.14,
+      "detail": "Six sensitive routes return Cache-Control no-store through the proxy"
+    },
+    {
+      "id": "csrf",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 4.92,
+      "detail": "Foreign-origin mutation was rejected"
+    },
+    {
+      "id": "provider_fallback",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 12.97,
+      "detail": "Missing or disabled provider returned an explicit fallback response"
+    },
+    {
+      "id": "text_pdf",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 20.44,
+      "detail": "Two extracted laboratory values matched the two-page PDF ground truth"
+    },
+    {
+      "id": "duplicate",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 8.27,
+      "detail": "Same bytes in the same account returned the original document"
+    },
+    {
+      "id": "invalid_files",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 12.45,
+      "detail": "False PDF magic and unsupported extension were rejected"
+    },
+    {
+      "id": "oversized",
+      "suite": "documents",
+      "status": "BLOCKED",
+      "duration_ms": 14.84,
+      "detail": "Connection closed while uploading; the HTTP response and 413 status were not observed"
+    },
+    {
+      "id": "ocr_png",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 799.39,
+      "detail": "OCR extracted 12.8 from page 1"
+    },
+    {
+      "id": "ocr_jpeg",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 1533.04,
+      "detail": "OCR extracted 12.8 from page 1"
+    },
+    {
+      "id": "ocr_scanned_pdf",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 709.71,
+      "detail": "OCR extracted 12.8 from page 1"
+    },
+    {
+      "id": "ocr_rotated",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 2528.47,
+      "detail": "OCR extracted 12.8 from page 1"
+    },
+    {
+      "id": "degraded_and_unknown",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 687.96,
+      "detail": "Unknown and missing fields preserved; blur flagged for review"
+    },
+    {
+      "id": "bill_review",
+      "suite": "documents",
+      "status": "PASS",
+      "duration_ms": 58.07,
+      "detail": "Audit linked the synthetic bill and its stated total"
+    },
+    {
+      "id": "grounded_and_spoken",
+      "suite": "retrieval",
+      "status": "PASS",
+      "duration_ms": 20.61,
+      "detail": "Tanglish query returned 12.8 with page 2 citation and separate speech text"
+    },
+    {
+      "id": "comparisons",
+      "suite": "retrieval",
+      "status": "PASS",
+      "duration_ms": 70.95,
+      "detail": "Compatible delta matched; incompatible units were surfaced"
+    },
+    {
+      "id": "independent_blood_urea",
+      "suite": "independent_document_intelligence",
+      "status": "BLOCKED",
+      "duration_ms": 178.92,
+      "detail": "Connection closed while uploading; the HTTP response and 413 status were not observed"
+    },
+    {
+      "id": "independent_observation_queries",
+      "suite": "independent_document_intelligence",
+      "status": "BLOCKED",
+      "duration_ms": 109.66,
+      "detail": "Connection closed while uploading; the HTTP response and 413 status were not observed"
+    },
+    {
+      "id": "independent_history_and_followup",
+      "suite": "independent_document_intelligence",
+      "status": "FAIL",
+      "duration_ms": 49.81,
+      "detail": "Blood-urea history/follow-up failed to preserve four dated readings and answer from prior context"
+    },
+    {
+      "id": "refresh_persistence",
+      "suite": "persistence",
+      "status": "BLOCKED",
+      "duration_ms": 7.46,
+      "detail": "Connection closed while uploading; the HTTP response and 413 status were not observed"
+    },
+    {
+      "id": "safe_restart_persistence",
+      "suite": "persistence",
+      "status": "BLOCKED",
+      "duration_ms": 0.0,
+      "detail": "Not run: application restart requires release-engineer coordination; no containers or volumes were touched"
+    },
+    {
+      "id": "absent_observation_and_isolation",
+      "suite": "independent_document_intelligence",
+      "status": "BLOCKED",
+      "duration_ms": 6.46,
+      "detail": "Connection closed while uploading; the HTTP response and 413 status were not observed"
+    },
+    {
+      "id": "independent_document_deletion",
+      "suite": "privacy",
+      "status": "FAIL",
+      "duration_ms": 6298.89,
+      "detail": "Deleting the latest report removed unrelated blood-urea evidence or left stale latest evidence"
+    },
+    {
+      "id": "unsupported_and_injection",
+      "suite": "retrieval",
+      "status": "PASS",
+      "duration_ms": 185.8,
+      "detail": "Diagnosis abstained; suspicious source did not influence the released answer"
+    },
+    {
+      "id": "paid_audio",
+      "suite": "voice",
+      "status": "SKIPPED",
+      "duration_ms": 0.01,
+      "detail": "Live-provider calls require explicit opt-in and a nonzero budget"
+    },
+    {
+      "id": "audio_recognition",
+      "suite": "voice",
+      "status": "NOT TESTED",
+      "duration_ms": 0.0,
+      "detail": "No authorised human speech reference clips supplied for live STT scoring"
+    },
+    {
+      "id": "human_voice",
+      "suite": "voice",
+      "status": "NOT TESTED",
+      "duration_ms": 0.0,
+      "detail": "Physical microphone and Tamil/English listening require the release reviewer"
+    },
+    {
+      "id": "action_workflow",
+      "suite": "care",
+      "status": "PASS",
+      "duration_ms": 151.33,
+      "detail": "One explicit confirmation saved and replayed idempotently; ICS carried the expected date"
+    },
+    {
+      "id": "teachback",
+      "suite": "care",
+      "status": "PASS",
+      "duration_ms": 33.04,
+      "detail": "Confirmed transcript with reversed timing produced a sourced mismatch"
+    },
+    {
+      "id": "calendar_external",
+      "suite": "care",
+      "status": "NOT TESTED",
+      "duration_ms": 0.01,
+      "detail": "Google Calendar sync needs separate account authorization"
+    },
+    {
+      "id": "deletion",
+      "suite": "privacy",
+      "status": "PASS",
+      "duration_ms": 114.61,
+      "detail": "Original and preview unavailable; derived API data cleared; unrelated source retained"
+    },
+    {
+      "id": "browser",
+      "suite": "browser",
+      "status": "BLOCKED",
+      "duration_ms": 0.02,
+      "detail": "Enable Playwright with --browser"
+    }
+  ]
+}

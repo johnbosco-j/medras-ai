@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:15,000
+In India, patients often leave clinics with lab PDFs and prescriptions they struggle to act on. Meet MEDRAS AI — a voice-first Patient Care OS.
+
+2
+00:00:15,000 --> 00:00:30,000
+Everything starts cleanly via keyless Docker Compose with an audio-reactive 3D voice orb, 2D fallback, and synthetic DEMO-001 isolation.
+
+3
+00:00:30,000 --> 00:00:55,000
+Upload real synthetic lab reports and a discharge summary. PyMuPDF extracts values with page-level provenance and flags uncertain fields.
+
+4
+00:00:55,000 --> 00:01:25,000
+Speak in Tamil or Tanglish: "Ennoda latest blood report-la enna change irukku?" MEDRAS compares compatible units, speaks in Tamil, and cites exact pages.
+
+5
+00:01:25,000 --> 00:01:45,000
+Click any citation to inspect the original page preview. Incompatible units and missing values are separated rather than guessed.
+
+6
+00:01:45,000 --> 00:02:05,000
+During teach-back, saying "before breakfast" when the record says "after breakfast" triggers a source-cited mismatch alert.
+
+7
+00:02:05,000 --> 00:02:25,000
+Follow-up dates require explicit confirmation before writing an idempotent local calendar entry and downloadable ICS file.
+
+8
+00:02:25,000 --> 00:02:50,000
+MEDRAS Shield, deterministic bill audit, and strict profile isolation protect patients. Your Health. Your Language. Your Voice.

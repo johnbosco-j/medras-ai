@@ -1,0 +1,99 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      APP_NAME: MEDRAS AI
+      APP_VERSION: ${APP_VERSION:-0.2.0}
+      APP_ENV: ${APP_ENV:-development}
+      PUBLIC_DEMO: ${PUBLIC_DEMO:-false}
+      TRUSTED_WEB_ORIGINS: ${TRUSTED_WEB_ORIGINS:-http://localhost:3000,http://127.0.0.1:3000}
+      VOICE_REQUESTS_PER_HOUR: ${VOICE_REQUESTS_PER_HOUR:-20}
+      DEBUG: ${DEBUG:-false}
+      DEMO_MODE: ${DEMO_MODE:-true}
+      LIVE_PROVIDER_IN_PUBLIC_DEMO: ${LIVE_PROVIDER_IN_PUBLIC_DEMO:-false}
+      HOST: ${HOST:-0.0.0.0}
+      PORT: ${PORT:-8000}
+      DATABASE_URL: ${DATABASE_URL:-sqlite+aiosqlite:////app/medras_data/medras.db}
+      UPLOAD_DIR: ${UPLOAD_DIR:-/app/medras_data/uploads}
+      INDEX_DIR: ${INDEX_DIR:-/app/medras_data/index}
+      MAX_UPLOAD_SIZE_MB: ${MAX_UPLOAD_SIZE_MB:-10}
+      SECRET_KEY: ${SECRET_KEY:-medras-development-only-change-before-use}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-60}
+      SESSION_TOKEN_TTL_HOURS: ${SESSION_TOKEN_TTL_HOURS:-24}
+      SPEECH_PROVIDER: ${SPEECH_PROVIDER:-none}
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      SARVAM_BASE_URL: ${SARVAM_BASE_URL:-https://api.sarvam.ai}
+      SARVAM_TTS_MODEL: ${SARVAM_TTS_MODEL:-bulbul:v4-flash}
+      SARVAM_STT_MODEL: ${SARVAM_STT_MODEL:-saaras:v4}
+      SARVAM_STT_MODE: ${SARVAM_STT_MODE:-codemix}
+      SARVAM_TTS_SPEAKER_TA: ${SARVAM_TTS_SPEAKER_TA:-gokul_ta_narration}
+      SARVAM_TTS_SPEAKER_EN: ${SARVAM_TTS_SPEAKER_EN:-simran_en_customer}
+      SARVAM_TTS_SPEAKER_HI: ${SARVAM_TTS_SPEAKER_HI:-kavya_hi_conversational}
+      SARVAM_TTS_PACE: ${SARVAM_TTS_PACE:-1.0}
+      SARVAM_TTS_SAMPLE_RATE: ${SARVAM_TTS_SAMPLE_RATE:-22050}
+      SARVAM_TTS_CODEC: ${SARVAM_TTS_CODEC:-mp3}
+      SARVAM_PRONUNCIATION_DICT_ID: ${SARVAM_PRONUNCIATION_DICT_ID:-}
+      LOCAL_SPEECH_ENABLED: ${LOCAL_SPEECH_ENABLED:-false}
+      LLM_PROVIDER: ${LLM_PROVIDER:-none}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4o-mini}
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY:-}
+      GOOGLE_MODEL: ${GOOGLE_MODEL:-gemini-2.5-flash}
+      LOCAL_LLM_ENABLED: ${LOCAL_LLM_ENABLED:-false}
+      LOCAL_LLM_MODEL: ${LOCAL_LLM_MODEL:-}
+      GOOGLE_CALENDAR_CLIENT_ID: ${GOOGLE_CALENDAR_CLIENT_ID:-}
+      GOOGLE_CALENDAR_CLIENT_SECRET: ${GOOGLE_CALENDAR_CLIENT_SECRET:-}
+      GOOGLE_CALENDAR_REDIRECT_URI: ${GOOGLE_CALENDAR_REDIRECT_URI:-http://localhost:3000/auth/google/callback}
+      RETRIEVAL_TOP_K: ${RETRIEVAL_TOP_K:-5}
+      MIN_CONFIDENCE_THRESHOLD: ${MIN_CONFIDENCE_THRESHOLD:-0.6}
+      TESSERACT_CMD: ${TESSERACT_CMD:-tesseract}
+      TESSERACT_LANG: ${TESSERACT_LANG:-eng+tam}
+      DEFAULT_TIMEZONE: ${DEFAULT_TIMEZONE:-Asia/Kolkata}
+    ports:
+      - "127.0.0.1:${MEDRAS_BACKEND_PORT:-8000}:8000"
+    volumes:
+      - medras_data:/app/medras_data
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+    init: true
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        BACKEND_INTERNAL_URL: http://backend:8000
+    environment:
+      BACKEND_INTERNAL_URL: http://backend:8000
+      MEDRAS_PUBLIC_ORIGIN: ${MEDRAS_PUBLIC_ORIGIN:-http://localhost:${MEDRAS_FRONTEND_PORT:-3000}}
+    ports:
+      - "127.0.0.1:${MEDRAS_FRONTEND_PORT:-3000}:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+    init: true
+
+volumes:
+  medras_data:

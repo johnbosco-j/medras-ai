@@ -1,0 +1,20 @@
+{
+  "layout_fields": "4/4",
+  "source_page": 1,
+  "exact_source_bytes": true,
+  "reprocess_preserved_values": true,
+  "transcription": {
+    "status": "ok",
+    "provider": "sarvam",
+    "model": "saaras:v4"
+  },
+  "cited_answer": "13.9 g/dL, page 1",
+  "synthesis": {
+    "status": "ok",
+    "provider": "sarvam",
+    "model": "bulbul:v4-flash",
+    "requested_speaker": "gokul_ta_narration",
+    "requested_pace": 1.0
+  },
+  "calendar_saved": true
+}

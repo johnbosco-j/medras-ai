@@ -1,0 +1,33 @@
+# Run on an authorized persistent host behind its HTTPS ingress.
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    environment:
+      APP_ENV: production
+      DEMO_MODE: "true"
+      PUBLIC_DEMO: "true"
+      SECRET_KEY: ${MEDRAS_SESSION_SECRET:?Set a strong server-side session secret}
+      DATABASE_URL: sqlite+aiosqlite:////app/medras_data/medras.db
+      UPLOAD_DIR: /app/medras_data/uploads
+      INDEX_DIR: /app/medras_data/index
+      TRUSTED_WEB_ORIGINS: ${MEDRAS_PUBLIC_ORIGIN:?Set the HTTPS frontend origin}
+      MAX_UPLOAD_SIZE_MB: "4"
+      LLM_PROVIDER: none
+      SPEECH_PROVIDER: none
+      LIVE_PROVIDER_IN_PUBLIC_DEMO: "false"
+      VOICE_REQUESTS_PER_HOUR: "0"
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - type: bind
+        source: ${MEDRAS_DATA_DIR:?Select an owned persistent private directory}
+        target: /app/medras_data
+    restart: unless-stopped
+    init: true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5

@@ -1,0 +1,1187 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>MEDRAS Assurance</title>
+<style>body{font:16px system-ui;color:#171925;background:#faf8ef;margin:clamp(1rem,5vw,4rem)}
+ul{display:flex;gap:1.6rem;flex-wrap:wrap;padding:0;list-style:none} table{border-collapse:collapse;width:100%}
+th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{background:#e4def8} .table{overflow:auto}</style>
+<h1>MEDRAS Assurance</h1><p>black-box reader comparison · table-reading · 2026-11-29T15:50:37.890412+00:00</p>
+<ul><li><strong>0</strong> PASS</li><li><strong>4</strong> FAIL</li><li><strong>0</strong> BLOCKED</li><li><strong>0</strong> SKIPPED</li><li><strong>4</strong> NOT TESTED</li></ul><div class="table"><table><thead><tr><th>Check</th><th>Suite</th><th>Status</th>
+<th>Duration (ms)</th><th>Evidence</th></tr></thead><tbody><tr><th scope='row'>baseline_renal_history</th><td>vision_table_reading</td><td>FAIL</td><td>168.7</td><td>complete=0/12; missing=12; wrong=0; range_substitutions=0; review=6</td></tr><tr><th scope='row'>baseline_borderless_reordered</th><td>vision_table_reading</td><td>FAIL</td><td>73.4</td><td>complete=0/4; missing=4; wrong=0; range_substitutions=0; review=2</td></tr><tr><th scope='row'>baseline_scanned_multipage</th><td>vision_table_reading</td><td>FAIL</td><td>1434.6</td><td>complete=0/5; missing=5; wrong=0; range_substitutions=0; review=0</td></tr><tr><th scope='row'>baseline_photographed_table</th><td>vision_table_reading</td><td>FAIL</td><td>800.7</td><td>complete=0/3; missing=3; wrong=0; range_substitutions=0; review=1</td></tr><tr><th scope='row'>vision_renal_history</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No vision reader URL configured</td></tr><tr><th scope='row'>vision_borderless_reordered</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No vision reader URL configured</td></tr><tr><th scope='row'>vision_scanned_multipage</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No vision reader URL configured</td></tr><tr><th scope='row'>vision_photographed_table</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No vision reader URL configured</td></tr></tbody></table></div>
+<h2>Accuracy metrics</h2><pre>{
+  &quot;baseline_reader&quot;: {
+    &quot;application_version&quot;: &quot;0.2.0&quot;,
+    &quot;complete_field_accuracy&quot;: {
+      &quot;accuracy&quot;: 0.0,
+      &quot;correct&quot;: 0,
+      &quot;expected&quot;: 24
+    },
+    &quot;configured&quot;: true,
+    &quot;date_accuracy&quot;: {
+      &quot;accuracy&quot;: 0.25,
+      &quot;correct&quot;: 6,
+      &quot;expected&quot;: 24
+    },
+    &quot;exact_value_accuracy&quot;: {
+      &quot;accuracy&quot;: 0.0,
+      &quot;correct&quot;: 0,
+      &quot;expected&quot;: 24
+    },
+    &quot;expected_fields&quot;: 24,
+    &quot;extraction_versions&quot;: [],
+    &quot;fixture_results&quot;: {
+      &quot;borderless_reordered&quot;: {
+        &quot;actual_page_count&quot;: 1,
+        &quot;expected_page_count&quot;: 1,
+        &quot;extraction_version&quot;: null,
+        &quot;fields&quot;: [
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-18&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Blood Urea&quot;,
+            &quot;metric&quot;: &quot;blood_urea&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;15 - 40&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 37.4
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-18&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;BUN&quot;,
+            &quot;metric&quot;: &quot;bun&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;7.0 - 20.0&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 17.9
+          },
+          {
+            &quot;date_actual&quot;: &quot;2026-11-18&quot;,
+            &quot;date_correct&quot;: true,
+            &quot;date_expected&quot;: &quot;2026-11-18&quot;,
+            &quot;flag_actual&quot;: &quot;unknown&quot;,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: true,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Sodium&quot;,
+            &quot;metric&quot;: &quot;sodium&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: 1,
+            &quot;page_correct&quot;: true,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;135 - 145&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: true,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mmol/L&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 139.0
+          },
+          {
+            &quot;date_actual&quot;: &quot;2026-11-18&quot;,
+            &quot;date_correct&quot;: true,
+            &quot;date_expected&quot;: &quot;2026-11-18&quot;,
+            &quot;flag_actual&quot;: &quot;unknown&quot;,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;LOW&quot;,
+            &quot;incorrect_field&quot;: true,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Glucose&quot;,
+            &quot;metric&quot;: &quot;glucose&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: 1,
+            &quot;page_correct&quot;: true,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;70 - 100&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: true,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 68.0
+          }
+        ],
+        &quot;metrics&quot;: {
+          &quot;complete_field_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 4
+          },
+          &quot;complete_fields&quot;: 0,
+          &quot;date_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.5,
+            &quot;correct&quot;: 2,
+            &quot;expected&quot;: 4
+          },
+          &quot;exact_value_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 4
+          },
+          &quot;expected_fields&quot;: 4,
+          &quot;flag_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 4
+          },
+          &quot;incorrect_fields&quot;: 2,
+          &quot;incorrect_values&quot;: 0,
+          &quot;missing_values&quot;: 4,
+          &quot;page_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.5,
+            &quot;correct&quot;: 2,
+            &quot;expected&quot;: 4
+          },
+          &quot;reference_range_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 4
+          },
+          &quot;reference_range_substitutions&quot;: 0,
+          &quot;review_required_count&quot;: 2,
+          &quot;unexpected_observations&quot;: 0,
+          &quot;unit_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 4
+          },
+          &quot;wrong_row_associations&quot;: 0
+        },
+        &quot;page_count_correct&quot;: true,
+        &quot;review_required_cases&quot;: [
+          {
+            &quot;fixture&quot;: &quot;vision-borderless-reordered.pdf&quot;,
+            &quot;metric&quot;: &quot;sodium&quot;,
+            &quot;page&quot;: 1,
+            &quot;review_status&quot;: null,
+            &quot;value_present&quot;: false
+          },
+          {
+            &quot;fixture&quot;: &quot;vision-borderless-reordered.pdf&quot;,
+            &quot;metric&quot;: &quot;glucose&quot;,
+            &quot;page&quot;: 1,
+            &quot;review_status&quot;: null,
+            &quot;value_present&quot;: false
+          }
+        ],
+        &quot;source_bytes_match&quot;: true,
+        &quot;timings_ms&quot;: {
+          &quot;processing_and_status&quot;: 10.76,
+          &quot;total&quot;: 73.38,
+          &quot;upload&quot;: 54.93
+        },
+        &quot;unexpected_observation_metrics&quot;: []
+      },
+      &quot;photographed_table&quot;: {
+        &quot;actual_page_count&quot;: 1,
+        &quot;expected_page_count&quot;: 1,
+        &quot;extraction_version&quot;: null,
+        &quot;fields&quot;: [
+          {
+            &quot;date_actual&quot;: &quot;2026-11-21&quot;,
+            &quot;date_correct&quot;: true,
+            &quot;date_expected&quot;: &quot;2026-11-21&quot;,
+            &quot;flag_actual&quot;: &quot;unknown&quot;,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: true,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Creatinine&quot;,
+            &quot;metric&quot;: &quot;creatinine&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: 1,
+            &quot;page_correct&quot;: true,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;0.60 - 1.20&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: true,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 1.02
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-21&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Blood Urea&quot;,
+            &quot;metric&quot;: &quot;blood_urea&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;15 - 40&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 39.3
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-21&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;BUN&quot;,
+            &quot;metric&quot;: &quot;bun&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;7.0 - 20.0&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 18.4
+          }
+        ],
+        &quot;metrics&quot;: {
+          &quot;complete_field_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 3
+          },
+          &quot;complete_fields&quot;: 0,
+          &quot;date_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.3333333333333333,
+            &quot;correct&quot;: 1,
+            &quot;expected&quot;: 3
+          },
+          &quot;exact_value_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 3
+          },
+          &quot;expected_fields&quot;: 3,
+          &quot;flag_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 3
+          },
+          &quot;incorrect_fields&quot;: 1,
+          &quot;incorrect_values&quot;: 0,
+          &quot;missing_values&quot;: 3,
+          &quot;page_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.3333333333333333,
+            &quot;correct&quot;: 1,
+            &quot;expected&quot;: 3
+          },
+          &quot;reference_range_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 3
+          },
+          &quot;reference_range_substitutions&quot;: 0,
+          &quot;review_required_count&quot;: 1,
+          &quot;unexpected_observations&quot;: 0,
+          &quot;unit_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 3
+          },
+          &quot;wrong_row_associations&quot;: 0
+        },
+        &quot;page_count_correct&quot;: true,
+        &quot;review_required_cases&quot;: [
+          {
+            &quot;fixture&quot;: &quot;vision-photo-style-table.jpg&quot;,
+            &quot;metric&quot;: &quot;creatinine&quot;,
+            &quot;page&quot;: 1,
+            &quot;review_status&quot;: null,
+            &quot;value_present&quot;: false
+          }
+        ],
+        &quot;source_bytes_match&quot;: true,
+        &quot;timings_ms&quot;: {
+          &quot;processing_and_status&quot;: 7.55,
+          &quot;total&quot;: 800.7,
+          &quot;upload&quot;: 787.26
+        },
+        &quot;unexpected_observation_metrics&quot;: []
+      },
+      &quot;renal_history&quot;: {
+        &quot;actual_page_count&quot;: 2,
+        &quot;expected_page_count&quot;: 2,
+        &quot;extraction_version&quot;: null,
+        &quot;fields&quot;: [
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-10-02&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Blood Urea&quot;,
+            &quot;metric&quot;: &quot;blood_urea&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;15 - 40&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 34.6
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-10-02&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Blood Urea Nitrogen (BUN)&quot;,
+            &quot;metric&quot;: &quot;bun&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;7.0 - 20.0&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 16.8
+          },
+          {
+            &quot;date_actual&quot;: &quot;2026-10-02&quot;,
+            &quot;date_correct&quot;: true,
+            &quot;date_expected&quot;: &quot;2026-10-02&quot;,
+            &quot;flag_actual&quot;: &quot;unknown&quot;,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: true,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Creatinine&quot;,
+            &quot;metric&quot;: &quot;creatinine&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: 1,
+            &quot;page_correct&quot;: true,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;0.60 - 1.20&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: true,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 0.92
+          },
+          {
+            &quot;date_actual&quot;: &quot;2026-10-02&quot;,
+            &quot;date_correct&quot;: true,
+            &quot;date_expected&quot;: &quot;2026-10-02&quot;,
+            &quot;flag_actual&quot;: &quot;unknown&quot;,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;LOW&quot;,
+            &quot;incorrect_field&quot;: true,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Hemoglobin&quot;,
+            &quot;metric&quot;: &quot;hemoglobin&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: 1,
+            &quot;page_correct&quot;: true,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;12.0 - 15.5&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: true,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;g/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 11.8
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-10-02&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;HIGH&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Glycated Hemoglobin (HbA1c)&quot;,
+            &quot;metric&quot;: &quot;hba1c&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;4.0 - 5.6&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;%&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 5.8
+          },
+          {
+            &quot;date_actual&quot;: &quot;2026-10-02&quot;,
+            &quot;date_correct&quot;: true,
+            &quot;date_expected&quot;: &quot;2026-10-02&quot;,
+            &quot;flag_actual&quot;: &quot;unknown&quot;,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: true,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Platelet count&quot;,
+            &quot;metric&quot;: &quot;platelets&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: 1,
+            &quot;page_correct&quot;: true,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;150 - 450&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: true,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;/uL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 245000.0
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-09&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;HIGH&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Blood Urea&quot;,
+            &quot;metric&quot;: &quot;blood_urea&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 2,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;15 - 40&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 42.1
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-09&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Blood Urea Nitrogen (BUN)&quot;,
+            &quot;metric&quot;: &quot;bun&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 2,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;7.0 - 20.0&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 19.5
+          },
+          {
+            &quot;date_actual&quot;: &quot;2026-10-02&quot;,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-09&quot;,
+            &quot;flag_actual&quot;: &quot;unknown&quot;,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: true,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Creatinine&quot;,
+            &quot;metric&quot;: &quot;creatinine&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: 2,
+            &quot;page_correct&quot;: true,
+            &quot;page_expected&quot;: 2,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;0.60 - 1.20&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: true,
+            &quot;row_association_error&quot;: true,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 1.07
+          },
+          {
+            &quot;date_actual&quot;: &quot;2026-10-02&quot;,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-09&quot;,
+            &quot;flag_actual&quot;: &quot;unknown&quot;,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: true,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Hemoglobin&quot;,
+            &quot;metric&quot;: &quot;hemoglobin&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: 2,
+            &quot;page_correct&quot;: true,
+            &quot;page_expected&quot;: 2,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;12.0 - 15.5&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: true,
+            &quot;row_association_error&quot;: true,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;g/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 13.2
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-09&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Glycated Hemoglobin (HbA1c)&quot;,
+            &quot;metric&quot;: &quot;hba1c&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 2,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;4.0 - 5.6&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;%&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 5.4
+          },
+          {
+            &quot;date_actual&quot;: &quot;2026-10-02&quot;,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-09&quot;,
+            &quot;flag_actual&quot;: &quot;unknown&quot;,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: true,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Platelet count&quot;,
+            &quot;metric&quot;: &quot;platelets&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: 2,
+            &quot;page_correct&quot;: true,
+            &quot;page_expected&quot;: 2,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;150 - 450&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: true,
+            &quot;row_association_error&quot;: true,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;/uL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 261000.0
+          }
+        ],
+        &quot;metrics&quot;: {
+          &quot;complete_field_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 12
+          },
+          &quot;complete_fields&quot;: 0,
+          &quot;date_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.25,
+            &quot;correct&quot;: 3,
+            &quot;expected&quot;: 12
+          },
+          &quot;exact_value_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 12
+          },
+          &quot;expected_fields&quot;: 12,
+          &quot;flag_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 12
+          },
+          &quot;incorrect_fields&quot;: 6,
+          &quot;incorrect_values&quot;: 0,
+          &quot;missing_values&quot;: 12,
+          &quot;page_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.5,
+            &quot;correct&quot;: 6,
+            &quot;expected&quot;: 12
+          },
+          &quot;reference_range_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 12
+          },
+          &quot;reference_range_substitutions&quot;: 0,
+          &quot;review_required_count&quot;: 6,
+          &quot;unexpected_observations&quot;: 2,
+          &quot;unit_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 12
+          },
+          &quot;wrong_row_associations&quot;: 3
+        },
+        &quot;page_count_correct&quot;: true,
+        &quot;review_required_cases&quot;: [
+          {
+            &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+            &quot;metric&quot;: &quot;creatinine&quot;,
+            &quot;page&quot;: 1,
+            &quot;review_status&quot;: null,
+            &quot;value_present&quot;: false
+          },
+          {
+            &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+            &quot;metric&quot;: &quot;hemoglobin&quot;,
+            &quot;page&quot;: 1,
+            &quot;review_status&quot;: null,
+            &quot;value_present&quot;: false
+          },
+          {
+            &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+            &quot;metric&quot;: &quot;platelets&quot;,
+            &quot;page&quot;: 1,
+            &quot;review_status&quot;: null,
+            &quot;value_present&quot;: false
+          },
+          {
+            &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+            &quot;metric&quot;: &quot;creatinine&quot;,
+            &quot;page&quot;: 2,
+            &quot;review_status&quot;: null,
+            &quot;value_present&quot;: false
+          },
+          {
+            &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+            &quot;metric&quot;: &quot;hemoglobin&quot;,
+            &quot;page&quot;: 2,
+            &quot;review_status&quot;: null,
+            &quot;value_present&quot;: false
+          },
+          {
+            &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+            &quot;metric&quot;: &quot;platelets&quot;,
+            &quot;page&quot;: 2,
+            &quot;review_status&quot;: null,
+            &quot;value_present&quot;: false
+          }
+        ],
+        &quot;source_bytes_match&quot;: true,
+        &quot;timings_ms&quot;: {
+          &quot;processing_and_status&quot;: 16.27,
+          &quot;total&quot;: 168.7,
+          &quot;upload&quot;: 128.94
+        },
+        &quot;unexpected_observation_metrics&quot;: [
+          {
+            &quot;canonical_metric&quot;: &quot;hemoglobin&quot;,
+            &quot;needs_review&quot;: true,
+            &quot;page&quot;: 1,
+            &quot;unit&quot;: null,
+            &quot;value&quot;: null
+          },
+          {
+            &quot;canonical_metric&quot;: &quot;hemoglobin&quot;,
+            &quot;needs_review&quot;: true,
+            &quot;page&quot;: 2,
+            &quot;unit&quot;: null,
+            &quot;value&quot;: null
+          }
+        ]
+      },
+      &quot;scanned_multipage&quot;: {
+        &quot;actual_page_count&quot;: 2,
+        &quot;expected_page_count&quot;: 2,
+        &quot;extraction_version&quot;: null,
+        &quot;fields&quot;: [
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-09-04&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Blood Urea&quot;,
+            &quot;metric&quot;: &quot;blood_urea&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;15 - 40&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 35.8
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-09-04&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;BUN&quot;,
+            &quot;metric&quot;: &quot;bun&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 1,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;7.0 - 20.0&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 16.9
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-12&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;HIGH&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Blood Urea&quot;,
+            &quot;metric&quot;: &quot;blood_urea&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 2,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;15 - 40&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 40.7
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-12&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;NORMAL&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;BUN&quot;,
+            &quot;metric&quot;: &quot;bun&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 2,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;7.0 - 20.0&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;mg/dL&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 19.1
+          },
+          {
+            &quot;date_actual&quot;: null,
+            &quot;date_correct&quot;: false,
+            &quot;date_expected&quot;: &quot;2026-11-12&quot;,
+            &quot;flag_actual&quot;: null,
+            &quot;flag_correct&quot;: false,
+            &quot;flag_expected&quot;: &quot;HIGH&quot;,
+            &quot;incorrect_field&quot;: false,
+            &quot;incorrect_value&quot;: false,
+            &quot;label&quot;: &quot;Glycated Hemoglobin (HbA1c)&quot;,
+            &quot;metric&quot;: &quot;hba1c&quot;,
+            &quot;missing&quot;: true,
+            &quot;page_actual&quot;: null,
+            &quot;page_correct&quot;: false,
+            &quot;page_expected&quot;: 2,
+            &quot;reference_range_actual&quot;: null,
+            &quot;reference_range_correct&quot;: false,
+            &quot;reference_range_expected&quot;: &quot;4.0 - 5.6&quot;,
+            &quot;reference_range_substitution&quot;: false,
+            &quot;review_required&quot;: false,
+            &quot;row_association_error&quot;: false,
+            &quot;unit_actual&quot;: null,
+            &quot;unit_correct&quot;: false,
+            &quot;unit_expected&quot;: &quot;%&quot;,
+            &quot;value_actual&quot;: null,
+            &quot;value_correct&quot;: false,
+            &quot;value_expected&quot;: 5.7
+          }
+        ],
+        &quot;metrics&quot;: {
+          &quot;complete_field_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 5
+          },
+          &quot;complete_fields&quot;: 0,
+          &quot;date_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 5
+          },
+          &quot;exact_value_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 5
+          },
+          &quot;expected_fields&quot;: 5,
+          &quot;flag_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 5
+          },
+          &quot;incorrect_fields&quot;: 0,
+          &quot;incorrect_values&quot;: 0,
+          &quot;missing_values&quot;: 5,
+          &quot;page_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 5
+          },
+          &quot;reference_range_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 5
+          },
+          &quot;reference_range_substitutions&quot;: 0,
+          &quot;review_required_count&quot;: 0,
+          &quot;unexpected_observations&quot;: 1,
+          &quot;unit_accuracy&quot;: {
+            &quot;accuracy&quot;: 0.0,
+            &quot;correct&quot;: 0,
+            &quot;expected&quot;: 5
+          },
+          &quot;wrong_row_associations&quot;: 0
+        },
+        &quot;page_count_correct&quot;: true,
+        &quot;review_required_cases&quot;: [],
+        &quot;source_bytes_match&quot;: true,
+        &quot;timings_ms&quot;: {
+          &quot;processing_and_status&quot;: 8.53,
+          &quot;total&quot;: 1434.57,
+          &quot;upload&quot;: 1417.83
+        },
+        &quot;unexpected_observation_metrics&quot;: [
+          {
+            &quot;canonical_metric&quot;: &quot;hemoglobin&quot;,
+            &quot;needs_review&quot;: true,
+            &quot;page&quot;: 2,
+            &quot;unit&quot;: null,
+            &quot;value&quot;: null
+          }
+        ]
+      }
+    },
+    &quot;fixture_timings_ms&quot;: {
+      &quot;borderless_reordered&quot;: {
+        &quot;processing_and_status&quot;: 10.76,
+        &quot;total&quot;: 73.38,
+        &quot;upload&quot;: 54.93
+      },
+      &quot;photographed_table&quot;: {
+        &quot;processing_and_status&quot;: 7.55,
+        &quot;total&quot;: 800.7,
+        &quot;upload&quot;: 787.26
+      },
+      &quot;renal_history&quot;: {
+        &quot;processing_and_status&quot;: 16.27,
+        &quot;total&quot;: 168.7,
+        &quot;upload&quot;: 128.94
+      },
+      &quot;scanned_multipage&quot;: {
+        &quot;processing_and_status&quot;: 8.53,
+        &quot;total&quot;: 1434.57,
+        &quot;upload&quot;: 1417.83
+      }
+    },
+    &quot;flag_accuracy&quot;: {
+      &quot;accuracy&quot;: 0.0,
+      &quot;correct&quot;: 0,
+      &quot;expected&quot;: 24
+    },
+    &quot;incorrect_fields&quot;: 9,
+    &quot;incorrect_values&quot;: 0,
+    &quot;missing_values&quot;: 24,
+    &quot;page_accuracy&quot;: {
+      &quot;accuracy&quot;: 0.375,
+      &quot;correct&quot;: 9,
+      &quot;expected&quot;: 24
+    },
+    &quot;reference_range_accuracy&quot;: {
+      &quot;accuracy&quot;: 0.0,
+      &quot;correct&quot;: 0,
+      &quot;expected&quot;: 24
+    },
+    &quot;reference_range_substitutions&quot;: 0,
+    &quot;review_required_cases&quot;: [
+      {
+        &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+        &quot;metric&quot;: &quot;creatinine&quot;,
+        &quot;page&quot;: 1,
+        &quot;review_status&quot;: null,
+        &quot;value_present&quot;: false
+      },
+      {
+        &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+        &quot;metric&quot;: &quot;hemoglobin&quot;,
+        &quot;page&quot;: 1,
+        &quot;review_status&quot;: null,
+        &quot;value_present&quot;: false
+      },
+      {
+        &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+        &quot;metric&quot;: &quot;platelets&quot;,
+        &quot;page&quot;: 1,
+        &quot;review_status&quot;: null,
+        &quot;value_present&quot;: false
+      },
+      {
+        &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+        &quot;metric&quot;: &quot;creatinine&quot;,
+        &quot;page&quot;: 2,
+        &quot;review_status&quot;: null,
+        &quot;value_present&quot;: false
+      },
+      {
+        &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+        &quot;metric&quot;: &quot;hemoglobin&quot;,
+        &quot;page&quot;: 2,
+        &quot;review_status&quot;: null,
+        &quot;value_present&quot;: false
+      },
+      {
+        &quot;fixture&quot;: &quot;vision-renal-history.pdf&quot;,
+        &quot;metric&quot;: &quot;platelets&quot;,
+        &quot;page&quot;: 2,
+        &quot;review_status&quot;: null,
+        &quot;value_present&quot;: false
+      },
+      {
+        &quot;fixture&quot;: &quot;vision-borderless-reordered.pdf&quot;,
+        &quot;metric&quot;: &quot;sodium&quot;,
+        &quot;page&quot;: 1,
+        &quot;review_status&quot;: null,
+        &quot;value_present&quot;: false
+      },
+      {
+        &quot;fixture&quot;: &quot;vision-borderless-reordered.pdf&quot;,
+        &quot;metric&quot;: &quot;glucose&quot;,
+        &quot;page&quot;: 1,
+        &quot;review_status&quot;: null,
+        &quot;value_present&quot;: false
+      },
+      {
+        &quot;fixture&quot;: &quot;vision-photo-style-table.jpg&quot;,
+        &quot;metric&quot;: &quot;creatinine&quot;,
+        &quot;page&quot;: 1,
+        &quot;review_status&quot;: null,
+        &quot;value_present&quot;: false
+      }
+    ],
+    &quot;review_required_count&quot;: 9,
+    &quot;total_duration_ms&quot;: 2627.17,
+    &quot;unexpected_observations&quot;: 3,
+    &quot;unit_accuracy&quot;: {
+      &quot;accuracy&quot;: 0.0,
+      &quot;correct&quot;: 0,
+      &quot;expected&quot;: 24
+    },
+    &quot;wrong_row_associations&quot;: 3
+  },
+  &quot;comparison&quot;: {
+    &quot;comparison_ready&quot;: false,
+    &quot;release_gate&quot;: &quot;Both readers need complete field-level results; HTTP status alone is not acceptance.&quot;,
+    &quot;same_fixture_hashes_for_configured_readers&quot;: false
+  },
+  &quot;fixture_corpus&quot;: {
+    &quot;coverage&quot;: [
+      &quot;multi-column and borderless layouts&quot;,
+      &quot;reordered headers and multiple tables per page&quot;,
+      &quot;Blood Urea and BUN in the same report&quot;,
+      &quot;historical repeats and page-specific dates&quot;,
+      &quot;multi-number reference intervals and range-substitution detection&quot;,
+      &quot;decimal and scientific notation&quot;,
+      &quot;low/high flags and multiline analyte labels&quot;,
+      &quot;native, scanned multipage PDF, and synthetic photo-style JPEG&quot;
+    ],
+    &quot;expected_field_count&quot;: 24,
+    &quot;fixture_count&quot;: 4,
+    &quot;fixture_sha256&quot;: {
+      &quot;borderless_reordered&quot;: &quot;2953b61810fe440ae258569a5512fc168fa310e05e13d3cc24cb5659200e4c53&quot;,
+      &quot;photographed_table&quot;: &quot;f38bbf514ad5f0c5bbeb7d0f41dedb4b692e568438b69fc8bf88f16166b22349&quot;,
+      &quot;renal_history&quot;: &quot;6a7a5f7f7acdb9ea38b393f6dba239cad3661804a5ebf58a30ccaeb02b3070c3&quot;,
+      &quot;scanned_multipage&quot;: &quot;6643a42d02b687b0be51219a92c70b2b4a412a978d605a28aa010dcdcf45b7ce&quot;
+    }
+  },
+  &quot;medras_vision_reader&quot;: {
+    &quot;configured&quot;: false,
+    &quot;fixtures&quot;: {}
+  }
+}</pre>
+<p>Reproduce with <code>python -m assurance compare-tables --baseline-url http://localhost:13000 --output assurance/reports/final-release-audit/table-reading</code>.</p></html>

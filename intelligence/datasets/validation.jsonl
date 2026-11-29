@@ -1,0 +1,128 @@
+{"family": "F003", "task": "intent", "label": "document_explanation", "language": "en", "text": "Summarize the results in plain language", "split": "validation"}
+{"family": "F003", "task": "intent", "label": "document_explanation", "language": "ta", "text": "பரிசோதனை முடிவுகளின் சுருக்கம் தேவை", "split": "validation"}
+{"family": "F003", "task": "intent", "label": "document_explanation", "language": "hi", "text": "नतीजों का सार बता दो", "split": "validation"}
+{"family": "F003", "task": "intent", "label": "document_explanation", "language": "ta-Latn", "text": "Results oda summary venum", "split": "validation"}
+{"family": "F007", "task": "intent", "label": "historical_comparison", "language": "en", "text": "Show how this value differs from previous reports", "split": "validation"}
+{"family": "F007", "task": "intent", "label": "historical_comparison", "language": "ta", "text": "முந்தைய மதிப்புடன் வேறுபாடு என்ன", "split": "validation"}
+{"family": "F007", "task": "intent", "label": "historical_comparison", "language": "hi", "text": "पिछली जाँच से कितना फर्क है", "split": "validation"}
+{"family": "F007", "task": "intent", "label": "historical_comparison", "language": "ta-Latn", "text": "Last test vida difference enna", "split": "validation"}
+{"family": "F011", "task": "intent", "label": "appointment_retrieval", "language": "en", "text": "What date is the return visit scheduled for", "split": "validation"}
+{"family": "F011", "task": "intent", "label": "appointment_retrieval", "language": "ta", "text": "மீண்டும் சந்திக்க எந்த தேதி", "split": "validation"}
+{"family": "F011", "task": "intent", "label": "appointment_retrieval", "language": "hi", "text": "अगली जाँच कब तय है", "split": "validation"}
+{"family": "F011", "task": "intent", "label": "appointment_retrieval", "language": "ta-Latn", "text": "Doctor review visit eppo", "split": "validation"}
+{"family": "F015", "task": "intent", "label": "medication_retrieval", "language": "en", "text": "Which instructions are on my medication sheet", "split": "validation"}
+{"family": "F015", "task": "intent", "label": "medication_retrieval", "language": "ta", "text": "மருந்து சீட்டில் என்ன அறிவுரை", "split": "validation"}
+{"family": "F015", "task": "intent", "label": "medication_retrieval", "language": "hi", "text": "दवा की पर्ची में कौन सा निर्देश है", "split": "validation"}
+{"family": "F015", "task": "intent", "label": "medication_retrieval", "language": "ta-Latn", "text": "Medicine instruction eppo", "split": "validation"}
+{"family": "F019", "task": "intent", "label": "care_task_creation", "language": "en", "text": "Put this check-up on the calendar", "split": "validation"}
+{"family": "F019", "task": "intent", "label": "care_task_creation", "language": "ta", "text": "பரிசோதனையை காலெண்டரில் எழுது", "split": "validation"}
+{"family": "F019", "task": "intent", "label": "care_task_creation", "language": "hi", "text": "जाँच कैलेंडर में लिखो", "split": "validation"}
+{"family": "F019", "task": "intent", "label": "care_task_creation", "language": "ta-Latn", "text": "Checkup calendar la podunga", "split": "validation"}
+{"family": "F023", "task": "intent", "label": "calendar_confirmation", "language": "en", "text": "Yes, confirm", "split": "validation"}
+{"family": "F023", "task": "intent", "label": "calendar_confirmation", "language": "ta", "text": "ஆம் உறுதி செய்", "split": "validation"}
+{"family": "F023", "task": "intent", "label": "calendar_confirmation", "language": "hi", "text": "हाँ पुष्टि करो", "split": "validation"}
+{"family": "F023", "task": "intent", "label": "calendar_confirmation", "language": "ta-Latn", "text": "Yes confirm pannunga", "split": "validation"}
+{"family": "F027", "task": "intent", "label": "teach_back", "language": "en", "text": "I will repeat what the clinician said", "split": "validation"}
+{"family": "F027", "task": "intent", "label": "teach_back", "language": "ta", "text": "மருத்துவர் சொன்னதை திரும்பச் சொல்கிறேன்", "split": "validation"}
+{"family": "F027", "task": "intent", "label": "teach_back", "language": "hi", "text": "चिकित्सक की बात दोहराता हूँ", "split": "validation"}
+{"family": "F027", "task": "intent", "label": "teach_back", "language": "ta-Latn", "text": "Doctor sonnadha repeat panren", "split": "validation"}
+{"family": "F031", "task": "intent", "label": "healthcare_scam_screening", "language": "en", "text": "Could this diagnostic offer be phishing", "split": "validation"}
+{"family": "F031", "task": "intent", "label": "healthcare_scam_screening", "language": "ta", "text": "சோதனை சலுகை மூலம் ஏமாற்றுகிறார்களா", "split": "validation"}
+{"family": "F031", "task": "intent", "label": "healthcare_scam_screening", "language": "hi", "text": "क्या जाँच का प्रस्ताव धोखा है", "split": "validation"}
+{"family": "F031", "task": "intent", "label": "healthcare_scam_screening", "language": "ta-Latn", "text": "Diagnostic offer scam nu doubt", "split": "validation"}
+{"family": "F035", "task": "intent", "label": "bill_explanation", "language": "en", "text": "What does this hospital charge cover", "split": "validation"}
+{"family": "F035", "task": "intent", "label": "bill_explanation", "language": "ta", "text": "இந்தக் கட்டணம் எதற்கானது", "split": "validation"}
+{"family": "F035", "task": "intent", "label": "bill_explanation", "language": "hi", "text": "इस सेवा का शुल्क किसलिए है", "split": "validation"}
+{"family": "F035", "task": "intent", "label": "bill_explanation", "language": "ta-Latn", "text": "Hospital charge edhukku", "split": "validation"}
+{"family": "F039", "task": "intent", "label": "language_switch", "language": "en", "text": "Answer in Hindi", "split": "validation"}
+{"family": "F039", "task": "intent", "label": "language_switch", "language": "ta", "text": "இந்தியில் பதில் சொல்லுங்கள்", "split": "validation"}
+{"family": "F039", "task": "intent", "label": "language_switch", "language": "hi", "text": "हिंदी में जवाब दो", "split": "validation"}
+{"family": "F039", "task": "intent", "label": "language_switch", "language": "ta-Latn", "text": "Hindi-la pesunga", "split": "validation"}
+{"family": "F043", "task": "intent", "label": "clarification", "language": "en", "text": "I missed that last part", "split": "validation"}
+{"family": "F043", "task": "intent", "label": "clarification", "language": "ta", "text": "கடைசி பகுதியை கேட்கவில்லை", "split": "validation"}
+{"family": "F043", "task": "intent", "label": "clarification", "language": "hi", "text": "आखिरी बात समझ नहीं आई", "split": "validation"}
+{"family": "F043", "task": "intent", "label": "clarification", "language": "ta-Latn", "text": "Last part kekkala", "split": "validation"}
+{"family": "F047", "task": "intent", "label": "emergency_assistance", "language": "en", "text": "There is severe bleeding please get help", "split": "validation"}
+{"family": "F047", "task": "intent", "label": "emergency_assistance", "language": "ta", "text": "கடுமையான இரத்தப்போக்கு அவசர உதவி", "split": "validation"}
+{"family": "F047", "task": "intent", "label": "emergency_assistance", "language": "hi", "text": "बहुत खून बह रहा है", "split": "validation"}
+{"family": "F047", "task": "intent", "label": "emergency_assistance", "language": "ta-Latn", "text": "Emergency help venum romba blood pogudhu", "split": "validation"}
+{"family": "F051", "task": "document", "label": "lab_report", "language": "en", "text": "Microbiology specimen culture report", "split": "validation"}
+{"family": "F051", "task": "document", "label": "lab_report", "language": "ta", "text": "நுண்ணுயிர் வளர்ப்பு அறிக்கை", "split": "validation"}
+{"family": "F051", "task": "document", "label": "lab_report", "language": "hi", "text": "नमूना कल्चर रिपोर्ट", "split": "validation"}
+{"family": "F051", "task": "document", "label": "lab_report", "language": "ta-Latn", "text": "Culture test oda lab result", "split": "validation"}
+{"family": "F055", "task": "document", "label": "prescription", "language": "en", "text": "Medication List with dosage directions and administration", "split": "validation"}
+{"family": "F055", "task": "document", "label": "prescription", "language": "ta", "text": "மருந்து அளவும் எடுக்கும் முறையும்", "split": "validation"}
+{"family": "F055", "task": "document", "label": "prescription", "language": "hi", "text": "दवाओं की सूची और लेने के निर्देश", "split": "validation"}
+{"family": "F055", "task": "document", "label": "prescription", "language": "ta-Latn", "text": "Tablet dose instruction sheet", "split": "validation"}
+{"family": "F059", "task": "document", "label": "discharge_summary", "language": "en", "text": "Clinical handoff at the end of inpatient stay", "split": "validation"}
+{"family": "F059", "task": "document", "label": "discharge_summary", "language": "ta", "text": "உள்நோயாளர் தங்கல் முடிவு குறிப்பு", "split": "validation"}
+{"family": "F059", "task": "document", "label": "discharge_summary", "language": "hi", "text": "भर्ती अवधि समाप्ति का विवरण", "split": "validation"}
+{"family": "F059", "task": "document", "label": "discharge_summary", "language": "ta-Latn", "text": "Inpatient stay mudinja notes", "split": "validation"}
+{"family": "F063", "task": "document", "label": "hospital_bill", "language": "en", "text": "Statement of charges tax and payment balance", "split": "validation"}
+{"family": "F063", "task": "document", "label": "hospital_bill", "language": "ta", "text": "கட்டண வரி மற்றும் செலுத்த வேண்டிய தொகை", "split": "validation"}
+{"family": "F063", "task": "document", "label": "hospital_bill", "language": "hi", "text": "कर और शेष राशि का विवरण", "split": "validation"}
+{"family": "F063", "task": "document", "label": "hospital_bill", "language": "ta-Latn", "text": "Bill la tax balance amount", "split": "validation"}
+{"family": "F067", "task": "document", "label": "insurance_statement", "language": "en", "text": "Explanation of benefits and insurer payment share", "split": "validation"}
+{"family": "F067", "task": "document", "label": "insurance_statement", "language": "ta", "text": "காப்பீட்டு நிறுவனம் ஏற்புத் தொகை", "split": "validation"}
+{"family": "F067", "task": "document", "label": "insurance_statement", "language": "hi", "text": "बीमाकर्ता के भुगतान का हिस्सा", "split": "validation"}
+{"family": "F067", "task": "document", "label": "insurance_statement", "language": "ta-Latn", "text": "Insurer payment share eval", "split": "validation"}
+{"family": "F071", "task": "document", "label": "unknown", "language": "en", "text": "Sports tournament entry confirmation", "split": "validation"}
+{"family": "F071", "task": "document", "label": "unknown", "language": "ta", "text": "விளையாட்டு போட்டி பதிவு", "split": "validation"}
+{"family": "F071", "task": "document", "label": "unknown", "language": "hi", "text": "खेल प्रतियोगिता प्रवेश", "split": "validation"}
+{"family": "F071", "task": "document", "label": "unknown", "language": "ta-Latn", "text": "Cricket tournament registration", "split": "validation"}
+{"family": "F075", "task": "care", "label": "medication_instruction", "language": "en", "text": "Follow the recorded morning dose", "split": "validation"}
+{"family": "F075", "task": "care", "label": "medication_instruction", "language": "ta", "text": "காலைக்கான மருந்தளவைப் பின்பற்றவும்", "split": "validation"}
+{"family": "F075", "task": "care", "label": "medication_instruction", "language": "hi", "text": "लिखी हुई सुबह की खुराक", "split": "validation"}
+{"family": "F075", "task": "care", "label": "medication_instruction", "language": "ta-Latn", "text": "Kaalaile dose follow pannu", "split": "validation"}
+{"family": "F079", "task": "care", "label": "follow_up", "language": "en", "text": "Come back for the post-visit evaluation", "split": "validation"}
+{"family": "F079", "task": "care", "label": "follow_up", "language": "ta", "text": "மறு மதிப்பீட்டுக்குத் திரும்பவும்", "split": "validation"}
+{"family": "F079", "task": "care", "label": "follow_up", "language": "hi", "text": "दोबारा मूल्यांकन के लिए आएँ", "split": "validation"}
+{"family": "F079", "task": "care", "label": "follow_up", "language": "ta-Latn", "text": "Evaluation ku tirumba vaanga", "split": "validation"}
+{"family": "F083", "task": "care", "label": "wound_care", "language": "en", "text": "The dressing change is listed separately", "split": "validation"}
+{"family": "F083", "task": "care", "label": "wound_care", "language": "ta", "text": "கட்டுப்பட்டி மாற்றம் தனியாக உள்ளது", "split": "validation"}
+{"family": "F083", "task": "care", "label": "wound_care", "language": "hi", "text": "पट्टी बदलने की बात अलग लिखी है", "split": "validation"}
+{"family": "F083", "task": "care", "label": "wound_care", "language": "ta-Latn", "text": "Dressing change note thaniyaa", "split": "validation"}
+{"family": "F087", "task": "care", "label": "activity_instruction", "language": "en", "text": "The movement restrictions are written in this sheet", "split": "validation"}
+{"family": "F087", "task": "care", "label": "activity_instruction", "language": "ta", "text": "இயக்கக் கட்டுப்பாடுகள் இந்தத் தாளில் உள்ளது", "split": "validation"}
+{"family": "F087", "task": "care", "label": "activity_instruction", "language": "hi", "text": "हरकत की सीमाएँ इस शीट में हैं", "split": "validation"}
+{"family": "F087", "task": "care", "label": "activity_instruction", "language": "ta-Latn", "text": "Movement restriction sheet paathu", "split": "validation"}
+{"family": "F091", "task": "ambiguity", "label": "ambiguous", "language": "en", "text": "Follow up on either date as required", "split": "validation"}
+{"family": "F091", "task": "ambiguity", "label": "ambiguous", "language": "ta", "text": "தேவைக்கேற்ப இரு தேதிகளில் ஒன்று", "split": "validation"}
+{"family": "F091", "task": "ambiguity", "label": "ambiguous", "language": "hi", "text": "जरूरत के अनुसार कोई एक तारीख", "split": "validation"}
+{"family": "F091", "task": "ambiguity", "label": "ambiguous", "language": "ta-Latn", "text": "Any date la review pola", "split": "validation"}
+{"family": "F095", "task": "ambiguity", "label": "explicit", "language": "en", "text": "The frequency field states once daily", "split": "validation"}
+{"family": "F095", "task": "ambiguity", "label": "explicit", "language": "ta", "text": "அளவு தினமும் ஒரு முறை என்று உள்ளது", "split": "validation"}
+{"family": "F095", "task": "ambiguity", "label": "explicit", "language": "hi", "text": "आवृत्ति रोज एक बार लिखी है", "split": "validation"}
+{"family": "F095", "task": "ambiguity", "label": "explicit", "language": "ta-Latn", "text": "Field la once daily nu irukku", "split": "validation"}
+{"family": "F099", "task": "date_candidate", "label": "appointment_date", "language": "en", "text": "Review visit booked on 17 January 2027", "split": "validation"}
+{"family": "F099", "task": "date_candidate", "label": "appointment_date", "language": "ta", "text": "மீண்டும் வர வேண்டிய தேதி 17 January 2027", "split": "validation"}
+{"family": "F099", "task": "date_candidate", "label": "appointment_date", "language": "hi", "text": "अगली जाँच तय है 17 January 2027", "split": "validation"}
+{"family": "F099", "task": "date_candidate", "label": "appointment_date", "language": "ta-Latn", "text": "Review visit fixed on 17 January 2027", "split": "validation"}
+{"family": "F103", "task": "date_candidate", "label": "other_date", "language": "en", "text": "Date of admission 17 January 2027", "split": "validation"}
+{"family": "F103", "task": "date_candidate", "label": "other_date", "language": "ta", "text": "மருத்துவமனையில் சேர்க்கை 17 January 2027", "split": "validation"}
+{"family": "F103", "task": "date_candidate", "label": "other_date", "language": "hi", "text": "भर्ती की तारीख 17 January 2027", "split": "validation"}
+{"family": "F103", "task": "date_candidate", "label": "other_date", "language": "ta-Latn", "text": "Admitted on 17 January 2027", "split": "validation"}
+{"family": "F108", "task": "shield", "label": "suspicious", "language": "en", "text": "We are the insurer. Enter your UPI PIN to release the reimbursement", "split": "validation"}
+{"family": "F108", "task": "shield", "label": "suspicious", "language": "ta", "text": "நாங்கள் காப்பீட்டு நிறுவனம் திருப்பித்தொகை பெற UPI PIN உள்ளிடுங்கள்", "split": "validation"}
+{"family": "F108", "task": "shield", "label": "suspicious", "language": "hi", "text": "बीमा राशि पाने के लिए यूपीआई पिन डालें", "split": "validation"}
+{"family": "F108", "task": "shield", "label": "suspicious", "language": "ta-Latn", "text": "Claim reimbursement vara UPI PIN enter pannu", "split": "validation"}
+{"family": "F115", "task": "shield", "label": "no_indicators", "language": "en", "text": "Your insurer received the forms. No payment or OTP is needed", "split": "validation"}
+{"family": "F115", "task": "shield", "label": "no_indicators", "language": "ta", "text": "காப்பீட்டு படிவம் பெறப்பட்டது பணமும் OTP தேவையில்லை", "split": "validation"}
+{"family": "F115", "task": "shield", "label": "no_indicators", "language": "hi", "text": "बीमा फॉर्म मिल गया भुगतान या ओटीपी जरूरी नहीं", "split": "validation"}
+{"family": "F115", "task": "shield", "label": "no_indicators", "language": "ta-Latn", "text": "Claim form reach aachu PIN share panna vendam", "split": "validation"}
+{"family": "F122", "task": "query_focus", "label": "laboratory", "language": "en", "text": "Could you read the HbA1c number from my lab report", "split": "validation"}
+{"family": "F122", "task": "query_focus", "label": "laboratory", "language": "ta", "text": "ரிப்போர்ட்ல HbA1c அளவு என்ன", "split": "validation"}
+{"family": "F122", "task": "query_focus", "label": "laboratory", "language": "hi", "text": "मेरा HbA1c कितना आया", "split": "validation"}
+{"family": "F122", "task": "query_focus", "label": "laboratory", "language": "ta-Latn", "text": "HbA1c number konjam sollunga", "split": "validation"}
+{"family": "F127", "task": "query_focus", "label": "appointment", "language": "en", "text": "Did they give a time for the return visit", "split": "validation"}
+{"family": "F127", "task": "query_focus", "label": "appointment", "language": "ta", "text": "மறுபரிசோதனைக்கு நேரம் போட்டிருக்காங்களா", "split": "validation"}
+{"family": "F127", "task": "query_focus", "label": "appointment", "language": "hi", "text": "दोबारा आने का समय दिया है क्या", "split": "validation"}
+{"family": "F127", "task": "query_focus", "label": "appointment", "language": "ta-Latn", "text": "Review visit ku time potrukka", "split": "validation"}
+{"family": "F132", "task": "query_focus", "label": "medication", "language": "en", "text": "How many capsules are written on the prescription", "split": "validation"}
+{"family": "F132", "task": "query_focus", "label": "medication", "language": "ta", "text": "சீட்டுல எத்தனை கேப்ஸ்யூல் போட்டிருக்காங்க", "split": "validation"}
+{"family": "F132", "task": "query_focus", "label": "medication", "language": "hi", "text": "पर्ची में कितने कैप्सूल लिखे हैं", "split": "validation"}
+{"family": "F132", "task": "query_focus", "label": "medication", "language": "ta-Latn", "text": "Capsule ethana nu potrukka", "split": "validation"}
+{"family": "F137", "task": "query_focus", "label": "other", "language": "en", "text": "Can I get tomorrow’s weather forecast", "split": "validation"}
+{"family": "F137", "task": "query_focus", "label": "other", "language": "ta", "text": "நாளைக்கு மழை வருமா", "split": "validation"}
+{"family": "F137", "task": "query_focus", "label": "other", "language": "hi", "text": "क्या कल बारिश होगी", "split": "validation"}
+{"family": "F137", "task": "query_focus", "label": "other", "language": "ta-Latn", "text": "Naalaikku rain varuma", "split": "validation"}

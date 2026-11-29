@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools==75.8.2", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medras-intelligence"
+version = "0.2.0"
+description = "Local evidence and verification SDK for MEDRAS AI"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+image = ["Pillow==11.3.0"]
+local = ["llama-cpp-python==0.3.16"]
+training = ["scikit-learn==1.6.1"]
+optimization = ["ortools==9.12.4544"]
+
+[tool.setuptools.packages.find]
+include = ["medras_intelligence*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+medras_intelligence = ["models/*.json", "py.typed"]

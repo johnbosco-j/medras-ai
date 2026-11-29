@@ -1,0 +1,285 @@
+{
+  "timestamp": "2026-11-29T08:39:51.691780+00:00",
+  "target": "docker",
+  "origin": "localhost:3000",
+  "profile": "quick",
+  "commit": null,
+  "application_version": "0.2.0",
+  "reproduce": "python -m assurance run --target docker --profile quick --url http://localhost:3000 --browser",
+  "performance": {
+    "GET /health": {
+      "n": 1,
+      "median_ms": 8.89
+    },
+    "GET /": {
+      "n": 1,
+      "median_ms": 4.2
+    },
+    "GET /app": {
+      "n": 1,
+      "median_ms": 9.14
+    },
+    "GET /documents": {
+      "n": 4,
+      "median_ms": 4.15
+    },
+    "GET /observations": {
+      "n": 3,
+      "median_ms": 5.61
+    },
+    "GET /care-tasks": {
+      "n": 3,
+      "median_ms": 4.34
+    },
+    "GET /graph": {
+      "n": 3,
+      "median_ms": 4.42
+    },
+    "GET /passport": {
+      "n": 3,
+      "median_ms": 5.0
+    },
+    "POST /auth": {
+      "n": 2,
+      "median_ms": 5.68
+    },
+    "GET /profiles": {
+      "n": 2,
+      "median_ms": 5.47
+    },
+    "POST /query": {
+      "n": 2,
+      "median_ms": 8.5
+    },
+    "POST /documents": {
+      "n": 1,
+      "median_ms": 76.89
+    },
+    "POST /care-tasks": {
+      "n": 1,
+      "median_ms": 6.67
+    },
+    "POST /actions": {
+      "n": 1,
+      "median_ms": 4.88
+    },
+    "POST /demo": {
+      "n": 1,
+      "median_ms": 2.19
+    },
+    "GET /providers": {
+      "n": 1,
+      "median_ms": 2.75
+    },
+    "DELETE /documents": {
+      "n": 1,
+      "median_ms": 11.17
+    }
+  },
+  "schema_version": 1,
+  "counts": {
+    "PASS": 6,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "SKIPPED": 22,
+    "NOT TESTED": 0
+  },
+  "results": [
+    {
+      "id": "health",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 8.91,
+      "detail": "FastAPI 0.2.0; database connected through the same-origin proxy"
+    },
+    {
+      "id": "landing",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 13.37,
+      "detail": "Landing and application shell returned HTTP 200"
+    },
+    {
+      "id": "auth_required",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 26.82,
+      "detail": "Protected responses require a server-validated session"
+    },
+    {
+      "id": "isolation",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 350.22,
+      "detail": "X-Profile-ID did not change identity; cross-session document, query, graph, passport, and calendar access was rejected"
+    },
+    {
+      "id": "no_store",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 29.66,
+      "detail": "Six sensitive routes return Cache-Control no-store through the proxy"
+    },
+    {
+      "id": "csrf",
+      "suite": "system",
+      "status": "PASS",
+      "duration_ms": 2.19,
+      "detail": "Foreign-origin mutation was rejected"
+    },
+    {
+      "id": "provider_fallback",
+      "suite": "system",
+      "status": "SKIPPED",
+      "duration_ms": 2.79,
+      "detail": "Target has a live provider; no credits charged for this check"
+    },
+    {
+      "id": "text_pdf",
+      "suite": "documents",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "duplicate",
+      "suite": "documents",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "invalid_files",
+      "suite": "documents",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "oversized",
+      "suite": "documents",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "ocr_png",
+      "suite": "documents",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "ocr_jpeg",
+      "suite": "documents",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "ocr_scanned_pdf",
+      "suite": "documents",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "ocr_rotated",
+      "suite": "documents",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "degraded_and_unknown",
+      "suite": "documents",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "bill_review",
+      "suite": "documents",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "grounded_and_spoken",
+      "suite": "retrieval",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "comparisons",
+      "suite": "retrieval",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "unsupported_and_injection",
+      "suite": "retrieval",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "paid_audio",
+      "suite": "voice",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "audio_recognition",
+      "suite": "voice",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "human_voice",
+      "suite": "voice",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "action_workflow",
+      "suite": "care",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "teachback",
+      "suite": "care",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "calendar_external",
+      "suite": "care",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "deletion",
+      "suite": "privacy",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    },
+    {
+      "id": "browser",
+      "suite": "browser",
+      "status": "SKIPPED",
+      "duration_ms": 0,
+      "detail": "Outside this profile"
+    }
+  ]
+}
