@@ -12,7 +12,7 @@
 | Live application | Optional. No authorised host currently provides the persistent FastAPI/OCR service with private document storage. |
 | Pitch deck | [MEDRAS_AI_Pitch_Deck.pdf](MEDRAS_AI_Pitch_Deck.pdf), 18 pages with selectable text. |
 | Demo | [MEDRAS_AI_Demo.mp4](MEDRAS_AI_Demo.mp4), 70 seconds, H.264 video and AAC audio. YouTube upload pending. |
-| Keyless startup | Run `docker compose up` from the repository root and open `http://localhost:3000`. The anonymous-clone test is `tools/verify_clean_clone.sh`. |
+| Keyless startup | Run `docker compose up` from the repository root and open `http://localhost:3000`. An anonymous clone started without keys and retained its synthetic records after backend restart. |
 
 Release Assurance reported **29 passed, 0 failed, 1 blocked, 2 skipped and 3 not tested**. The integrated reader returned **23/24 complete fields**. The remaining scanned measurement was withheld for review. A separate unseen-layout run verified four values, source persistence, reprocessing, a cited voice answer and explicit local calendar confirmation. This is a synthetic prototype. Human listening, physical microphone validation and external calendar synchronisation remain pending.
 

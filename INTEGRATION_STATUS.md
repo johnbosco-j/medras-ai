@@ -1,5 +1,7 @@
 # MEDRAS AI integration status
 
+Historical integration notes. See [current release status](docs/STATUS.md) for the published build.
+
 Updated: **2026-11-29**
 
 | Area | Status |

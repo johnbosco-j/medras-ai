@@ -6,6 +6,7 @@ Verified on 29 November 2026 against the rebuilt local Docker application.
 | --- | --- |
 | Backend, SDK, Vision and fixture suites | 105 passed |
 | Separate independent tests, including running-stack acceptance | 19 passed, with fixture-test overlap |
+| Anonymous GitHub clone | Keyless startup, cited retrieval, confirmed local calendar, session isolation and authenticated document persistence passed. |
 | Frontend | 44 tests passed, typecheck and ESLint clean, production build successful |
 | SDK dialogue | 57/57 synthetic checks, including 21/21 altered-output rejections |
 | Release Assurance | 29 pass, 0 fail, 1 blocked by the runner's restart policy, 2 skipped, 3 not tested |

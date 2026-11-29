@@ -27,7 +27,7 @@ For urgent symptoms or emergencies, contact local emergency services or a qualif
 
 - The complete live voice-first journey has not been verified by a human.
 - Google Calendar OAuth is not configured; only local confirmed tasks and ICS export are verified.
-- Public publication is held pending resolution of the PyMuPDF dual license and documented permission for adapted internal Riven code. See `docs/THIRD_PARTY_DEPENDENCIES.md`.
+- The public release uses PDFium, pdfplumber and ReportLab. Riven derivative permissions and third-party license notices are recorded in the release documentation.
 - Do not commit the owner's `.env`, private recordings, patient data, local databases, model weights, or the parent workspace/source projects.
 
 If a credential is accidentally exposed, revoke and rotate it; deleting it from the working tree does not remove it from Git history.

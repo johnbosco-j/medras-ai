@@ -1,5 +1,7 @@
 # MEDRAS AI integration handover
 
+Historical integration notes. See [current release status](docs/STATUS.md) for the published build.
+
 **Updated:** 2026-11-29  
 **Current integration lead:** GitHub Copilot, acting integration engineer.
 
