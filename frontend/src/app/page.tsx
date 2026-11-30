@@ -86,7 +86,7 @@ const EDITORIAL_PILLARS = [
     unlocks: "Audited medras_intelligence Python SDK with deterministic safety gates",
     bg: "bg-lilac/65",
     summary:
-      "Our independent MIT-licensed medras_intelligence v0.2.0 Python package passes 47/47 unit tests and 57/57 synthetic dialogue expectations with zero runtime dependencies. Local PyMuPDF/pdfplumber/Tesseract extraction and BM25 lexical retrieval operate without external keys.",
+      "Our independent MIT-licensed medras_intelligence v0.2.0 Python package passes 47/47 unit tests and 57/57 synthetic dialogue expectations with zero runtime dependencies. Local PDFium, pdfplumber, MEDRAS Vision spatial table reconstruction, and Tesseract extraction operate without external keys.",
     bullets: [
       "Optional cloud keys (Sarvam voice, Google Calendar OAuth) enhance features cleanly and surface honest 'key not set' states when absent.",
       "Designed for future consent-based ABDM / FHIR interoperability without implying current regulatory approval.",
@@ -141,7 +141,7 @@ export default function LandingPage() {
     <div className="min-h-screen bg-ivory text-ink">
       {/* Editorial Top Bar */}
       <header className="sticky top-0 z-40 border-b border-ink/10 bg-ivory/90 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3.5 sm:px-8">
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:gap-4 sm:px-8 sm:py-3.5">
           <MedrasLogo />
           <nav aria-label="Landing navigation" className="hidden items-center gap-7 text-xs font-semibold text-inkMuted md:flex">
             <a href="#problem" className="transition-colors hover:text-electric">
@@ -157,17 +157,17 @@ export default function LandingPage() {
               Local Stack &amp; SDK
             </a>
           </nav>
-          <div className="flex items-center gap-2.5">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
             <ThemeToggle />
             <Link
               href="/app?demo=1"
-              className="medras-btn hidden bg-sunYellow px-4 py-2 text-xs font-bold text-[#17191F] sm:inline-flex"
+              className="medras-btn hidden whitespace-nowrap bg-sunYellow px-4 py-2 text-xs font-bold text-[#17191F] sm:inline-flex"
             >
               Guided Demo
             </Link>
             <Link
               href="/app"
-              className="medras-btn-primary inline-flex items-center gap-1.5 px-5 py-2 text-xs font-bold sm:text-sm"
+              className="medras-btn-primary inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap px-3.5 py-2 text-xs font-bold sm:px-5 sm:text-sm"
             >
               Try MEDRAS <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
@@ -478,7 +478,7 @@ export default function LandingPage() {
             <h3 className="mt-4 text-lg font-bold">Keyless Docker Core</h3>
             <p className="mt-2 text-xs leading-relaxed text-inkMuted">
               Starts cleanly with <code>docker compose up</code> and zero committed credentials using
-              PyMuPDF, pdfplumber, Tesseract (eng+tam), BM25 provenance, and local ICS calendar export.
+              PDFium, pdfplumber, MEDRAS Vision spatial table reconstruction, Tesseract (eng+tam), BM25 provenance, and local ICS export.
               Optional Sarvam voice or Google OAuth always displays honest configuration status.
             </p>
           </div>

@@ -952,14 +952,16 @@ function WorkspaceInner() {
   );
 
   const appendTurn = (turn: Omit<ConversationTurn, "id" | "timestamp">) => {
-    setConversation((prev) => [
-      {
-        ...turn,
-        id: `t-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
-        timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
-      },
-      ...prev,
-    ].slice(0, 12));
+    setConversation((prev) =>
+      [
+        ...prev,
+        {
+          ...turn,
+          id: `t-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+          timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
+        },
+      ].slice(-12)
+    );
   };
 
   const submitVoiceOrTextQuery = useCallback(
@@ -2054,7 +2056,9 @@ function WorkspaceInner() {
               {documents.length === 0 && (
                 <div className="medras-card pastel-surface flex flex-wrap items-center justify-between gap-3 bg-mint/65 p-4 text-[#17191F]">
                   <div className="text-xs">
-                    <p className="font-bold">Start with a medical report ({activeProfileLabel})</p>
+                    <p className="font-bold">
+                      Start with a medical report · {activeProfileLabel.replace(/\s*\(Synthetic Demo\)/, "")}
+                    </p>
                     <p className="hidden sm:block mt-0.5 text-[#17191F]/80">
                       Upload a medical PDF/photo in Health Vault, or load our synthetic sample pack.
                     </p>
@@ -2210,16 +2214,16 @@ function WorkspaceInner() {
 
                     {/* Sticky Active Document Context */}
                     {documents.length > 0 && (
-                      <div className="flex flex-wrap items-center justify-between gap-2 rounded-control border border-ink/10 bg-ivory/80 px-3.5 py-2.5 text-xs">
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="font-mono text-[10px] font-semibold uppercase text-inkMuted">
+                      <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-control border border-ink/10 bg-ivory/80 px-3.5 py-2.5 text-xs">
+                        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2 sm:flex-nowrap">
+                          <span className="shrink-0 font-mono text-[10px] font-semibold uppercase text-inkMuted">
                             Focused Report:
                           </span>
                           <select
                             aria-label="Focus conversation on document"
                             value={focusedDocumentId || ""}
                             onChange={(e) => updateFocusedDocument(e.target.value || null)}
-                            className="max-w-[240px] rounded-md border border-ink/15 bg-surface px-2.5 py-1 text-xs font-semibold text-ink"
+                            className="min-w-0 w-full flex-1 truncate rounded-full border border-ink/15 bg-surface px-3 py-1 text-xs font-semibold text-ink sm:max-w-[340px]"
                           >
                             <option value="">All {documents.length} Authorized Records</option>
                             {documents.map((d) => (
@@ -2265,10 +2269,10 @@ function WorkspaceInner() {
                         onChange={(e) => setTranscriptInput(e.target.value)}
                         placeholder={
                           language === "ta"
-                            ? "எ.கா: What is my blood urea level? or Ennoda blood report-la enna change irukku?"
+                            ? "எ.கா: Blood Urea அளவு என்ன? / Next follow-up eppo?"
                             : language === "hi"
                               ? "उदाहरण: मेरी अगली अपॉइंटमेंट कब है?"
-                              : "Ask e.g. What is my blood urea level? or When is my next follow-up?"
+                              : "Ask about a lab result, medicine timing, or follow-up..."
                         }
                         aria-label="Editable voice transcript or text question"
                         className="min-w-0 flex-1 rounded-full border border-ink/15 bg-ivory px-5 py-3 text-sm font-medium text-ink shadow-inner"

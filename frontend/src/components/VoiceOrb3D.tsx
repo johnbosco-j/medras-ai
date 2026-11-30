@@ -446,7 +446,7 @@ export function VoiceOrb3D({
   const pal = VOICE_STATE_PALETTES[state] || VOICE_STATE_PALETTES.IDLE;
   const show2D = force2D || reducedMotion || !webglOk;
   const bars = [0.42, 0.78, 1.0, 0.72, 0.88, 0.48];
-  const dimClass = compact ? "h-44 w-44" : "h-56 w-56 sm:h-64 sm:w-64";
+  const dimClass = compact ? "h-44 w-44" : "h-44 w-44 sm:h-64 sm:w-64";
 
   return (
     <button
@@ -458,7 +458,7 @@ export function VoiceOrb3D({
       {show2D ? (
         <div
           data-testid="voice-orb-2d"
-          className={`orb-halo-breathe relative flex ${compact ? "h-44 w-44" : "h-56 w-56"} items-center justify-center rounded-full transition-all duration-300`}
+          className={`orb-halo-breathe relative flex ${compact ? "h-44 w-44" : "h-44 w-44 sm:h-56 sm:w-56"} items-center justify-center rounded-full transition-all duration-300`}
           style={{
             background: `radial-gradient(circle at 32% 28%, ${pal.halo}, ${pal.core} 58%, ${pal.mid} 100%)`,
             boxShadow: `0 18px 42px -12px ${pal.ring}55, inset 0 2px 14px rgba(255,255,255,0.65)`,

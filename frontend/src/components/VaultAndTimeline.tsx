@@ -705,10 +705,26 @@ function parseReferenceInterval(refRange?: string | null): [number, number] | nu
   return [low, high];
 }
 
+function formatClinicalUnit(unit?: string | null): string {
+  const raw = (unit || "").trim();
+  if (!raw || raw.toLowerCase() === "unspecified") return "unit not listed";
+  return raw
+    .replace(/^mg\/dl$/i, "mg/dL")
+    .replace(/^g\/dl$/i, "g/dL")
+    .replace(/^mmol\/l$/i, "mmol/L")
+    .replace(/^meq\/l$/i, "mEq/L")
+    .replace(/^iu\/l$/i, "IU/L")
+    .replace(/^miu\/l$/i, "mIU/L")
+    .replace(/^u\/l$/i, "U/L");
+}
+
 function LabRangeChartSvg({ comp }: { comp: ComparisonItem }) {
   const numericPoints = comp.points.filter((p) => typeof p.value_numeric === "number");
   if (numericPoints.length === 0) return null;
   const refBounds = parseReferenceInterval(numericPoints[0]?.reference_range);
+  if (numericPoints.length === 1 && !refBounds) {
+    return null;
+  }
   const vals = numericPoints.map((p) => p.value_numeric as number);
   if (refBounds) {
     vals.push(refBounds[0], refBounds[1]);
@@ -885,8 +901,8 @@ export function TimelineSection({
                       <div className="flex items-center justify-between gap-2">
                         <h4 className="text-sm font-bold capitalize">
                           {comp.canonical_metric.replace(/_/g, " ")}{" "}
-                          <span className="font-mono text-xs font-normal text-inkMuted">
-                            ({comp.unit || "unit"})
+                          <span className="font-mono text-xs font-normal normal-case text-inkMuted">
+                            ({formatClinicalUnit(comp.unit)})
                           </span>
                         </h4>
                         <span
@@ -901,7 +917,7 @@ export function TimelineSection({
                       {typeof comp.delta === "number" && comp.compatible && (
                         <p className="mt-1.5 inline-flex rounded-md bg-electricTint px-2 py-0.5 font-mono text-xs font-bold text-electric">
                           Change: {comp.delta > 0 ? `+${comp.delta}` : comp.delta}{" "}
-                          {comp.unit || ""}
+                          {formatClinicalUnit(comp.unit)}
                         </p>
                       )}
 
@@ -923,7 +939,10 @@ export function TimelineSection({
                               {formatClinicalDate(pt.date)} · {pt.document_title.slice(0, 26)} (p.{pt.page})
                             </button>
                             <span className="font-mono font-bold text-teal">
-                              {pt.value_text} {pt.unit}{" "}
+                              {pt.value_text}{" "}
+                              {pt.unit && pt.unit.toLowerCase() !== "unspecified"
+                                ? formatClinicalUnit(pt.unit)
+                                : ""}{" "}
                               <span className="font-normal text-inkMuted">
                                 {pt.reference_range ? `(Ref ${pt.reference_range})` : ""}
                               </span>

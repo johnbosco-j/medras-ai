@@ -536,8 +536,8 @@ export function DocumentSplitPanel({
                 Original OCR Text (p.{currentPage?.page_number ?? 1})
               </button>
             </div>
-            <span className="font-mono text-[10px] text-inkMuted">
-              {rightTab === "structured" ? "Click row to highlight page" : "Unedited source text"}
+            <span className="rounded-full bg-electricTint px-2.5 py-0.5 font-mono text-[10px] font-semibold text-electric">
+              {rightTab === "structured" ? "Click row to highlight page" : "Unedited source OCR"}
             </span>
           </div>
 
@@ -767,67 +767,70 @@ export function DocumentSplitPanel({
                 )}
               </div>
 
-              {/* Medications */}
-              <div>
-                <h3 className="text-xs font-bold uppercase tracking-wider text-inkMuted">
-                  Medication Instructions ({medList.length})
-                </h3>
-                {medList.length === 0 ? (
-                  <p className="mt-1 text-inkMuted">No medication instructions extracted.</p>
-                ) : (
-                  <ul className="mt-2 space-y-2">
-                    {medList.map((m) => (
-                      <li key={m.id}>
-                        <button
-                          type="button"
-                          onClick={() => handleSelectSourceAnchor(m.page_number, m.source_snippet)}
-                          className="w-full rounded-control border border-ink/10 bg-ivory/75 p-3 text-left transition-colors hover:border-electric/40"
-                        >
-                          <div className="flex flex-wrap items-center justify-between gap-2">
-                            <span className="font-bold">
-                              {m.medication_name} {m.strength || ""}
-                            </span>
-                            {m.conflict_with_id && (
-                              <span className="pastel-surface rounded-full bg-peach px-2 py-0.5 text-[10px] font-bold text-red-950">
-                                Timing differs from prior record
-                              </span>
-                            )}
-                          </div>
-                          <p className="mt-1">{m.dosage_instruction}</p>
-                          <p className="mt-1 font-mono text-[10px] text-inkMuted">
-                            Page {m.page_number} · &ldquo;{m.source_snippet}&rdquo;
-                          </p>
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
+              {/* Medications & Follow-up Schedules */}
+              {medList.length === 0 && taskList.length === 0 ? (
+                <div className="rounded-control border border-ink/10 bg-ivory/60 px-3.5 py-2.5 text-[11px] text-inkMuted">
+                  No medication schedules or follow-up dates detected in this document.
+                </div>
+              ) : (
+                <>
+                  {medList.length > 0 && (
+                    <div>
+                      <h3 className="text-xs font-bold uppercase tracking-wider text-inkMuted">
+                        Medication Instructions ({medList.length})
+                      </h3>
+                      <ul className="mt-2 space-y-2">
+                        {medList.map((m) => (
+                          <li key={m.id}>
+                            <button
+                              type="button"
+                              onClick={() => handleSelectSourceAnchor(m.page_number, m.source_snippet)}
+                              className="w-full rounded-control border border-ink/10 bg-ivory/75 p-3 text-left transition-colors hover:border-electric/40"
+                            >
+                              <div className="flex flex-wrap items-center justify-between gap-2">
+                                <span className="font-bold">
+                                  {m.medication_name} {m.strength || ""}
+                                </span>
+                                {m.conflict_with_id && (
+                                  <span className="pastel-surface rounded-full bg-peach px-2 py-0.5 text-[10px] font-bold text-red-950">
+                                    Timing differs from prior record
+                                  </span>
+                                )}
+                              </div>
+                              <p className="mt-1">{m.dosage_instruction}</p>
+                              <p className="mt-1 font-mono text-[10px] text-inkMuted">
+                                Page {m.page_number} · &ldquo;{m.source_snippet}&rdquo;
+                              </p>
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
 
-              {/* Follow-up Tasks */}
-              <div>
-                <h3 className="text-xs font-bold uppercase tracking-wider text-inkMuted">
-                  Follow-up Schedule Mentions ({taskList.length})
-                </h3>
-                {taskList.length === 0 ? (
-                  <p className="mt-1 text-inkMuted">No follow-up appointments extracted.</p>
-                ) : (
-                  <ul className="mt-2 space-y-2">
-                    {taskList.map((t) => (
-                      <li key={t.id}>
-                        <button
-                          type="button"
-                          onClick={() => handleSelectSourceAnchor(t.page_number, t.source_snippet)}
-                          className="w-full rounded-control border border-ink/10 bg-ivory/75 p-3 text-left hover:border-teal/50"
-                        >
-                          <span className="font-bold">{t.title}</span> —{" "}
-                          <span>{formatClinicalDate(t.scheduled_at)}</span> ({t.status})
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
+                  {taskList.length > 0 && (
+                    <div>
+                      <h3 className="text-xs font-bold uppercase tracking-wider text-inkMuted">
+                        Follow-up Schedule Mentions ({taskList.length})
+                      </h3>
+                      <ul className="mt-2 space-y-2">
+                        {taskList.map((t) => (
+                          <li key={t.id}>
+                            <button
+                              type="button"
+                              onClick={() => handleSelectSourceAnchor(t.page_number, t.source_snippet)}
+                              className="w-full rounded-control border border-ink/10 bg-ivory/75 p-3 text-left hover:border-teal/50"
+                            >
+                              <span className="font-bold">{t.title}</span> —{" "}
+                              <span>{formatClinicalDate(t.scheduled_at)}</span> ({t.status})
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                </>
+              )}
 
               {reconstructedTables.length > 0 && (
                 <details className="rounded-control border border-ink/10 p-3">

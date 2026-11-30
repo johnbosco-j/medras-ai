@@ -52,7 +52,7 @@ export function MedrasLogo({
         <rect x="42.2" y="27" width="3.5" height="10" rx="1.75" fill="#FAFAE9" fillOpacity="0.92" />
       </svg>
       {showText && (
-        <span className="flex flex-col leading-none">
+        <span className="flex flex-col leading-none whitespace-nowrap">
           <span className="text-base font-extrabold tracking-tight sm:text-lg">
             MEDRAS <span className="editorial-italic font-normal text-electric">AI</span>
           </span>
