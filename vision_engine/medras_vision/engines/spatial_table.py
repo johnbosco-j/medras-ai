@@ -14,7 +14,7 @@ import re
 import shutil
 from contextlib import closing
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Sequence, Tuple
+from typing import Any, Dict, Iterator, List, Optional, Sequence, Tuple
 
 import pdfplumber
 import numpy as np
@@ -35,6 +35,8 @@ from medras_vision.schema import (
 )
 from medras_vision.terminology import canonicalize_analyte
 from medras_vision.validation import (
+    MISSING_TOKENS,
+    UNIT_RE,
     extract_dates_from_text,
     has_result_flag_conflict,
     normalize_flag,
@@ -83,9 +85,11 @@ def _preprocess_scan_image(img: Image.Image) -> Tuple[Image.Image, Dict[str, Any
     return gray, meta
 
 
-def _ocr_word_tokens(img: Image.Image, target_long_edge: Optional[int] = None) -> Tuple[List[WordToken], float, str]:
+def _ocr_word_tokens(
+    img: Image.Image, target_long_edge: Optional[int] = None,
+) -> Tuple[List[WordToken], float, str, Optional[Image.Image]]:
     if pytesseract is None or not shutil.which("tesseract"):
-        return [], 0.0, "tesseract_unavailable"
+        return [], 0.0, "tesseract_unavailable", None
 
     proc_img, _ = _preprocess_scan_image(img)
     if target_long_edge is not None and max(proc_img.size) != target_long_edge:
@@ -138,7 +142,77 @@ def _ocr_word_tokens(img: Image.Image, target_long_edge: Optional[int] = None) -
         tokens_4, conf_4 = _run_psm(proc_img, 4)
         if (conf_4 * 100 + len(tokens_4) * 0.5) > (conf_6 * 100 + len(tokens_6) * 0.5):
             best_tokens, best_conf, best_eng = tokens_4, conf_4, "tesseract_psm4"
-    return best_tokens, best_conf, best_eng
+    return best_tokens, best_conf, best_eng, proc_img
+
+
+def _read_cell_crop(image: Image.Image, box: BoundingBox) -> Optional[Tuple[str, float]]:
+    """Read only the detected cell and require agreement on two binarizations."""
+    x0, y0, x1, y1 = (
+        round(box.x0 * image.width), round(box.y0 * image.height),
+        round(box.x1 * image.width), round(box.y1 * image.height),
+    )
+    if x1 <= x0 or y1 <= y0:
+        return None
+    pad = max(2, round((y1 - y0) * 0.14))
+    bounds = (
+        max(0, x0 - pad), max(0, y0 - pad),
+        min(image.width, x1 + pad), min(image.height, y1 + pad),
+    )
+    if bounds[2] <= bounds[0] or bounds[3] <= bounds[1]:
+        return None
+    cropped = ImageOps.autocontrast(image.crop(bounds))
+    width = round(cropped.width * 64 / cropped.height)
+    if width < 1 or width > 512:
+        return None
+    crop = ImageOps.expand(cropped.resize((width, 64), Image.Resampling.LANCZOS), border=12, fill=255)
+    readings = []
+    for threshold in (160, 180):
+        variant = crop.point(lambda pixel: 255 if pixel >= threshold else 0)
+        try:
+            data = pytesseract.image_to_data(
+                variant, lang="eng", config="--oem 1 --psm 7",
+                output_type=pytesseract.Output.DICT, timeout=2,
+            )
+        except (OSError, RuntimeError):
+            return None
+        words = [(text.strip(), float(conf)) for text, conf in zip(data["text"], data["conf"]) if text.strip()]
+        if not words or min(conf for _, conf in words) < 60:
+            return None
+        readings.append((" ".join(text for text, _ in words), min(conf for _, conf in words)))
+    if readings[0][0] != readings[1][0]:
+        return None
+    return readings[0][0], min(readings[0][1], readings[1][1]) / 100
+
+
+def _retry_unreadable_cells(table: ExtractedTable, image: Image.Image, budget: Iterator[int]) -> None:
+    for row in table.rows:
+        if row.is_header:
+            continue
+        for cell in row.cells:
+            if cell.bbox is None or cell.confidence >= 0.60 or cell.text.casefold() in MISSING_TOKENS:
+                continue
+            if cell.role == "result":
+                if not parse_result_cell(cell.text).is_missing:
+                    continue
+            elif cell.role == "unit":
+                if UNIT_RE.fullmatch(normalize_unit(cell.text)[1] or ""):
+                    continue
+            else:
+                continue
+            if next(budget, None) is None:
+                return
+            reading = _read_cell_crop(image, cell.bbox)
+            if reading is None:
+                continue
+            text, confidence = reading
+            valid = (
+                parse_result_cell(text).value_numeric is not None
+                if cell.role == "result" else UNIT_RE.fullmatch(normalize_unit(text)[1] or "") is not None
+            )
+            if valid:
+                cell.text, cell.confidence = text, confidence
+                if not table.engine.endswith("+cell_recheck"):
+                    table.engine += "+cell_recheck"
 
 
 def _pdf_word_tokens(page: pdfplumber.page.Page) -> List[WordToken]:
@@ -757,6 +831,7 @@ class SpatialTableVisionEngine:
         pages: List[VisionPage] = []
         all_obs: List[VisionObservation] = []
         low_conf: List[str] = []
+        retry_budget = iter(range(8))
 
         if mime_type == "application/pdf":
             with pdfplumber.open(file_path) as pdf:
@@ -770,6 +845,7 @@ class SpatialTableVisionEngine:
                     is_mixed = has_emb and has_imgs
                     bordered = len(pdf_page.rects) + len(pdf_page.lines) >= 4
 
+                    ocr_image = None
                     if has_emb and not has_imgs:
                         tokens = _pdf_word_tokens(pdf_page)
                         p_conf = 0.98
@@ -778,7 +854,7 @@ class SpatialTableVisionEngine:
                         pix_h = int(pdf_page.height)
                     else:
                         with closing(pdf_page_image(file_path, idx, dpi=300)) as img:
-                            tokens, p_conf, ocr_eng = _ocr_word_tokens(img)
+                            tokens, p_conf, ocr_eng, ocr_image = _ocr_word_tokens(img)
                             pix_w, pix_h = img.size
                         p_eng = f"medras_spatial+{ocr_eng}"
 
@@ -795,6 +871,8 @@ class SpatialTableVisionEngine:
                         page_conf=p_conf,
                         document_id=document_id,
                         patient_id=patient_id,
+                        ocr_image=ocr_image,
+                        retry_budget=retry_budget,
                     )
                     pages.append(vp)
                     all_obs.extend(vp.observations)
@@ -802,7 +880,7 @@ class SpatialTableVisionEngine:
         else:
             with Image.open(file_path) as origin:
                 img = origin.convert("RGB")
-            tokens, p_conf, ocr_eng = _ocr_word_tokens(img, target_long_edge=2000)
+            tokens, p_conf, ocr_eng, ocr_image = _ocr_word_tokens(img, target_long_edge=2000)
             vp = self._process_page_tokens(
                 tokens=tokens,
                 page_num=1,
@@ -816,6 +894,8 @@ class SpatialTableVisionEngine:
                 page_conf=p_conf,
                 document_id=document_id,
                 patient_id=patient_id,
+                ocr_image=ocr_image,
+                retry_budget=retry_budget,
             )
             pages.append(vp)
             all_obs.extend(vp.observations)
@@ -882,6 +962,8 @@ class SpatialTableVisionEngine:
         page_conf: float,
         document_id: str,
         patient_id: Optional[str],
+        ocr_image: Optional[Image.Image],
+        retry_budget: Iterator[int],
     ) -> VisionPage:
         bands = _group_tokens_into_bands(tokens)
         gap_thresh = 0.011 if (has_emb and not has_imgs) else 0.016
@@ -907,6 +989,8 @@ class SpatialTableVisionEngine:
                 use_supervised=self.use_supervised_roles,
             )
             if tbl is not None:
+                if ocr_image is not None:
+                    _retry_unreadable_cells(tbl, ocr_image, retry_budget)
                 tables.append(tbl)
                 observations.extend(
                     observations_from_table(

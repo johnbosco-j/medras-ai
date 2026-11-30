@@ -40,7 +40,7 @@ _ensure_sqlite_parent(_DB_URL)
 engine = create_async_engine(
     _DB_URL,
     echo=settings.DEBUG,
-    connect_args={"check_same_thread": False} if "sqlite" in _DB_URL else {},
+    connect_args={"check_same_thread": False, "timeout": 15.0} if _DB_URL.startswith("sqlite") else {},
 )
 
 async_session_maker = async_sessionmaker(engine, class_=AsyncSession, expire_on_commit=False)

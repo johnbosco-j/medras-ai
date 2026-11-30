@@ -154,40 +154,28 @@ export class VoicePlaybackController {
         `${backendProviderName} neural`;
 
       try {
-        // Sentence-buffered streaming: prefetch chunk i+1 while chunk i plays
-        let nextFetch: Promise<SpeechSynthesizeResponse> | null = this.fetchBackendChunk(
-          chunks[0],
-          opts.language,
-          opts.profileId,
-          chosenBackendVoice,
-          chosenModel,
-          pace,
-          requestController.signal
+        const fetchChunk = (index: number) => this.fetchBackendChunk(
+          chunks[index], opts.language, opts.profileId, chosenBackendVoice, chosenModel,
+          pace, requestController.signal
+        ).then(
+          (response) => ({ response }),
+          (error: unknown) => ({ error })
         );
+        let pending = fetchChunk(0);
 
         for (let i = 0; i < total; i++) {
           if (mySession !== this.sessionId) return;
 
-          const currentFetch = nextFetch!;
-          nextFetch =
-            i + 1 < total
-              ? this.fetchBackendChunk(
-                  chunks[i + 1],
-                  opts.language,
-                  opts.profileId,
-                  chosenBackendVoice,
-                  chosenModel,
-                  pace,
-                  requestController.signal
-                )
-              : null;
-
-          const ttsRes = await currentFetch;
+          const downloaded = await pending;
           if (mySession !== this.sessionId) return;
+          if ("error" in downloaded) throw downloaded.error;
+          const ttsRes = downloaded.response;
 
           if (ttsRes.status !== "ok" || (!ttsRes.audio_base64 && !ttsRes.audio_url)) {
             throw new Error(ttsRes.message || `Backend TTS (${backendProviderName}) unavailable.`);
           }
+          // Start the next request while this audio plays. Its rejection is handled immediately.
+          if (i + 1 < total) pending = fetchChunk(i + 1);
 
           opts.onTelemetry?.({
             isPlaying: true,
@@ -239,6 +227,7 @@ export class VoicePlaybackController {
         return;
       } catch (err) {
         if (mySession !== this.sessionId) return;
+        requestController.abort();
         if (this.activeRequestController === requestController) {
           this.activeRequestController = null;
         }

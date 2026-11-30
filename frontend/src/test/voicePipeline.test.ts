@@ -243,6 +243,40 @@ describe("neural and browser audio lifecycle", () => {
     expect(telemetry.mock.calls.some(([event]) => event.engine === "backend")).toBe(true);
   });
 
+  it("does not queue a second synthesis request when the first download fails", async () => {
+    const synthesize = vi.fn().mockRejectedValue(new TypeError("Failed to fetch"));
+    vi.stubGlobal("fetch", vi.fn((input: RequestInfo | URL) =>
+      String(input).includes("/auth/session")
+        ? Promise.resolve(
+            new Response(JSON.stringify({ profile_id: "DEMO-001" }), { status: 200 })
+          )
+        : synthesize()
+    ));
+    class FakeUtterance {
+      onend: (() => void) | null = null;
+    }
+    vi.stubGlobal("SpeechSynthesisUtterance", FakeUtterance);
+    const speak = vi.fn((utterance: FakeUtterance) => queueMicrotask(() => utterance.onend?.()));
+    vi.stubGlobal("speechSynthesis", { getVoices: () => [], speak, cancel: vi.fn() });
+    const text = "A synthetic lab result is available with its source document. ".repeat(3);
+    const chunks = splitIntoSpeechChunks(text);
+    expect(chunks.length).toBeGreaterThan(1);
+    const onError = vi.fn();
+
+    await new VoicePlaybackController().speak({
+      text,
+      language: "ta",
+      profileId: "DEMO-001",
+      providers: providerStatus(true),
+      prefs: DEFAULT_VOICE_PREFS,
+      onError,
+    });
+
+    expect(synthesize).toHaveBeenCalledTimes(1);
+    expect(speak).toHaveBeenCalledTimes(chunks.length);
+    expect(onError).toHaveBeenCalledWith(expect.stringContaining("using browser fallback"));
+  });
+
   it("cancels a pending backend request before it can start audio playback", async () => {
     let requestSignal: AbortSignal | undefined;
     vi.stubGlobal(

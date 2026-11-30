@@ -441,3 +441,33 @@ async def test_07_google_calendar_oauth_flow_with_mock_transport(monkeypatch):
     monkeypatch.delenv("GOOGLE_CALENDAR_CLIENT_ID", raising=False)
     monkeypatch.delenv("GOOGLE_CALENDAR_CLIENT_SECRET", raising=False)
     get_settings.cache_clear()
+
+
+@pytest.mark.asyncio
+async def test_transcription_checks_current_consent_before_provider_call(client, monkeypatch):
+    from unittest.mock import AsyncMock
+
+    from app.api.routes import core
+
+    client.cookies.clear()
+    session = await client.post("/auth/session", json={})
+    assert session.status_code == 200
+    profile_id = session.json()["profile_id"]
+    transcribe = AsyncMock(return_value={"status": "ok", "transcript": "Synthetic transcript"})
+    monkeypatch.setattr(core, "transcribe_audio_bytes", transcribe)
+    form = {"file": ("synthetic.wav", b"synthetic audio fixture", "audio/wav")}
+
+    denied = await client.post("/voice/transcribe", files=form)
+    assert denied.status_code == 403
+    transcribe.assert_not_awaited()
+
+    for granted in (True, False):
+        consent = await client.post(
+            f"/profiles/{profile_id}/voice-consent",
+            json={"preferred_language": "ta", "voice_consent_granted": granted},
+        )
+        assert consent.status_code == 200
+        response = await client.post("/voice/transcribe", files=form)
+        assert response.status_code == (200 if granted else 403)
+
+    transcribe.assert_awaited_once()

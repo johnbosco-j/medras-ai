@@ -32,12 +32,18 @@ def check(origin: str) -> None:
 
     first, second = session(), session()
     api(first, "/documents", expected=(401,))
-    if api(first, "/providers/status")["llm"]["provider"] != "none":
+    providers = api(first, "/providers/status")
+    if providers["llm"]["provider"] != "none":
         raise RuntimeError("Use a keyless runtime with LLM_PROVIDER=none")
     first_id = api(first, "/auth/session", body={})["profile_id"]
     second_id = api(second, "/auth/session", body={})["profile_id"]
     if not first_id or not second_id or secrets.compare_digest(first_id, second_id):
         raise RuntimeError("Isolated session allocation failed")
+    if providers["speech"]["backend_tts"]["configured"]:
+        raise RuntimeError("Use a keyless runtime with the speech provider disabled")
+    speech = api(first, "/voice/synthesize", body={"text": "Synthetic voice check.", "language": "en-IN"})
+    if speech.get("status") != "provider_unavailable" or speech.get("audio_base64") or speech.get("audio_url"):
+        raise RuntimeError("Keyless synthesis did not return an explicit unavailable response")
     api(first, "/demo/load-fixtures", body={})
     documents = api(first, "/documents")
     if not documents:
@@ -75,7 +81,7 @@ def check(origin: str) -> None:
     if api(second, "/care-tasks"):
         raise RuntimeError("A second session could see the confirmed appointment")
 
-    print("Verified synthetic documents, cited answer, explicit local confirmation, and session isolation.")
+    print("Verified synthetic documents, cited answer, explicit local confirmation, session isolation, and keyless speech fallback.")
 
 
 def main() -> None:

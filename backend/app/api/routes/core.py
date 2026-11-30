@@ -1148,6 +1148,9 @@ async def voice_transcribe(
     actor_id: str = Depends(get_actor_profile_id),
     db: AsyncSession = Depends(get_db),
 ) -> Dict[str, Any]:
+    profile = await db.get(PatientProfile, actor_id)
+    if profile is None or not profile.voice_consent_granted:
+        raise HTTPException(403, "Enable voice transcription consent before sending audio.")
     audio_bytes = await file.read(5 * 1024 * 1024 + 1)
     if len(audio_bytes) > 5 * 1024 * 1024:
         raise HTTPException(413, "Audio exceeds the 5 MiB limit.")

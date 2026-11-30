@@ -95,6 +95,42 @@ def _auth_headers(profile_id: str) -> Dict[str, str]:
     return {"Authorization": f"Bearer {tok}", "Origin": "http://localhost:3000"}
 
 
+@pytest.mark.asyncio
+async def test_upload_does_not_hold_sqlite_write_lock_during_extraction(
+    overhaul_client: AsyncClient, overhaul_bundle: FixtureBundle, monkeypatch,
+):
+    from app.db.database import engine
+    from app.services.document import pipeline
+
+    database = engine.url.database
+    assert database and database != ":memory:"
+    checks = []
+
+    def extract_without_writer_lock(*args, **kwargs):
+        with sqlite3.connect(database, timeout=0.1) as contender:
+            contender.execute("BEGIN IMMEDIATE")
+            contender.rollback()
+        checks.append(True)
+        return ingest_document_file(*args, **kwargs)
+
+    monkeypatch.setattr(pipeline, "ingest_document_file", extract_without_writer_lock)
+    session = await overhaul_client.post("/auth/session", json={})
+    assert session.status_code == 200
+    auth = _auth_headers(session.json()["profile_id"])
+    try:
+        payload = next(iter(overhaul_bundle.files.values())).read_bytes()
+        reply = await overhaul_client.post(
+            "/documents", files={"file": ("synthetic-lock-regression.pdf", payload, "application/pdf")},
+            headers=auth,
+        )
+        assert reply.status_code == 201, reply.text
+        assert checks == [True]
+        document_id = reply.json()["document_id"]
+        assert (await overhaul_client.delete(f"/documents/{document_id}", headers=auth)).status_code == 200
+    finally:
+        overhaul_client.cookies.clear()
+
+
 def test_terminology_keeps_blood_urea_and_bun_separate():
     c1, _ = canonicalize_metric("Blood Urea")
     c2, _ = canonicalize_metric("BUN")

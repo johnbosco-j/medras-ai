@@ -190,6 +190,9 @@ async def create_and_ingest_document(
     run_id = f"run-{uuid.uuid4().hex[:12]}"
     started_at = _utcnow()
 
+    # Extraction can take several seconds. Finish it before acquiring SQLite's writer lock.
+    bundle = ingest_document_file(doc_id, saved_path, mime_type, safe_filename, previews_dir)
+
     doc_row = Document(
         id=doc_id,
         patient_id=patient_id,
@@ -209,8 +212,6 @@ async def create_and_ingest_document(
     )
     db.add(doc_row)
     await db.flush()
-
-    bundle = ingest_document_file(doc_id, saved_path, mime_type, safe_filename, previews_dir)
 
     doc_row.document_type = bundle.document_type
     doc_row.title = bundle.title
