@@ -285,10 +285,10 @@ def build():
 
     draw_pill(p, 58, 434, 126, 26, "Source-linked Answers", fill=MINT, fg=TEAL, size=8.2)
     draw_pill(p, 194, 434, 136, 26, "gokul_ta_narration 1.0x", fill=LILAC, fg=INK, size=8.0)
-    draw_pill(p, 340, 434, 128, 26, "44/44 UI Tests Pass", fill=YELLOW, fg=INK, size=8.2)
+    draw_pill(p, 340, 434, 128, 26, "45 UI Tests Passed", fill=YELLOW, fg=INK, size=8.2)
 
     fit_image(p, DELIV_DIR / "thumbnail.png", (492, 62, W - 56, 468), pad=8, bg=IVORY, caption="Editorial Healthcare Identity · Pearlescent Living Voice Presence")
-    add_footer(p, "Submission Deck · Generated 29 Nov 2026")
+    add_footer(p, "Submission Deck · Generated 30 Nov 2026")
 
     # ── SLIDE 2: THE PATIENT ACCESS PROBLEM ────────────────────────────────────
     p = doc.new_page(width=W, height=H)
@@ -696,7 +696,7 @@ def build():
     cost_items = [
         "Local Document Parsing & BM25 Retrieval: $0 / call (PDFium + pdfplumber + Tesseract eng+tam + medras_intelligence SDK)",
         "Care Calendar Export (.ics) & Web Speech Fallback: $0 / call",
-        "Optional Sarvam AI Bulbul v4 Flash (configured): estimated ~₹20 / 10,000 chars (~₹0.06 per 29-char clip, pre-GST; verify current tariff)",
+        "Optional Sarvam speech uses a configured provider key and provider billing. Keyless startup requires no credentials.",
         "Optional Sarvam AI Saaras v4 STT (configured): estimated ~₹0.49 / min",
         "Optional Google Calendar OAuth: free consumer API quota (credentials omitted by default)",
     ]
@@ -725,24 +725,24 @@ def build():
 
     # ── SLIDE 17: VERIFIED TEST RESULTS & CORPUS BASELINE ──────────────────────
     p = doc.new_page(width=W, height=H)
-    add_header(p, 17, "15 · Verified Verification & Limitations", "Measured release verification (29 November 2026)", "Read the synthetic test results alongside the remaining review gates.")
+    add_header(p, 17, "15 · Verification & Limitations", "Measured release verification (30 November 2026)", "Read the synthetic test results alongside the remaining review gates.")
 
     card_with_bullets(p, (36, 102, 578, 286), "Automated Engineering Suites (Verified)", [
-        "Frontend UI (Redesigned): tsc --noEmit PASS · npm run lint PASS (0 errors, 0 warnings) · 44/44 Vitest (9 files) · npm run build PASS",
-        "Live Browser E2E + browser.mjs: 0 console/page errors · 0px horizontal overflow (1440 / 768 / 390 / 360) · Upload -> Split Viewer -> Blood Urea QA -> Teach-Back -> .ics verified",
-        "Python suites: 105 checks passed across backend, SDK, Vision and fixture tests. The separate independent tests passed 19/19.",
+        "Frontend UI (Redesigned): tsc --noEmit PASS · npm run lint PASS (0 errors, 0 warnings) · 45/45 Vitest (9 files) · npm run build PASS",
+        "Browser Assurance exercised desktop, tablet and mobile navigation. Independent checks verified cited answers, teach-back and calendar export.",
+        "Python: 112 tests passed across backend, SDK, Vision and fixture suites, plus 134 subtests.",
     ], fill=MINT, badge="VERIFIED PASSING SUITES", badge_fill=WHITE, badge_fg=TEAL, title_size=11.5, body_size=8.8)
 
     card_with_bullets(p, (36, 298, 578, 492), "Honest Failures, Skips & Untested Areas", [
         "Release Assurance: 29 passed, 0 failed, 1 blocked in the runner, 2 skipped, 3 not tested. Date-specific lab queries and their exact citations matched 28/28.",
-        "Integrated Vision via FastAPI: 23/24 complete fields across four synthetic layouts, zero incorrect measured values and zero reference-range substitutions.",
+        "Integrated Vision via FastAPI: 24/24 complete fields across four synthetic layouts, zero incorrect measured values and zero reference-range substitutions.",
         "MEDRAS Vision uses the local spatial reader and supervised column-role model in keyless Docker.",
     ], fill=PEACH, badge="CORPUS & ASSURANCE REALITY", badge_fill=WHITE, badge_fg=CORAL, title_size=11.5, body_size=8.6)
 
     fit_image(p, SHOTS_DIR / "10_mobile_voice_desk.png", (592, 102, 742, 492), pad=5, bg=WHITE, caption="390px Mobile App")
     fit_image(p, pick_crop("assurance_top.png", "13_assurance_dashboard.png"), (754, 102, W - 36, 286), pad=5, bg=WHITE, caption="Developer Assurance Telemetry")
     card_with_bullets(p, (754, 298, W - 36, 492), "Release Readiness Gate", [
-        "One scanned field withheld for review",
+        "One photographed field flagged for review",
         "Oversized upload returned HTTP 413",
         "Human microphone and Tamil listening tests remain pending",
     ], fill=WHITE, title_size=10.5, body_size=8.6)
@@ -766,11 +766,11 @@ def build():
     )
 
     draw_panel(p, (56, 270, 544, 444), fill=hex_rgb("#18202B"), stroke=TEAL, stroke_w=0.9, radius=0.05)
-    p.insert_text((74, 296), "CURRENT SUBMISSION PACKAGE STATUS (29 NOV 2026)", fontname="cobo", fontsize=8.8, color=MINT)
+    p.insert_text((74, 296), "CURRENT SUBMISSION PACKAGE STATUS (30 NOV 2026)", fontname="cobo", fontsize=8.8, color=MINT)
     put_bullets(p, 74, 312, 454, 120, [
         "READY LOCALLY: Redesigned Frontend + Keyless Docker Compose + Split Viewer + Sarvam Voice",
         "READY LOCALLY: This 18-slide PDF Pitch Deck + 70-second product walkthrough (MEDRAS_AI_Demo.mp4)",
-        "SUBMISSION: Public GitHub repository, unlisted YouTube walkthrough and final portal review.",
+        "PUBLISHED: Public GitHub source. YouTube upload and final portal review pending.",
     ], fontsize=9.2, color=IVORY)
 
     fit_image(p, DELIV_DIR / "thumbnail.png", (570, 62, W - 56, 392), pad=6, bg=IVORY, caption="Launch Demo Visual · Scaler × Wispr Flow Build for Bharat")

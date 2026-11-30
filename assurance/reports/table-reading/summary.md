@@ -1,8 +1,8 @@
 # MEDRAS Assurance
 
-Target black-box reader comparison · table-reading · 2026-11-29T17:18:09.570361+00:00
+Target black-box reader comparison · table-reading · 2026-11-30T03:32:22.029399+00:00
 
-PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
+PASS 4 · FAIL 0 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
 
 | Check | Status | Duration (ms) | Evidence |
 | --- | --- | ---: | --- |
@@ -10,10 +10,10 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
 | baseline_borderless_reordered | NOT TESTED | 0.0 | No baseline reader URL configured |
 | baseline_scanned_multipage | NOT TESTED | 0.0 | No baseline reader URL configured |
 | baseline_photographed_table | NOT TESTED | 0.0 | No baseline reader URL configured |
-| vision_renal_history | PASS | 132.2 | complete=12/12; missing=0; wrong=0; range_substitutions=0; review=0 |
-| vision_borderless_reordered | PASS | 47.4 | complete=4/4; missing=0; wrong=0; range_substitutions=0; review=0 |
-| vision_scanned_multipage | FAIL | 3758.5 | complete=4/5; missing=1; wrong=0; range_substitutions=0; review=1 |
-| vision_photographed_table | PASS | 1089.8 | complete=3/3; missing=0; wrong=0; range_substitutions=0; review=1 |
+| vision_renal_history | PASS | 650.9 | complete=12/12; missing=0; wrong=0; range_substitutions=0; review=0 |
+| vision_borderless_reordered | PASS | 932.7 | complete=4/4; missing=0; wrong=0; range_substitutions=0; review=0 |
+| vision_scanned_multipage | PASS | 9988.8 | complete=5/5; missing=0; wrong=0; range_substitutions=0; review=0 |
+| vision_photographed_table | PASS | 3764.6 | complete=3/3; missing=0; wrong=0; range_substitutions=0; review=1 |
 
 ## Accuracy metrics
 
@@ -51,8 +51,8 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
   "medras_vision_reader": {
     "application_version": "0.2.0",
     "complete_field_accuracy": {
-      "accuracy": 0.9583333333333334,
-      "correct": 23,
+      "accuracy": 1.0,
+      "correct": 24,
       "expected": 24
     },
     "configured": true,
@@ -62,8 +62,8 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
       "expected": 24
     },
     "exact_value_accuracy": {
-      "accuracy": 0.9583333333333334,
-      "correct": 23,
+      "accuracy": 1.0,
+      "correct": 24,
       "expected": 24
     },
     "expected_fields": 24,
@@ -239,9 +239,9 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
         "review_required_cases": [],
         "source_bytes_match": true,
         "timings_ms": {
-          "processing_and_status": 4.38,
-          "total": 47.38,
-          "upload": 40.06
+          "processing_and_status": 53.11,
+          "total": 932.73,
+          "upload": 851.16
         },
         "unexpected_observation_metrics": []
       },
@@ -393,9 +393,9 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
         ],
         "source_bytes_match": true,
         "timings_ms": {
-          "processing_and_status": 5.08,
-          "total": 1089.83,
-          "upload": 1081.0
+          "processing_and_status": 158.5,
+          "total": 3764.59,
+          "upload": 3579.52
         },
         "unexpected_observation_metrics": []
       },
@@ -791,9 +791,9 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
         "review_required_cases": [],
         "source_bytes_match": true,
         "timings_ms": {
-          "processing_and_status": 6.12,
-          "total": 132.17,
-          "upload": 120.22
+          "processing_and_status": 50.46,
+          "total": 650.89,
+          "upload": 528.27
         },
         "unexpected_observation_metrics": []
       },
@@ -921,11 +921,11 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
             "flag_actual": "high",
             "flag_correct": true,
             "flag_expected": "HIGH",
-            "incorrect_field": true,
+            "incorrect_field": false,
             "incorrect_value": false,
             "label": "Glycated Hemoglobin (HbA1c)",
             "metric": "hba1c",
-            "missing": true,
+            "missing": false,
             "page_actual": 2,
             "page_correct": true,
             "page_expected": 2,
@@ -933,31 +933,31 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
             "reference_range_correct": true,
             "reference_range_expected": "4.0 - 5.6",
             "reference_range_substitution": false,
-            "review_required": true,
+            "review_required": false,
             "row_association_error": false,
-            "unit_actual": "&",
-            "unit_correct": false,
+            "unit_actual": "%",
+            "unit_correct": true,
             "unit_expected": "%",
-            "value_actual": null,
-            "value_correct": false,
+            "value_actual": 5.7,
+            "value_correct": true,
             "value_expected": 5.7
           }
         ],
         "metrics": {
           "complete_field_accuracy": {
-            "accuracy": 0.8,
-            "correct": 4,
+            "accuracy": 1.0,
+            "correct": 5,
             "expected": 5
           },
-          "complete_fields": 4,
+          "complete_fields": 5,
           "date_accuracy": {
             "accuracy": 1.0,
             "correct": 5,
             "expected": 5
           },
           "exact_value_accuracy": {
-            "accuracy": 0.8,
-            "correct": 4,
+            "accuracy": 1.0,
+            "correct": 5,
             "expected": 5
           },
           "expected_fields": 5,
@@ -966,9 +966,9 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
             "correct": 5,
             "expected": 5
           },
-          "incorrect_fields": 1,
+          "incorrect_fields": 0,
           "incorrect_values": 0,
-          "missing_values": 1,
+          "missing_values": 0,
           "page_accuracy": {
             "accuracy": 1.0,
             "correct": 5,
@@ -980,54 +980,46 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
             "expected": 5
           },
           "reference_range_substitutions": 0,
-          "review_required_count": 1,
+          "review_required_count": 0,
           "unexpected_observations": 0,
           "unit_accuracy": {
-            "accuracy": 0.8,
-            "correct": 4,
+            "accuracy": 1.0,
+            "correct": 5,
             "expected": 5
           },
           "wrong_row_associations": 0
         },
         "page_count_correct": true,
-        "review_required_cases": [
-          {
-            "fixture": "vision-scanned-multipage.pdf",
-            "metric": "hba1c",
-            "page": 2,
-            "review_status": "needs_review",
-            "value_present": false
-          }
-        ],
+        "review_required_cases": [],
         "source_bytes_match": true,
         "timings_ms": {
-          "processing_and_status": 5.39,
-          "total": 3758.53,
-          "upload": 3748.65
+          "processing_and_status": 19.68,
+          "total": 9988.78,
+          "upload": 9955.9
         },
         "unexpected_observation_metrics": []
       }
     },
     "fixture_timings_ms": {
       "borderless_reordered": {
-        "processing_and_status": 4.38,
-        "total": 47.38,
-        "upload": 40.06
+        "processing_and_status": 53.11,
+        "total": 932.73,
+        "upload": 851.16
       },
       "photographed_table": {
-        "processing_and_status": 5.08,
-        "total": 1089.83,
-        "upload": 1081.0
+        "processing_and_status": 158.5,
+        "total": 3764.59,
+        "upload": 3579.52
       },
       "renal_history": {
-        "processing_and_status": 6.12,
-        "total": 132.17,
-        "upload": 120.22
+        "processing_and_status": 50.46,
+        "total": 650.89,
+        "upload": 528.27
       },
       "scanned_multipage": {
-        "processing_and_status": 5.39,
-        "total": 3758.53,
-        "upload": 3748.65
+        "processing_and_status": 19.68,
+        "total": 9988.78,
+        "upload": 9955.9
       }
     },
     "flag_accuracy": {
@@ -1035,9 +1027,9 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
       "correct": 24,
       "expected": 24
     },
-    "incorrect_fields": 1,
+    "incorrect_fields": 0,
     "incorrect_values": 0,
-    "missing_values": 1,
+    "missing_values": 0,
     "page_accuracy": {
       "accuracy": 1.0,
       "correct": 24,
@@ -1051,13 +1043,6 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
     "reference_range_substitutions": 0,
     "review_required_cases": [
       {
-        "fixture": "vision-scanned-multipage.pdf",
-        "metric": "hba1c",
-        "page": 2,
-        "review_status": "needs_review",
-        "value_present": false
-      },
-      {
         "fixture": "vision-photo-style-table.jpg",
         "metric": "blood_urea",
         "page": 1,
@@ -1065,12 +1050,12 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
         "value_present": true
       }
     ],
-    "review_required_count": 2,
-    "total_duration_ms": 5088.12,
+    "review_required_count": 1,
+    "total_duration_ms": 15548.56,
     "unexpected_observations": 0,
     "unit_accuracy": {
-      "accuracy": 0.9583333333333334,
-      "correct": 23,
+      "accuracy": 1.0,
+      "correct": 24,
       "expected": 24
     },
     "wrong_row_associations": 0
@@ -1078,6 +1063,6 @@ PASS 3 · FAIL 1 · BLOCKED 0 · SKIPPED 0 · NOT TESTED 4
 }
 ```
 
-Reproduce with `python -m assurance compare-tables --vision-url http://localhost:3000 --output .release-work/final/table-final`.
+Reproduce with `python -m assurance compare-tables --vision-url http://localhost:13100 --output .release-work/remediation/verified-tables`.
 
 Timings are round trips from the runner. Audio naturalness and microphone quality require human review.

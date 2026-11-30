@@ -3,9 +3,9 @@
 <style>body{font:16px system-ui;color:#171925;background:#faf8ef;margin:clamp(1rem,5vw,4rem)}
 ul{display:flex;gap:1.6rem;flex-wrap:wrap;padding:0;list-style:none} table{border-collapse:collapse;width:100%}
 th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{background:#e4def8} .table{overflow:auto}</style>
-<h1>MEDRAS Assurance</h1><p>black-box reader comparison · table-reading · 2026-11-29T17:18:09.570361+00:00</p>
-<ul><li><strong>3</strong> PASS</li><li><strong>1</strong> FAIL</li><li><strong>0</strong> BLOCKED</li><li><strong>0</strong> SKIPPED</li><li><strong>4</strong> NOT TESTED</li></ul><div class="table"><table><thead><tr><th>Check</th><th>Suite</th><th>Status</th>
-<th>Duration (ms)</th><th>Evidence</th></tr></thead><tbody><tr><th scope='row'>baseline_renal_history</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No baseline reader URL configured</td></tr><tr><th scope='row'>baseline_borderless_reordered</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No baseline reader URL configured</td></tr><tr><th scope='row'>baseline_scanned_multipage</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No baseline reader URL configured</td></tr><tr><th scope='row'>baseline_photographed_table</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No baseline reader URL configured</td></tr><tr><th scope='row'>vision_renal_history</th><td>vision_table_reading</td><td>PASS</td><td>132.2</td><td>complete=12/12; missing=0; wrong=0; range_substitutions=0; review=0</td></tr><tr><th scope='row'>vision_borderless_reordered</th><td>vision_table_reading</td><td>PASS</td><td>47.4</td><td>complete=4/4; missing=0; wrong=0; range_substitutions=0; review=0</td></tr><tr><th scope='row'>vision_scanned_multipage</th><td>vision_table_reading</td><td>FAIL</td><td>3758.5</td><td>complete=4/5; missing=1; wrong=0; range_substitutions=0; review=1</td></tr><tr><th scope='row'>vision_photographed_table</th><td>vision_table_reading</td><td>PASS</td><td>1089.8</td><td>complete=3/3; missing=0; wrong=0; range_substitutions=0; review=1</td></tr></tbody></table></div>
+<h1>MEDRAS Assurance</h1><p>black-box reader comparison · table-reading · 2026-11-30T03:32:22.029399+00:00</p>
+<ul><li><strong>4</strong> PASS</li><li><strong>0</strong> FAIL</li><li><strong>0</strong> BLOCKED</li><li><strong>0</strong> SKIPPED</li><li><strong>4</strong> NOT TESTED</li></ul><div class="table"><table><thead><tr><th>Check</th><th>Suite</th><th>Status</th>
+<th>Duration (ms)</th><th>Evidence</th></tr></thead><tbody><tr><th scope='row'>baseline_renal_history</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No baseline reader URL configured</td></tr><tr><th scope='row'>baseline_borderless_reordered</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No baseline reader URL configured</td></tr><tr><th scope='row'>baseline_scanned_multipage</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No baseline reader URL configured</td></tr><tr><th scope='row'>baseline_photographed_table</th><td>vision_table_reading</td><td>NOT TESTED</td><td>0.0</td><td>No baseline reader URL configured</td></tr><tr><th scope='row'>vision_renal_history</th><td>vision_table_reading</td><td>PASS</td><td>650.9</td><td>complete=12/12; missing=0; wrong=0; range_substitutions=0; review=0</td></tr><tr><th scope='row'>vision_borderless_reordered</th><td>vision_table_reading</td><td>PASS</td><td>932.7</td><td>complete=4/4; missing=0; wrong=0; range_substitutions=0; review=0</td></tr><tr><th scope='row'>vision_scanned_multipage</th><td>vision_table_reading</td><td>PASS</td><td>9988.8</td><td>complete=5/5; missing=0; wrong=0; range_substitutions=0; review=0</td></tr><tr><th scope='row'>vision_photographed_table</th><td>vision_table_reading</td><td>PASS</td><td>3764.6</td><td>complete=3/3; missing=0; wrong=0; range_substitutions=0; review=1</td></tr></tbody></table></div>
 <h2>Accuracy metrics</h2><pre>{
   &quot;baseline_reader&quot;: {
     &quot;configured&quot;: false,
@@ -39,8 +39,8 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
   &quot;medras_vision_reader&quot;: {
     &quot;application_version&quot;: &quot;0.2.0&quot;,
     &quot;complete_field_accuracy&quot;: {
-      &quot;accuracy&quot;: 0.9583333333333334,
-      &quot;correct&quot;: 23,
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 24,
       &quot;expected&quot;: 24
     },
     &quot;configured&quot;: true,
@@ -50,8 +50,8 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
       &quot;expected&quot;: 24
     },
     &quot;exact_value_accuracy&quot;: {
-      &quot;accuracy&quot;: 0.9583333333333334,
-      &quot;correct&quot;: 23,
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 24,
       &quot;expected&quot;: 24
     },
     &quot;expected_fields&quot;: 24,
@@ -227,9 +227,9 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
         &quot;review_required_cases&quot;: [],
         &quot;source_bytes_match&quot;: true,
         &quot;timings_ms&quot;: {
-          &quot;processing_and_status&quot;: 4.38,
-          &quot;total&quot;: 47.38,
-          &quot;upload&quot;: 40.06
+          &quot;processing_and_status&quot;: 53.11,
+          &quot;total&quot;: 932.73,
+          &quot;upload&quot;: 851.16
         },
         &quot;unexpected_observation_metrics&quot;: []
       },
@@ -381,9 +381,9 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
         ],
         &quot;source_bytes_match&quot;: true,
         &quot;timings_ms&quot;: {
-          &quot;processing_and_status&quot;: 5.08,
-          &quot;total&quot;: 1089.83,
-          &quot;upload&quot;: 1081.0
+          &quot;processing_and_status&quot;: 158.5,
+          &quot;total&quot;: 3764.59,
+          &quot;upload&quot;: 3579.52
         },
         &quot;unexpected_observation_metrics&quot;: []
       },
@@ -779,9 +779,9 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
         &quot;review_required_cases&quot;: [],
         &quot;source_bytes_match&quot;: true,
         &quot;timings_ms&quot;: {
-          &quot;processing_and_status&quot;: 6.12,
-          &quot;total&quot;: 132.17,
-          &quot;upload&quot;: 120.22
+          &quot;processing_and_status&quot;: 50.46,
+          &quot;total&quot;: 650.89,
+          &quot;upload&quot;: 528.27
         },
         &quot;unexpected_observation_metrics&quot;: []
       },
@@ -909,11 +909,11 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
             &quot;flag_actual&quot;: &quot;high&quot;,
             &quot;flag_correct&quot;: true,
             &quot;flag_expected&quot;: &quot;HIGH&quot;,
-            &quot;incorrect_field&quot;: true,
+            &quot;incorrect_field&quot;: false,
             &quot;incorrect_value&quot;: false,
             &quot;label&quot;: &quot;Glycated Hemoglobin (HbA1c)&quot;,
             &quot;metric&quot;: &quot;hba1c&quot;,
-            &quot;missing&quot;: true,
+            &quot;missing&quot;: false,
             &quot;page_actual&quot;: 2,
             &quot;page_correct&quot;: true,
             &quot;page_expected&quot;: 2,
@@ -921,31 +921,31 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
             &quot;reference_range_correct&quot;: true,
             &quot;reference_range_expected&quot;: &quot;4.0 - 5.6&quot;,
             &quot;reference_range_substitution&quot;: false,
-            &quot;review_required&quot;: true,
+            &quot;review_required&quot;: false,
             &quot;row_association_error&quot;: false,
-            &quot;unit_actual&quot;: &quot;&amp;&quot;,
-            &quot;unit_correct&quot;: false,
+            &quot;unit_actual&quot;: &quot;%&quot;,
+            &quot;unit_correct&quot;: true,
             &quot;unit_expected&quot;: &quot;%&quot;,
-            &quot;value_actual&quot;: null,
-            &quot;value_correct&quot;: false,
+            &quot;value_actual&quot;: 5.7,
+            &quot;value_correct&quot;: true,
             &quot;value_expected&quot;: 5.7
           }
         ],
         &quot;metrics&quot;: {
           &quot;complete_field_accuracy&quot;: {
-            &quot;accuracy&quot;: 0.8,
-            &quot;correct&quot;: 4,
+            &quot;accuracy&quot;: 1.0,
+            &quot;correct&quot;: 5,
             &quot;expected&quot;: 5
           },
-          &quot;complete_fields&quot;: 4,
+          &quot;complete_fields&quot;: 5,
           &quot;date_accuracy&quot;: {
             &quot;accuracy&quot;: 1.0,
             &quot;correct&quot;: 5,
             &quot;expected&quot;: 5
           },
           &quot;exact_value_accuracy&quot;: {
-            &quot;accuracy&quot;: 0.8,
-            &quot;correct&quot;: 4,
+            &quot;accuracy&quot;: 1.0,
+            &quot;correct&quot;: 5,
             &quot;expected&quot;: 5
           },
           &quot;expected_fields&quot;: 5,
@@ -954,9 +954,9 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
             &quot;correct&quot;: 5,
             &quot;expected&quot;: 5
           },
-          &quot;incorrect_fields&quot;: 1,
+          &quot;incorrect_fields&quot;: 0,
           &quot;incorrect_values&quot;: 0,
-          &quot;missing_values&quot;: 1,
+          &quot;missing_values&quot;: 0,
           &quot;page_accuracy&quot;: {
             &quot;accuracy&quot;: 1.0,
             &quot;correct&quot;: 5,
@@ -968,54 +968,46 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
             &quot;expected&quot;: 5
           },
           &quot;reference_range_substitutions&quot;: 0,
-          &quot;review_required_count&quot;: 1,
+          &quot;review_required_count&quot;: 0,
           &quot;unexpected_observations&quot;: 0,
           &quot;unit_accuracy&quot;: {
-            &quot;accuracy&quot;: 0.8,
-            &quot;correct&quot;: 4,
+            &quot;accuracy&quot;: 1.0,
+            &quot;correct&quot;: 5,
             &quot;expected&quot;: 5
           },
           &quot;wrong_row_associations&quot;: 0
         },
         &quot;page_count_correct&quot;: true,
-        &quot;review_required_cases&quot;: [
-          {
-            &quot;fixture&quot;: &quot;vision-scanned-multipage.pdf&quot;,
-            &quot;metric&quot;: &quot;hba1c&quot;,
-            &quot;page&quot;: 2,
-            &quot;review_status&quot;: &quot;needs_review&quot;,
-            &quot;value_present&quot;: false
-          }
-        ],
+        &quot;review_required_cases&quot;: [],
         &quot;source_bytes_match&quot;: true,
         &quot;timings_ms&quot;: {
-          &quot;processing_and_status&quot;: 5.39,
-          &quot;total&quot;: 3758.53,
-          &quot;upload&quot;: 3748.65
+          &quot;processing_and_status&quot;: 19.68,
+          &quot;total&quot;: 9988.78,
+          &quot;upload&quot;: 9955.9
         },
         &quot;unexpected_observation_metrics&quot;: []
       }
     },
     &quot;fixture_timings_ms&quot;: {
       &quot;borderless_reordered&quot;: {
-        &quot;processing_and_status&quot;: 4.38,
-        &quot;total&quot;: 47.38,
-        &quot;upload&quot;: 40.06
+        &quot;processing_and_status&quot;: 53.11,
+        &quot;total&quot;: 932.73,
+        &quot;upload&quot;: 851.16
       },
       &quot;photographed_table&quot;: {
-        &quot;processing_and_status&quot;: 5.08,
-        &quot;total&quot;: 1089.83,
-        &quot;upload&quot;: 1081.0
+        &quot;processing_and_status&quot;: 158.5,
+        &quot;total&quot;: 3764.59,
+        &quot;upload&quot;: 3579.52
       },
       &quot;renal_history&quot;: {
-        &quot;processing_and_status&quot;: 6.12,
-        &quot;total&quot;: 132.17,
-        &quot;upload&quot;: 120.22
+        &quot;processing_and_status&quot;: 50.46,
+        &quot;total&quot;: 650.89,
+        &quot;upload&quot;: 528.27
       },
       &quot;scanned_multipage&quot;: {
-        &quot;processing_and_status&quot;: 5.39,
-        &quot;total&quot;: 3758.53,
-        &quot;upload&quot;: 3748.65
+        &quot;processing_and_status&quot;: 19.68,
+        &quot;total&quot;: 9988.78,
+        &quot;upload&quot;: 9955.9
       }
     },
     &quot;flag_accuracy&quot;: {
@@ -1023,9 +1015,9 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
       &quot;correct&quot;: 24,
       &quot;expected&quot;: 24
     },
-    &quot;incorrect_fields&quot;: 1,
+    &quot;incorrect_fields&quot;: 0,
     &quot;incorrect_values&quot;: 0,
-    &quot;missing_values&quot;: 1,
+    &quot;missing_values&quot;: 0,
     &quot;page_accuracy&quot;: {
       &quot;accuracy&quot;: 1.0,
       &quot;correct&quot;: 24,
@@ -1039,13 +1031,6 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
     &quot;reference_range_substitutions&quot;: 0,
     &quot;review_required_cases&quot;: [
       {
-        &quot;fixture&quot;: &quot;vision-scanned-multipage.pdf&quot;,
-        &quot;metric&quot;: &quot;hba1c&quot;,
-        &quot;page&quot;: 2,
-        &quot;review_status&quot;: &quot;needs_review&quot;,
-        &quot;value_present&quot;: false
-      },
-      {
         &quot;fixture&quot;: &quot;vision-photo-style-table.jpg&quot;,
         &quot;metric&quot;: &quot;blood_urea&quot;,
         &quot;page&quot;: 1,
@@ -1053,15 +1038,15 @@ th,td{padding:.65rem;text-align:left;border-bottom:1px solid #bbb7cb} thead{back
         &quot;value_present&quot;: true
       }
     ],
-    &quot;review_required_count&quot;: 2,
-    &quot;total_duration_ms&quot;: 5088.12,
+    &quot;review_required_count&quot;: 1,
+    &quot;total_duration_ms&quot;: 15548.56,
     &quot;unexpected_observations&quot;: 0,
     &quot;unit_accuracy&quot;: {
-      &quot;accuracy&quot;: 0.9583333333333334,
-      &quot;correct&quot;: 23,
+      &quot;accuracy&quot;: 1.0,
+      &quot;correct&quot;: 24,
       &quot;expected&quot;: 24
     },
     &quot;wrong_row_associations&quot;: 0
   }
 }</pre>
-<p>Reproduce with <code>python -m assurance compare-tables --vision-url http://localhost:3000 --output .release-work/final/table-final</code>.</p></html>
+<p>Reproduce with <code>python -m assurance compare-tables --vision-url http://localhost:13100 --output .release-work/remediation/verified-tables</code>.</p></html>

@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-11-29T17:18:09.570361+00:00",
+  "timestamp": "2026-11-30T03:32:22.029399+00:00",
   "target": "black-box reader comparison",
   "origin": "baseline and/or MEDRAS Vision API",
   "profile": "table-reading",
   "commit": null,
   "application_version": null,
-  "reproduce": "python -m assurance compare-tables --vision-url http://localhost:3000 --output .release-work/final/table-final",
+  "reproduce": "python -m assurance compare-tables --vision-url http://localhost:13100 --output .release-work/remediation/verified-tables",
   "accuracy_metrics": {
     "fixture_corpus": {
       "fixture_count": 4,
@@ -39,19 +39,19 @@
       ],
       "expected_fields": 24,
       "complete_field_accuracy": {
-        "correct": 23,
+        "correct": 24,
         "expected": 24,
-        "accuracy": 0.9583333333333334
+        "accuracy": 1.0
       },
       "exact_value_accuracy": {
-        "correct": 23,
+        "correct": 24,
         "expected": 24,
-        "accuracy": 0.9583333333333334
+        "accuracy": 1.0
       },
       "unit_accuracy": {
-        "correct": 23,
+        "correct": 24,
         "expected": 24,
-        "accuracy": 0.9583333333333334
+        "accuracy": 1.0
       },
       "date_accuracy": {
         "correct": 24,
@@ -73,21 +73,14 @@
         "expected": 24,
         "accuracy": 1.0
       },
-      "missing_values": 1,
+      "missing_values": 0,
       "incorrect_values": 0,
-      "incorrect_fields": 1,
+      "incorrect_fields": 0,
       "wrong_row_associations": 0,
       "reference_range_substitutions": 0,
       "unexpected_observations": 0,
-      "review_required_count": 2,
+      "review_required_count": 1,
       "review_required_cases": [
-        {
-          "fixture": "vision-scanned-multipage.pdf",
-          "metric": "hba1c",
-          "page": 2,
-          "review_status": "needs_review",
-          "value_present": false
-        },
         {
           "fixture": "vision-photo-style-table.jpg",
           "metric": "blood_urea",
@@ -489,9 +482,9 @@
           "review_required_cases": [],
           "unexpected_observation_metrics": [],
           "timings_ms": {
-            "upload": 120.22,
-            "processing_and_status": 6.12,
-            "total": 132.17
+            "upload": 528.27,
+            "processing_and_status": 50.46,
+            "total": 650.89
           },
           "extraction_version": "3.0-vision"
         },
@@ -663,9 +656,9 @@
           "review_required_cases": [],
           "unexpected_observation_metrics": [],
           "timings_ms": {
-            "upload": 40.06,
-            "processing_and_status": 4.38,
-            "total": 47.38
+            "upload": 851.16,
+            "processing_and_status": 53.11,
+            "total": 932.73
           },
           "extraction_version": "3.0-vision"
         },
@@ -676,21 +669,21 @@
           "page_count_correct": true,
           "metrics": {
             "expected_fields": 5,
-            "complete_fields": 4,
+            "complete_fields": 5,
             "complete_field_accuracy": {
-              "correct": 4,
+              "correct": 5,
               "expected": 5,
-              "accuracy": 0.8
+              "accuracy": 1.0
             },
             "exact_value_accuracy": {
-              "correct": 4,
+              "correct": 5,
               "expected": 5,
-              "accuracy": 0.8
+              "accuracy": 1.0
             },
             "unit_accuracy": {
-              "correct": 4,
+              "correct": 5,
               "expected": 5,
-              "accuracy": 0.8
+              "accuracy": 1.0
             },
             "date_accuracy": {
               "correct": 5,
@@ -712,13 +705,13 @@
               "expected": 5,
               "accuracy": 1.0
             },
-            "missing_values": 1,
+            "missing_values": 0,
             "incorrect_values": 0,
-            "incorrect_fields": 1,
+            "incorrect_fields": 0,
             "wrong_row_associations": 0,
             "reference_range_substitutions": 0,
             "unexpected_observations": 0,
-            "review_required_count": 1
+            "review_required_count": 0
           },
           "fields": [
             {
@@ -844,38 +837,30 @@
               "flag_expected": "HIGH",
               "page_actual": 2,
               "date_actual": "2026-11-12",
-              "value_actual": null,
-              "unit_actual": "&",
+              "value_actual": 5.7,
+              "unit_actual": "%",
               "reference_range_actual": "4.0 - 5.6",
               "flag_actual": "high",
-              "missing": true,
+              "missing": false,
               "incorrect_value": false,
-              "incorrect_field": true,
+              "incorrect_field": false,
               "row_association_error": false,
               "reference_range_substitution": false,
-              "review_required": true,
-              "value_correct": false,
-              "unit_correct": false,
+              "review_required": false,
+              "value_correct": true,
+              "unit_correct": true,
               "date_correct": true,
               "page_correct": true,
               "reference_range_correct": true,
               "flag_correct": true
             }
           ],
-          "review_required_cases": [
-            {
-              "fixture": "vision-scanned-multipage.pdf",
-              "metric": "hba1c",
-              "page": 2,
-              "review_status": "needs_review",
-              "value_present": false
-            }
-          ],
+          "review_required_cases": [],
           "unexpected_observation_metrics": [],
           "timings_ms": {
-            "upload": 3748.65,
-            "processing_and_status": 5.39,
-            "total": 3758.53
+            "upload": 9955.9,
+            "processing_and_status": 19.68,
+            "total": 9988.78
           },
           "extraction_version": "3.0-vision"
         },
@@ -1027,36 +1012,36 @@
           ],
           "unexpected_observation_metrics": [],
           "timings_ms": {
-            "upload": 1081.0,
-            "processing_and_status": 5.08,
-            "total": 1089.83
+            "upload": 3579.52,
+            "processing_and_status": 158.5,
+            "total": 3764.59
           },
           "extraction_version": "3.0-vision"
         }
       },
       "fixture_timings_ms": {
         "renal_history": {
-          "upload": 120.22,
-          "processing_and_status": 6.12,
-          "total": 132.17
+          "upload": 528.27,
+          "processing_and_status": 50.46,
+          "total": 650.89
         },
         "borderless_reordered": {
-          "upload": 40.06,
-          "processing_and_status": 4.38,
-          "total": 47.38
+          "upload": 851.16,
+          "processing_and_status": 53.11,
+          "total": 932.73
         },
         "scanned_multipage": {
-          "upload": 3748.65,
-          "processing_and_status": 5.39,
-          "total": 3758.53
+          "upload": 9955.9,
+          "processing_and_status": 19.68,
+          "total": 9988.78
         },
         "photographed_table": {
-          "upload": 1081.0,
-          "processing_and_status": 5.08,
-          "total": 1089.83
+          "upload": 3579.52,
+          "processing_and_status": 158.5,
+          "total": 3764.59
         }
       },
-      "total_duration_ms": 5088.12
+      "total_duration_ms": 15548.56
     },
     "comparison": {
       "same_fixture_hashes_for_configured_readers": false,
@@ -1069,8 +1054,8 @@
   "performance": {},
   "schema_version": 2,
   "counts": {
-    "PASS": 3,
-    "FAIL": 1,
+    "PASS": 4,
+    "FAIL": 0,
     "BLOCKED": 0,
     "SKIPPED": 0,
     "NOT TESTED": 4
@@ -1108,28 +1093,28 @@
       "id": "vision_renal_history",
       "suite": "vision_table_reading",
       "status": "PASS",
-      "duration_ms": 132.17,
+      "duration_ms": 650.89,
       "detail": "complete=12/12; missing=0; wrong=0; range_substitutions=0; review=0"
     },
     {
       "id": "vision_borderless_reordered",
       "suite": "vision_table_reading",
       "status": "PASS",
-      "duration_ms": 47.38,
+      "duration_ms": 932.73,
       "detail": "complete=4/4; missing=0; wrong=0; range_substitutions=0; review=0"
     },
     {
       "id": "vision_scanned_multipage",
       "suite": "vision_table_reading",
-      "status": "FAIL",
-      "duration_ms": 3758.53,
-      "detail": "complete=4/5; missing=1; wrong=0; range_substitutions=0; review=1"
+      "status": "PASS",
+      "duration_ms": 9988.78,
+      "detail": "complete=5/5; missing=0; wrong=0; range_substitutions=0; review=0"
     },
     {
       "id": "vision_photographed_table",
       "suite": "vision_table_reading",
       "status": "PASS",
-      "duration_ms": 1089.83,
+      "duration_ms": 3764.59,
       "detail": "complete=3/3; missing=0; wrong=0; range_substitutions=0; review=1"
     }
   ]

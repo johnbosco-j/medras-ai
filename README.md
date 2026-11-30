@@ -1,104 +1,74 @@
 # MEDRAS AI
 
-**Your Health. Your Language. Your Voice.** MEDRAS (Medical Evidence-driven Document Retrieval and Action Support) is a voice-first healthcare-document prototype by Riven. It helps people review synthetic health records, retrieve source-backed facts, and confirm local follow-up tasks.
+MEDRAS is a voice-first health-record prototype from Riven, built for Scaler × Wispr Flow Build for Bharat. It helps people find a result in a report, check the value against its source page, and save a local follow-up after confirmation. Use synthetic records when trying the app.
 
-MEDRAS is an experimental hackathon prototype, not a medical device, clinical decision system, or substitute for a qualified professional. Use synthetic data only.
+![MEDRAS Voice Desk with a synthetic Tamil health-record conversation](deliverables/screenshots/02_voice_desk_tamil.png)
 
-## What is implemented
+## Run locally without API keys
 
-- PDF and image upload with local extraction/OCR, reviewable source pages, and structured observations.
-- Tamil/English-oriented query handling with local retrieval, citations, uncertainty, compatible-unit comparisons, and explicit abstention when evidence is insufficient.
-- Optional server-side Sarvam speech integration and a clearly identified browser-speech fallback in keyless mode.
-- Follow-up tasks saved locally only after explicit user confirmation, with ICS export.
-- Teach-back comparison that surfaces mismatches for professional review; it does not prove comprehension or adherence.
-
-The running stack and test report determine what is available. The live microphone-to-grounded-answer-to-human-heard-speech journey has not been validated by a human. Hindi is advertised by the provider status endpoint but has not been end-to-end verified.
-
-## Architecture
-
-```text
-Browser :3000 -- same-origin API proxy --> FastAPI :8000
-                                             |
-                               SQLite + local files
-```
-
-Docker Compose starts a Next.js frontend and FastAPI backend. SQLite and uploaded documents use a named local volume. No cloud API key, external database, or AI model download is needed for startup. The default speech and LLM providers are `none`.
-
-## Start without keys
-
-From this directory, with Docker Engine/Desktop and Compose installed:
+Install Docker Engine or Docker Desktop with Compose v2, then run:
 
 ```sh
+git clone https://github.com/johnbosco-j/medras-ai.git
+cd medras-ai
 docker compose up
 ```
 
-No `.env` file is required. Open <http://localhost:3000> or <http://localhost:3000/app>; backend health is <http://localhost:8000/health> and OpenAPI docs are <http://localhost:8000/docs>. Stop with `Ctrl-C`. Use `docker compose up -d` to run detached.
+Open [the app](http://localhost:3000/app). The first build pulls container images and dependencies. Compose needs no `.env` file, API key, external database or downloaded model weights. The default services bind to localhost. The [backend health endpoint](http://localhost:8000/health) reports database connectivity.
 
-The `medras_data` volume persists the local database and documents between restarts. Do not run `docker compose down -v` if data must be retained. Do not place real patient records in this prototype.
+1. Select **Load Synthetic Demo Pack**, or upload a synthetic PDF or photo in **Health Vault**.
+2. Ask for a result or ask for a comparison across reports. Open the citation and compare the result with its source page.
+3. Ask for the next follow-up, then confirm the proposed date and time to save it to the local calendar. You can export the confirmed event as an ICS file.
 
-## Optional providers
+Docker stores records and uploads in a named volume. Use `docker compose down` to stop the stack and keep its data. Adding `-v` removes the volume.
 
-Copy `.env.example` to `.env` only when intentionally configuring an optional integration. Never commit `.env` or send real medical records to providers.
+## How it works
 
-| Provider | Configuration | Current behavior |
-|---|---|---|
-| Speech | `SPEECH_PROVIDER=sarvam`, `SARVAM_API_KEY` | The default remains keyless. A private local runtime returned real Sarvam Bulbul v4 Flash audio through the app proxy; keyless mode reports unavailable and uses browser speech where supported. No live human microphone evaluation is claimed. |
-| LLM | `LLM_PROVIDER=none` by default; optional provider keys in `.env.example` | Current default retrieval is local and evidence-based. No cloud LLM response is claimed as part of the verified flow. |
-| Google Calendar | OAuth variables in `.env.example` | External OAuth sync is not configured. Local confirmed tasks and ICS export are the available flow. |
-| Database | `DATABASE_URL` | Compose uses persistent SQLite. A different durable database must be separately deployed and tested. |
-| Local models | Explicit opt-in only | Model weights are not downloaded during ordinary startup. No offline model availability is claimed. |
+| Component | Role |
+| --- | --- |
+| Next.js workspace | Voice controls, document viewer, source citations, health timeline and local calendar. The same-origin proxy forwards API requests to FastAPI. |
+| FastAPI and SQLite | Session-scoped record access, upload validation, document storage, follow-up confirmation and deletion of derived evidence. |
+| MEDRAS Vision | PDFium and pdfplumber recover page geometry. Tesseract reads scans and images. The spatial table reader tracks results, units, ranges and page provenance. |
+| MEDRAS Intelligence SDK | Local retrieval and multilingual intent handling, evidence checks, display and speech text, and medicine teach-back. |
 
-Provider costs, licensing, availability, and fallback limits are described in [Third-party dependencies](docs/THIRD_PARTY_DEPENDENCIES.md).
+[Source viewer screenshot](deliverables/screenshots/03_source_viewer_modal.png) · [Dependency and configuration details](docs/THIRD_PARTY_DEPENDENCIES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-## Languages and known limitations
+## Optional Sarvam speech
 
-Tamil and Indian English are the primary product languages. The active Sarvam status reports `ta-IN`, `en-IN`, and `hi-IN`; previous bounded tests included Tamil/code-mix STT and Tamil/English TTS. Provider availability does not establish accuracy, naturalness, pronunciation quality, or end-to-end support. No human microphone/listening test has been done.
+Set `SPEECH_PROVIDER=sarvam` and `SARVAM_API_KEY` in a local, ignored `.env` file. Use [`.env.example`](.env.example) as a template. Restart Compose after changing the settings. The backend uses Saaras for transcription and Bulbul for synthesis. Tamil defaults to `gokul_ta_narration` at 1.0×. Only send synthetic material to optional speech providers.
 
-The release runs the local MEDRAS Vision table reader with PDFium, pdfplumber and Tesseract. Its integrated synthetic benchmark returned 23/24 complete fields. One scanned value was withheld for review. There were zero incorrect measured values or reference-range substitutions on that corpus. Google Calendar OAuth, public hosting and human voice evaluation remain pending. [Release verification](docs/TEST_REPORT.md)
+Without keys, you can type queries and read the sourced answers. Browser speech is labelled separately and depends on browser and operating system support. The confirmed local calendar and ICS export work without external calendar credentials.
 
-The keyless mode is not evidence that the service is private or suitable for real records. Local storage persists, and optional providers can process data under their own terms. Do not expose this prototype publicly or enter patient information.
+## Verification
 
-## Synthetic demonstration
-
-Use only clearly synthetic records. Upload a test PDF/image, verify extracted values and citations against its source page, and test a missing/uncertain answer. Confirm every task date/time before creating a local action. Do not treat generated sample data or test accuracy as clinical evidence.
-
-## Tests
+The integrated reader recovered 24/24 complete fields across four synthetic layouts with no incorrect measured values. The release Assurance run also verified 28/28 direct answers against the expected results and source pages. These figures describe the tested fixtures. Unclear values and scans can still require review.
 
 ```sh
-# Frontend
-cd frontend
-npx tsc --noEmit
-npm test -- --reporter=dot
-npm run lint
-npm run build
+# Frontend, with Node 22
+npm --prefix frontend ci
+npm --prefix frontend run typecheck
+npm --prefix frontend run lint
+npm --prefix frontend test
+npm --prefix frontend run build
 
-# Backend, Vision and Intelligence SDK
-cd ..
+# Backend, Vision, Intelligence SDK and assurance, with Python 3.11
 python3.11 -m venv .venv
 .venv/bin/python -m pip install ./intelligence ./vision_engine './backend[dev]'
-PYTHONPATH=backend .venv/bin/python -m pytest -q backend/tests vision_engine/tests intelligence/tests
+.venv/bin/python -m pytest -q -o asyncio_mode=auto \
+  backend/tests vision_engine/tests intelligence/tests
+npm --prefix assurance ci
+npm --prefix assurance exec playwright install chromium
+.venv/bin/python -m assurance run --target docker --profile release \
+  --url http://localhost:3000 --browser
 
-# Full synthetic browser/API assurance against a running stack
-.venv/bin/python -m assurance run \
-  --target docker --profile full --url http://localhost:13000 --browser
-
-# Keyless smoke test with isolated sessions and confirmed calendar action
-python3 tools/verify_release_runtime.py http://localhost:13000
-
-# Verify a published GitHub revision with an anonymous clone and fresh Compose stack
-tools/verify_clean_clone.sh https://github.com/OWNER/REPO.git EXPECTED_COMMIT
-
-# Independent, identical synthetic table corpus against two distinct reader targets
-.venv/bin/python -m assurance compare-tables \
-  --baseline-url http://localhost:3000 \
-  --vision-url http://localhost:3100 \
-  --output assurance/reports/table-reading
+# Anonymous clone, keyless startup, session isolation and backend restart
+tools/verify_clean_clone.sh https://github.com/johnbosco-j/medras-ai.git
 ```
 
-Automated browser tests and injected transcripts are not physical microphone tests. Table-reader comparison exits nonzero when either target is missing or any expected field is missing/incorrect. See [assurance/README.md](assurance/README.md) and [docs/TEST_REPORT.md](docs/TEST_REPORT.md) for report details and current blockers.
+[GitHub Actions](https://github.com/johnbosco-j/medras-ai/actions) · [Test report](docs/TEST_REPORT.md) · [Assurance commands and reports](assurance/README.md)
 
-## Safety and privacy
+## Known limits
 
-The app must not independently diagnose, prescribe, change treatment, or claim to dispatch emergency help. Verify critical values and instructions against the source document; uncertainty, disagreement, or teach-back mismatch requires professional review. In emergencies, contact local emergency services or a qualified clinician; do not rely on this prototype.
+MEDRAS is a synthetic-data hackathon prototype. Check values and instructions against the original document and seek professional review when information conflicts or is unclear. The app does not provide diagnoses or treatment changes. Physical-microphone testing and human evaluation of Tamil pronunciation remain pending. Google Calendar OAuth and a hosted environment with durable private storage are outside the verified release.
 
-See [SECURITY.md](SECURITY.md) for data-handling constraints and current review scope. Release licensing and attribution are recorded in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+[Security and data handling](SECURITY.md) · [Submission artifacts](deliverables/SUBMISSION_READY.md)

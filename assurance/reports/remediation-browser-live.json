@@ -1,0 +1,20 @@
+{
+  "onboarding": true,
+  "uploadAndCells": true,
+  "consentCancelPreventedSTT": true,
+  "sarvamPlayback": {
+    "provider": "sarvam",
+    "voice": {
+      "language": "ta",
+      "speaker": "gokul_ta_narration",
+      "pace": 1
+    },
+    "mediaClockAdvanced": true
+  },
+  "citedUnseenAnswer": true,
+  "confirmedCalendar": true,
+  "mobileOverflowPixels": 0,
+  "historicalComparison": true,
+  "teachBack": true,
+  "browserRuntimeErrors": 0
+}
